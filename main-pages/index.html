@@ -4,91 +4,105 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RE:UN10N - CTF Team</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 2rem;
-      font-family: "Segoe UI", Roboto, Arial, sans-serif;
-      background: #ffffff;
-      color: #111;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      min-height: 100vh;
-    }
-
-    img {
-      max-width: 300px;
-      height: auto;
-      margin-bottom: 1.5rem;
-    }
-
-    p {
-      max-width: 600px;
-      line-height: 1.6;
-      margin: 0 auto 2rem;
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-      justify-content: center;
-      margin-top: 1rem;
-    }
-
-    /* Green/Black/Red theme */
-    .links a {
-      text-decoration: none;
-      font-size: 1rem;
-      padding: 0.5rem 1rem;
-      border-radius: 8px;
-      font-weight: bold;
-      transition: all 0.3s ease;
-      border: 2px solid #000;
-      color: #000;
-      background: #fff;
-    }
-
-    .links a:hover {
-      background: #008000; /* green */
-      color: #fff;
-      border-color: #008000;
-    }
-
-    .links a:nth-child(2):hover { /* Twitter */
-      background: #000;
-      color: #fff;
-      border-color: #000;
-    }
-
-    .links a:nth-child(3):hover { /* Writeups */
-      background: #b00020; /* red */
-      color: #fff;
-      border-color: #b00020;
-    }
-  </style>
+  <meta name="description" content="RE:UN10N is a Malaysia-based CTF team supported by RE:HACK. We play, learn, organise and contribute to the cybersecurity community.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
 </head>
 <body>
-  <img src="/assets/logo-gun-word-right.png" alt="RE:UN10N Logo">
+  <div class="wrap">
+    <header class="hero">
+      <h1 class="sr-only">RE:UN10N CTF Team</h1>
 
-  <p>
-    We are a Malaysia-based group of CTF (Capture The Flag) players supported by 
-    <a href="https://www.rehack.my/" target="_blank">RE:HACK</a>.  
-    We focus on learning and playing cybersecurity games together, 
-    organising and participating in competitions, serving as a hub for local students 
-    and professionals, and contributing challenges to the CTF community.
-  </p>
+      <div class="logo-plate">
+        <img src="assets/logo-gun-word-right.png" alt="RE:UN10N Logo">
+      </div>
 
-  <div class="links">
-    <a href="https://ctftime.org/team/307413" target="_blank">CTFtime</a>
-    <a href="https://x.com/reun10n_" target="_blank">Twitter</a>
-    <a href="https://github.com/rehackxyz/REUN10N/" target="_blank">Writeups</a>
-    <a href="news.html" target="_blank">What We Did</a>
-    <a href="rectf/2025.html" target="_blank">RE:UN10N CTF - Coming Soon</a>
-    <a href="https://girls-in-ctf.online" target="_blank">Girls in CTF</a>
-    <a href="https://cybercamp.my" target="_blank">Malaysia Cybersecurity Camp</a>
+      <p class="hero-tag" aria-live="polite">
+        <span class="prompt">root@reun10n:~$</span>
+        <span id="typed"></span><span class="caret" aria-hidden="true">_</span>
+      </p>
+    </header>
+
+    <main>
+      <section class="terminal reveal" aria-labelledby="about-heading">
+        <h2 id="about-heading" class="sr-only">About RE:UN10N</h2>
+
+        <div class="term-bar" aria-hidden="true">
+          <span class="dot r"></span>
+          <span class="dot g"></span>
+          <span class="dot d"></span>
+          <span class="term-title">reun10n@ctf: ~/about</span>
+        </div>
+
+        <div class="term-body">
+          <p class="cmd"><span class="prompt">$</span> cat about.txt</p>
+          <p class="out">
+            We are a Malaysia-based group of CTF (Capture The Flag) players supported by
+            <a href="https://www.rehack.my/" target="_blank" rel="noopener">RE:HACK</a>.
+            We focus on learning and playing cybersecurity games together,
+            organising and participating in competitions, serving as a hub for local students
+            and professionals, and contributing challenges to the CTF community.
+          </p>
+
+          <p class="cmd"><span class="prompt">$</span> ls -la ./links</p>
+
+          <nav class="links" aria-label="RE:UN10N links">
+            <a class="card" href="https://ctftime.org/team/307413" target="_blank" rel="noopener">
+              <span class="idx">01</span>
+              <span class="title">CTFtime</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="card" href="https://x.com/reun10n_" target="_blank" rel="noopener">
+              <span class="idx">02</span>
+              <span class="title">Twitter</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="card" href="https://github.com/rehackxyz/REUN10N/" target="_blank" rel="noopener">
+              <span class="idx">03</span>
+              <span class="title">Writeups</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="card" href="news.html" target="_blank" rel="noopener">
+              <span class="idx">04</span>
+              <span class="title">What We Did</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="card" href="https://girls-in-ctf.site" target="_blank" rel="noopener">
+              <span class="idx">05</span>
+              <span class="title">Girls in CTF</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="card" href="https://cybercamp.my" target="_blank" rel="noopener">
+              <span class="idx">06</span>
+              <span class="title">Malaysia Cybersecurity Camp</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+              <a class="card alert" href="rectf/2025.html" target="_blank" rel="noopener">
+              <span class="idx">07</span>
+              <span class="title">RE:UN10N CTF 2025 — Recap <span class="badge red">Concluded</span></span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+             <a class="card" href="rectf/2026.html" target="_blank" rel="noopener">
+              <span class="idx">08</span>
+              <span class="title">RE:UN10N CTF 2026 <span class="badge green">Soon</span></span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </nav>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <p>© <span data-year>2025</span> RE:UN10N. Part of the <a href="https://www.rehack.my/" target="_blank" rel="noopener">RE:HACK</a> initiative.</p>
+      <p class="foot-tag">we play · we learn</p>
+    </footer>
   </div>
 </body>
 </html>

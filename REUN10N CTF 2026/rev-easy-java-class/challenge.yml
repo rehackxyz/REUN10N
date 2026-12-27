@@ -1,0 +1,15 @@
+name: "Licence Desk"
+author: "RE:UN10N"
+category: "rev"
+description: |
+  A Java desktop licence check. The key is never stored as a string, which the
+  author considered the end of the story.
+
+  Class file in the handout; run it with java.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{j4v4_cl4ss_f1l3s_k33p_th31r_5tr1ng5}'
+
+state: visible

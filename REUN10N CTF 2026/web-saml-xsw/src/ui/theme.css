@@ -1,0 +1,14 @@
+/* identity provider — formal: white, indigo, narrow centred column. */
+:root {
+  --bg: #f7f7fb; --surface: #ffffff; --surface-2: #f0f0f7; --border: #e2e2ee;
+  --text: #151529; --muted: #62627d; --accent: #4338ca; --accent-ink: #ffffff;
+  --radius: 12px; --radius-sm: 9px;
+  --shadow-card: 0 1px 2px rgba(21,21,41,.05), 0 10px 30px rgba(21,21,41,.07);
+  --topbar-bg: #ffffff; --head-spacing: -.02em; --body-size: 15px;
+}
+main { max-width: 720px; }
+.brand-mark { background: #4338ca; border-radius: 8px; }
+.page-head h1 { font-size: 24px; }
+.card { border-color: #e2e2ee; }
+textarea { font-size: 12px; }
+.badge { border-radius: 6px; }

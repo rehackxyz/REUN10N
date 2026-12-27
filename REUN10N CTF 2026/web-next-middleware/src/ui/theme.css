@@ -1,0 +1,21 @@
+/* atlas — modern SaaS: near-white, soft gradient accent, generous radius. */
+:root {
+  --bg: #fbfbfd; --surface: #ffffff; --surface-2: #f4f4f8; --border: #e7e7ef;
+  --text: #0b0b12; --muted: #6b6b7b; --accent: #5b5bd6; --accent-ink: #ffffff;
+  --radius: 16px; --radius-sm: 12px;
+  --shadow-card: 0 1px 2px rgba(11,11,18,.04), 0 18px 40px rgba(11,11,18,.06);
+  --topbar-bg: rgba(255,255,255,.85); --head-spacing: -.03em; --body-size: 15px;
+}
+.topbar { backdrop-filter: blur(12px); }
+.brand-mark { background: linear-gradient(135deg,#6366f1,#ec4899); border-radius: 10px; }
+.page-head h1 { font-size: 30px; }
+:root[data-theme="dark"], :root[data-theme="dark"] { }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #08080c; --surface: #101018; --surface-2: #16161f; --border: #23232e;
+    --text: #f4f4f8; --muted: #9a9aab; --accent: #a5a5ff; --accent-ink: #0b0b12;
+    --topbar-bg: rgba(8,8,12,.85);
+  }
+}
+.card { border-color: var(--border); }
+button { background: linear-gradient(135deg,#6366f1,#8b5cf6); }

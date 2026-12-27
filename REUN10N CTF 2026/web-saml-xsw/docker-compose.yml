@@ -1,0 +1,7 @@
+services:
+  sso:
+    build: .
+    container_name: web-saml-xsw
+    ports:
+      - "8111:8111"
+    restart: unless-stopped

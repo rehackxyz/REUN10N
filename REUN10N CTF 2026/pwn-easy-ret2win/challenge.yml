@@ -1,0 +1,18 @@
+name: "Note Taker"
+author: "RE:UN10N"
+category: "pwn"
+description: |
+  paperdesk's first service: a 64-byte note buffer, and a read() that was
+  written before anyone thought about the number 200. The binary is not
+  hardened - this is the challenge you give someone for their first overflow.
+
+  The flag is at /flag on the service host.
+
+  nc {{ host }} 8101
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{r3t2w1n_15_th3_f1r57_5t3p}'
+
+state: visible

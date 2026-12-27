@@ -1,0 +1,20 @@
+/* Notebox — notebook: cream paper, ruled lines, warm ink, rounded cards. */
+:root {
+  --bg: #efe7d8; --surface: #fffdf6; --surface-2: #f7f1e3; --border: #ddcfb6;
+  --text: #2d2619; --muted: #7c6f57; --accent: #a35a2a; --accent-ink: #fffdf6;
+  --font-head: Georgia, "Iowan Old Style", serif;
+  --radius: 12px; --radius-sm: 10px;
+  --shadow-card: 0 1px 0 rgba(45,38,25,.06), 0 10px 24px rgba(45,38,25,.08);
+  --topbar-bg: #fffdf6; --head-spacing: 0; --body-size: 15px;
+}
+body {
+  background-color: var(--bg);
+  background-image: repeating-linear-gradient(180deg,
+      transparent 0 27px, rgba(45,38,25,.07) 27px 28px);
+  background-attachment: fixed;
+}
+.card { border-color: #ddcfb6; }
+.card h2 { font-family: var(--font-head); font-weight: 600; font-size: 17px; }
+textarea { background-image: repeating-linear-gradient(180deg,
+      transparent 0 25px, rgba(45,38,25,.06) 25px 26px); line-height: 26px; }
+.brand-mark { background: var(--accent); border-radius: 8px; }

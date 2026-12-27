@@ -1,0 +1,7 @@
+services:
+  atlas:
+    build: .
+    container_name: web-next-middleware
+    ports:
+      - "8108:8108"
+    restart: unless-stopped

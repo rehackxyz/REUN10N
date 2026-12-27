@@ -1,0 +1,7 @@
+services:
+  notebox:
+    build: .
+    container_name: pop-vault
+    ports:
+      - "8085:80"
+    restart: unless-stopped

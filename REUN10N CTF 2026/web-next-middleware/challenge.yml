@@ -1,0 +1,16 @@
+name: "atlas"
+author: "RE:UN10N"
+category: "web"
+description: |
+  A small team workspace. The dashboard is protected by middleware, and the
+  nightly data export is served by an internal route that only the load balancer
+  is supposed to call.
+
+  http://{{ host }}:8108/
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{m1ddl3w4r3_15_n0t_4_b0und4ry}'
+
+state: visible

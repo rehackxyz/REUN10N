@@ -1,0 +1,18 @@
+name: "Notebox"
+author: "RE:UN10N"
+category: "web"
+description: |
+  Notebox imports note bundles: base64 of a serialised Note or Draft. After the
+  last advisory the import path only accepts those two classes, and the
+  operator-facing review of that change passed.
+
+  The platform flag sits outside the web root. Get code execution.
+
+  http://{{ host }}:8085/
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{s3c0nd_0rd3r_un53r14l1z3_15_th3_r34l_bug}'
+
+state: visible

@@ -1,0 +1,7 @@
+services:
+  note:
+    build: .
+    container_name: pwn-ret2win
+    ports:
+      - "8101:1337"
+    restart: unless-stopped

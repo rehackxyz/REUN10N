@@ -1,0 +1,7 @@
+services:
+  expr:
+    build: .
+    container_name: nodejail-vm
+    ports:
+      - "8092:9999"
+    restart: unless-stopped

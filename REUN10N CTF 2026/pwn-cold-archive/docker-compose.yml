@@ -1,0 +1,7 @@
+services:
+  archive:
+    build: .
+    container_name: coldarchive
+    ports:
+      - "1337:1337"
+    restart: unless-stopped

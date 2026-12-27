@@ -1,0 +1,18 @@
+name: "Compiled Checker"
+author: "RE:UN10N"
+category: "rev"
+description: |
+  The same licence desk, shipped as bytecode only. No source in the handout,
+  and no plain text in the file.
+
+  You will need a Python 3.14 interpreter to load the .pyc (the same version
+  built it).
+
+  Bytecode in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{pyc_f1l3s_4r3_just_d4t4}'
+
+state: visible

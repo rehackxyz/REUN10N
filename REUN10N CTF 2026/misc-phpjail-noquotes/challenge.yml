@@ -1,0 +1,19 @@
+name: "paperdesk scratchpad"
+author: "RE:UN10N"
+category: "misc"
+description: |
+  A shared PHP scratchpad: one statement per connection, eval'd for you. The
+  reviewer asked for "no dangerous syntax", so the filter rejects both quote
+  characters, the backtick, and every dangerous function name it could think
+  of.
+
+  The flag is at /flag on the host.
+
+  nc {{ host }} 8093
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{ch4r_ch4r_ch4r_n0_qu0t3s_n33d3d}'
+
+state: visible

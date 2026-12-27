@@ -1,0 +1,7 @@
+services:
+  console:
+    build: .
+    container_name: rubyjail-wordbound
+    ports:
+      - "8094:9999"
+    restart: unless-stopped

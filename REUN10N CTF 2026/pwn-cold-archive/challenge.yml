@@ -1,0 +1,17 @@
+name: "Cold Archive"
+author: "RE:UN10N"
+category: "pwn"
+description: |
+  The vault appliance's ingest daemon holds up to sixteen blobs and lets an
+  operator inspect, amend and purge them. Auditing 2.4.1 was never on the
+  roadmap, so the purge path still keeps a pointer around after the free.
+  Get a shell and read /flag. You are given the exact libc from the image.
+
+  nc {{ host }} 1337
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{h34p_f50p_1s_n0_m4tch_f0r_4_c0ld_4rch1v3}'
+
+state: visible

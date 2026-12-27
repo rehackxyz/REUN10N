@@ -1,0 +1,15 @@
+name: "Three Pieces"
+author: "RE:UN10N"
+category: "mobile"
+description: |
+  Another build of the licence app. The licence is assembled at runtime from
+  numbered fragments, so searching the code for the whole thing finds nothing.
+
+  APK in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{thr33_p13c3s}'
+
+state: visible

@@ -1,0 +1,15 @@
+name: "Poster"
+author: "RE:UN10N"
+category: "misc"
+description: |
+  A promotional poster recovered from the paperdesk marketing archive. It looks
+  like noise, and it is: the message is in the noise.
+
+  Image in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{l5b_15_n0t_4_5t3g05auru5}'
+
+state: visible

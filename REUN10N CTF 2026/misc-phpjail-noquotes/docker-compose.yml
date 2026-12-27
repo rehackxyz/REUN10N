@@ -1,0 +1,7 @@
+services:
+  scratch:
+    build: .
+    container_name: phpjail-noquotes
+    ports:
+      - "8093:9999"
+    restart: unless-stopped

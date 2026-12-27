@@ -1,0 +1,18 @@
+name: "paperdesk console (ruby)"
+author: "RE:UN10N"
+category: "misc"
+description: |
+  A one-line Ruby console for an ops team. The filter was written to stop
+  method calls: `system`, `exec`, `send`, `public_send`, `method`, `call`,
+  `File`, `IO` and the usual names are rejected - as whole words.
+
+  The flag is at /flag on the host.
+
+  nc {{ host }} 8094
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{rubyj41l_w0rd_b0und4r13s_h4v3_g4ps}'
+
+state: visible

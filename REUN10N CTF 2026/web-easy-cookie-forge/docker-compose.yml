@@ -1,0 +1,7 @@
+services:
+  portal:
+    build: .
+    container_name: web-cookie-forge
+    ports:
+      - "8102:80"
+    restart: unless-stopped

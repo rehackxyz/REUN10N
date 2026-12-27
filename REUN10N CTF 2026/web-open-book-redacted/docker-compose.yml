@@ -1,0 +1,7 @@
+services:
+  handbook:
+    build: .
+    container_name: openbook-redacted
+    ports:
+      - "8081:80"
+    restart: unless-stopped

@@ -1,0 +1,18 @@
+name: "flowbench"
+author: "RE:UN10N"
+category: "web"
+description: |
+  An internal node-editor service. The editor validates a component before you
+  save it, so the server has to compile and run what you wrote.
+
+  The service is on an internal network and the docs say code validation "is
+  open to the internal network only".
+
+  http://{{ host }}:8107/
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{c0d3_v4l1d4t10n_15_st1ll_exec}'
+
+state: visible

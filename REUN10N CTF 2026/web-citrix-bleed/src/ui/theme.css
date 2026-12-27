@@ -1,0 +1,14 @@
+/* gateway appliance — deep navy, teal, monospace labels, no decoration. */
+:root {
+  --bg: #0a1622; --surface: #0f2033; --surface-2: #14283d; --border: #1e3a52;
+  --text: #dbe9f2; --muted: #7f9ab0; --accent: #2dd4bf; --accent-ink: #04211d;
+  --ok: #2dd4bf; --warn: #f5b64a; --danger: #ef6a6a;
+  --font-head: var(--mono); --radius: 3px; --radius-sm: 3px; --shadow-card: none;
+  --topbar-bg: #07111a; --head-transform: uppercase; --head-spacing: .1em;
+  --body-size: 14px;
+}
+.card h2 { font-size: 12px; color: var(--accent); letter-spacing: .12em; }
+.brand-mark { background: #10756a; color: #d9fffa; border-radius: 2px; }
+input, textarea { background: #081420; border-color: #1e3a52; }
+button { background: #10756a; color: #d9fffa; border: 1px solid #1a9c8d; }
+.badge { border-radius: 2px; text-transform: uppercase; font-size: 11px; letter-spacing: .08em; }

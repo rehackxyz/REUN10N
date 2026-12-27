@@ -1,0 +1,7 @@
+services:
+  handbook:
+    build: .
+    container_name: openbook-veil
+    ports:
+      - "8082:80"
+    restart: unless-stopped

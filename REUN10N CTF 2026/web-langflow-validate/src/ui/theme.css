@@ -1,0 +1,15 @@
+/* flowbench — developer tool: graphite IDE, Tokyo Night blue, mono first. */
+:root {
+  --bg: #16181d; --surface: #1b1e26; --surface-2: #21252f; --border: #2c313d;
+  --text: #c8d3f5; --muted: #7f8699; --accent: #7aa2f7; --accent-ink: #101319;
+  --ok: #9ece6a; --warn: #e0af68; --danger: #f7768e;
+  --font-body: var(--mono); --font-head: var(--mono);
+  --radius: 6px; --radius-sm: 5px; --shadow-card: none;
+  --topbar-bg: #12141a; --head-transform: uppercase; --head-spacing: .07em;
+  --body-size: 14px;
+}
+.card h2 { font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+textarea, pre, input { background: #12141a; }
+button { background: #2b3a5c; color: #c8d3f5; border: 1px solid #3d4d70; }
+button:hover { background: #33456b; }
+.badge { border-radius: 4px; }

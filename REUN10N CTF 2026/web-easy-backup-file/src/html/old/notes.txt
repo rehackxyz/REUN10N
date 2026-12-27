@@ -1,0 +1,5 @@
+migration notes
+---------------
+- status desk moved to the new host on the 14th
+- the old config is kept next to this file until the new deploy is signed off
+- do NOT delete /old until then

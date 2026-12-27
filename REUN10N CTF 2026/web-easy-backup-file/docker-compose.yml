@@ -1,0 +1,7 @@
+services:
+  desk:
+    build: .
+    container_name: web-backup-file
+    ports:
+      - "8103:80"
+    restart: unless-stopped

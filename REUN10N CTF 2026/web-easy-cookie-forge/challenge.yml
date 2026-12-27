@@ -1,0 +1,18 @@
+name: "Portal"
+author: "RE:UN10N"
+category: "web"
+description: |
+  An internal portal with a sign-in form and an admin area. The session is a
+  cookie the browser keeps for you - the frontend team liked not needing a
+  database.
+
+  The flag is on the admin page.
+
+  http://{{ host }}:8102/
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{c00k13s_4r3_n0t_4uth3nt1c4t10n}'
+
+state: visible

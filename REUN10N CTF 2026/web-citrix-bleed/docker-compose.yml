@@ -1,0 +1,7 @@
+services:
+  nsgw:
+    build: .
+    container_name: web-citrix-bleed
+    ports:
+      - "8110:8110"
+    restart: unless-stopped

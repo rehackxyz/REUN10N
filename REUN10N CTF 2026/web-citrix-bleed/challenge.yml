@@ -1,0 +1,15 @@
+name: "Gateway"
+author: "RE:UN10N"
+category: "web"
+description: |
+  A VPN gateway appliance, freshly patched to 14.1-43.56. It still answers a
+  malformed login with more than it should, and it has tenants.
+
+  http://{{ host }}:8110/
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{0v3rr34d_t0_s3ss10n_t0_1d0r}'
+
+state: visible

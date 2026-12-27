@@ -1,0 +1,16 @@
+/* open-book 2.1 (filtered) — paper: white sheet, black bar motif, red stamp. */
+:root {
+  --bg: #f2f1ee; --surface: #ffffff; --surface-2: #f6f5f2; --border: #d9d6d0;
+  --text: #171614; --muted: #6f6b64; --accent: #b3231f; --accent-ink: #ffffff;
+  --ok: #1b6b4a; --warn: #b3231f; --danger: #b3231f;
+  --font-head: Georgia, "Times New Roman", serif;
+  --radius: 2px; --radius-sm: 2px; --shadow-card: 0 2px 0 rgba(23,22,20,.06);
+  --topbar-bg: #171614; --head-spacing: 0;
+}
+.topbar, .topbar a, .topbar .who, .topbar .who b { color: #f6f5f2; }
+.topbar .nav a:hover { background: #2b2926; color: #fff; }
+.topbar .nav a[aria-current="page"] { background: #2b2926; color: #fff; }
+.brand-mark { background: #b3231f; color: #fff; }
+.badge.warn { background: #b3231f; color: #fff; border-color: #b3231f;
+  letter-spacing: .08em; text-transform: uppercase; font-size: 11px; }
+.card { border-color: #d9d6d0; }

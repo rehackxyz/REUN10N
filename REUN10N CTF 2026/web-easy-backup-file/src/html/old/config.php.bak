@@ -1,0 +1,9 @@
+<?php
+// paperdesk status desk — config (backup from the old host, 2026-03)
+// TODO: remove this once the rewrite ships. the staff token lives here because
+// the new app imports it and nobody wanted a second secret store.
+return [
+    'db_dsn'      => 'sqlite:/var/www/data/desk.sqlite',
+    'staff_token' => 'pd-m4int-7f3a91',
+    'flag_path'   => '/var/www/flag.txt',
+];

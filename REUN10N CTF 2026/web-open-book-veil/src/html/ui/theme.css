@@ -1,0 +1,13 @@
+/* open-book 2.2 (vault appliance) — console: charcoal, amber, tight mono labels. */
+:root {
+  --bg: #101317; --surface: #161a20; --surface-2: #1c222a; --border: #2a313b;
+  --text: #e9e4d8; --muted: #8d8577; --accent: #ffb000; --accent-ink: #14100a;
+  --ok: #7bd88f; --warn: #ffb000; --danger: #ff6b6b;
+  --font-head: var(--mono); --radius: 3px; --radius-sm: 3px; --shadow-card: none;
+  --topbar-bg: #0b0e12; --head-transform: uppercase; --head-spacing: .1em;
+}
+.card h2 { font-size: 12px; color: var(--accent); letter-spacing: .12em; }
+.brand-mark { background: #2a1f0a; color: var(--accent); border: 1px solid #4a3608; }
+table th { color: var(--accent); font-size: 11px; }
+code, pre { background: #0c1014; border-color: #232a33; color: #ffd28a; }
+.badge { border-radius: 3px; }

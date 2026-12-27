@@ -1,0 +1,22 @@
+/* Status Desk — operations: cool slate, indigo accent, data-dense. */
+:root {
+  --bg: #eef1f6; --surface: #ffffff; --surface-2: #f4f6fa; --border: #d7dde8;
+  --text: #111827; --muted: #566173; --accent: #4f46e5; --accent-ink: #ffffff;
+  --radius: 8px; --radius-sm: 6px;
+  --shadow-card: 0 1px 1px rgba(17,24,39,.04), 0 4px 14px rgba(17,24,39,.05);
+  --topbar-bg: #ffffff; --head-spacing: -.01em;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1117; --surface: #131a23; --surface-2: #182230; --border: #26313f;
+    --text: #e6edf6; --muted: #8b98ab; --accent: #8b8cff; --accent-ink: #0d1117;
+    --topbar-bg: #0d1117;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d1117; --surface: #131a23; --surface-2: #182230; --border: #26313f;
+  --text: #e6edf6; --muted: #8b98ab; --accent: #8b8cff; --accent-ink: #0d1117;
+  --topbar-bg: #0d1117;
+}
+.badge.ok { background: color-mix(in srgb, var(--ok) 12%, transparent); }
+table th { background: var(--surface-2); }

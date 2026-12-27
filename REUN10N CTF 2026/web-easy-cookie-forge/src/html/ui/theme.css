@@ -1,0 +1,21 @@
+/* Portal — minimal light: thin borders, no shadows, quiet blue, generous air. */
+:root {
+  --bg: #ffffff; --surface: #ffffff; --surface-2: #f7f8fa; --border: #e6e8ee;
+  --text: #14161a; --muted: #6b7280; --accent: #2b59ff; --accent-ink: #ffffff;
+  --radius: 6px; --radius-sm: 6px; --shadow-card: none; --topbar-bg: #ffffff;
+  --head-spacing: -.02em; --body-size: 15px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b0c0f; --surface: #0b0c0f; --surface-2: #14161b; --border: #23262e;
+    --text: #f2f4f8; --muted: #9aa3b2; --accent: #7d9bff; --accent-ink: #0b0c0f;
+    --shadow-card: none; --topbar-bg: #0b0c0f;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b0c0f; --surface: #0b0c0f; --surface-2: #14161b; --border: #23262e;
+  --text: #f2f4f8; --muted: #9aa3b2; --accent: #7d9bff; --accent-ink: #0b0c0f;
+  --shadow-card: none; --topbar-bg: #0b0c0f;
+}
+.card { border-color: var(--border); }
+.topbar { border-bottom-width: 1px; }

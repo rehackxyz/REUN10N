@@ -1,0 +1,7 @@
+services:
+  flowbench:
+    build: .
+    container_name: web-langflow-validate
+    ports:
+      - "8107:8107"
+    restart: unless-stopped

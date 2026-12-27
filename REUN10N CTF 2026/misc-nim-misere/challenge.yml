@@ -1,0 +1,18 @@
+name: "coldstore vault"
+author: "RE:UN10N"
+category: "misc"
+description: |
+  The vault's console is a Nim table: four heaps, take any number from exactly
+  one heap per turn, and the player who takes the last token loses the round.
+  The dealer plays perfectly and resets the streak on any loss.
+
+  Win six rounds in a row.
+
+  nc {{ host }} 8096
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{m1s3r3_n1m_1s_n0t_n0rm4l_n1m}'
+
+state: visible

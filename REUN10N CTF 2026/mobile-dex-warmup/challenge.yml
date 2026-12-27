@@ -1,0 +1,16 @@
+name: "Keystone Notes"
+author: "RE:UN10N"
+category: "mobile"
+description: |
+  Keystone Notes ships a vault that "only the app knows how to open". The
+  vendor says the key never leaves the process. You have the APK and nothing
+  else: find the vault key.
+
+  No device is required - an emulator or a decompiler will both get you there.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{unp4ck_th3_d3x_b3f0r3_y0u_run_1t}'
+
+state: visible

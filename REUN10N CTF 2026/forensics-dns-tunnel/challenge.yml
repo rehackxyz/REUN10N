@@ -1,0 +1,16 @@
+name: "Night Shift"
+author: "RE:UN10N"
+category: "forensics"
+description: |
+  A ten minute span from one workstation's switch port, captured by the SOC
+  after a storage graph spiked at 02:40. Most of it is ordinary: resolver
+  lookups, a little intranet HTTP, a few pings.
+
+  Something left the network. Recover it from the capture.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{dns_1s_4_f1l3_tr4nsf3r_pr0t0c0l_4ft3r_4ll}'
+
+state: visible

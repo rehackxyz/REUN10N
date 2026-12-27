@@ -1,0 +1,7 @@
+services:
+  vault:
+    build: .
+    container_name: nim-misere
+    ports:
+      - "8096:9999"
+    restart: unless-stopped

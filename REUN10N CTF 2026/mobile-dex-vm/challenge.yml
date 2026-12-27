@@ -1,0 +1,16 @@
+name: "Coldstore Lathe"
+author: "RE:UN10N"
+category: "mobile"
+description: |
+  Coldstore Lathe does not check a key and does not store one: it carries a
+  program for a small stack machine that lives in the DEX, feeds it an
+  encrypted blob, and shows whatever the machine cuts out.
+
+  Recover the key. Nothing runs it for you, and no device is required.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{byt3c0d3_1s_just_d4t4_w1th_4n_1nt3rpr3t3r}'
+
+state: visible

@@ -1,0 +1,16 @@
+name: "Coldstore Field"
+author: "RE:UN10N"
+category: "mobile"
+description: |
+  A support engineer pulled an `adb backup` off a field phone to debug a sync
+  problem, and attached it to a ticket along with the app that wrote it. The
+  backup was never deleted. Recover the field note.
+
+  Nothing to run: the APK and the backup are the whole challenge.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{b4ckups_4r3_pl41nt3xt_1f_y0u_l3t_th3m_b3}'
+
+state: visible

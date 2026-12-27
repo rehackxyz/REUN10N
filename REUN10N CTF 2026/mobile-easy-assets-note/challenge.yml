@@ -1,0 +1,15 @@
+name: "Field Note"
+author: "RE:UN10N"
+category: "mobile"
+description: |
+  A field-notes app recovered from a decommissioned handset. It displays one
+  bundled note and nothing else.
+
+  APK in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{4pks_4r3_z1p_f1l3s_w1th_4_d3x}'
+
+state: visible

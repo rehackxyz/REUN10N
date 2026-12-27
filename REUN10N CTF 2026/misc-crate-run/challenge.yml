@@ -1,0 +1,18 @@
+name: "crate-run"
+author: "RE:UN10N"
+category: "misc"
+description: |
+  A three-room crate game, shipped as a binary. Push every crate onto a goal in
+  each room and the program prints the vault code.
+
+  Playing three rooms by hand is possible. Playing them and getting the code is
+  the point.
+
+  Binary in the handout; run it locally.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{s0k0b4n_b0ts_n33d_re4l_s34rch}'
+
+state: visible

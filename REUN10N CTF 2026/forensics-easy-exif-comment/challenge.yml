@@ -1,0 +1,16 @@
+name: "Loading Bay"
+author: "RE:UN10N"
+category: "forensics"
+description: |
+  A photo of a site that has since been emptied out. The image was scrubbed of
+  location data before it was released, which the release notes describe as
+  "metadata removed".
+
+  JPEG in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{3x1f_15_4_f1l3_1n51d3_4_f1l3}'
+
+state: visible

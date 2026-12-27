@@ -1,0 +1,15 @@
+name: "Native Check"
+author: "RE:UN10N"
+category: "mobile"
+description: |
+  The licence check was moved into a native library "for performance". The
+  licence came along with it.
+
+  APK in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{n4t1v3_l1b5_tr4v3l_w1th_th3_4pk}'
+
+state: visible

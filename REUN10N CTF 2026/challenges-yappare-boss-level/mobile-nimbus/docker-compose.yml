@@ -1,0 +1,6 @@
+services:
+  gateway:
+    build: ./src/service
+    ports:
+      - "8124:8124"
+    restart: unless-stopped

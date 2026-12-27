@@ -1,0 +1,18 @@
+name: "Countdown"
+author: "RE:UN10N"
+category: "forensics"
+description: |
+  A ministry employee received a "Happy New Year 2025" email. The attachment
+  was quarantined by the mail gateway before anyone opened it.
+
+  You are handed the attachment. Investigate it and work out what the dropper
+  does.
+
+  Handout: New_Year_2025.zip
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{4c1d7f02_9e2b6a41_a75f0c36_d03e8b19_1f6a4c8d}'
+
+state: visible

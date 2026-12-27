@@ -1,0 +1,15 @@
+name: "Kestrel"
+author: "RE:UN10N"
+category: "web"
+description: |
+  Kestrel Rescue runs a wildlife intake log with a sortable reporting view for
+  staff. The platform flag sits outside the web root.
+
+  http://{{ host }}:8099/
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{0rd3r_by_t0_c0nf1g_t0_d0ck3r_s0ck_r00t}'
+
+state: visible

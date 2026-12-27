@@ -1,0 +1,16 @@
+name: "Kobold's Vault"
+author: "RE:UN10N"
+category: "pwn"
+description: |
+  A playable terminal RPG: scavenge the kobold warrens, barter for gear, and
+  try to open the grand vault of the kobold king. The vault does not open from
+  where you are standing, but the game binary is yours to take apart.
+
+  Local handout: run `./game`. No networking.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{k0b0ld_0v3rfl0w_0p3n5_th3_v4ult}'
+
+state: visible

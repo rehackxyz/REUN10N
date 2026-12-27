@@ -1,0 +1,17 @@
+name: "Nimbus"
+author: "RE:UN10N"
+category: "mobile"
+description: |
+  Nimbus is Northwind's internal notes app. A recovery code lives in the app's
+  private storage, and the Nimbus recovery gateway exchanges a valid code for
+  the flag.
+
+  Gateway: http://{{ host }}:8124/
+  Handout: nimbus.apk (`adb install nimbus.apk`)
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{1nt3nt_r3d1r3ct10n_v14_w3bv13w_js_1nt3rf4c3}'
+
+state: visible

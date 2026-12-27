@@ -1,0 +1,27 @@
+services:
+  db:
+    build:
+      context: .
+      dockerfile: src/db/Dockerfile
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: k3str3l-db-pass
+      POSTGRES_DB: kestrel
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: src/web/Dockerfile
+    environment:
+      DB_HOST: db
+      POSTGRES_DB: kestrel
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: k3str3l-db-pass
+    ports:
+      - "8099:8099"
+    depends_on:
+      - db
+    restart: unless-stopped

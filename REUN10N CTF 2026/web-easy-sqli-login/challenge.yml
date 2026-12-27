@@ -1,0 +1,15 @@
+name: "Staff Desk"
+author: "RE:UN10N"
+category: "web"
+description: |
+  A staff sign-in page with two accounts: a technician and an admin. The admin
+  password is 16 random bytes, so nobody is going to guess it.
+
+  http://{{ host }}:8104/
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{qu3ry_bu1ld1ng_15_not_4_f0rm4tt1ng}'
+
+state: visible

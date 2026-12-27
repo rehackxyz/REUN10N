@@ -1,0 +1,13 @@
+paperdesk transit log — recovered ciphertexts
+each entry is base64 of one message, encrypted with the same pad
+the pad was never reused, we are told
+
+0: ZKaLImgur5nhAiaPb4zTvpXmgEX8PHZUp+yTdvyP1beDrhl3rahNTGjcrtoGzGnI/oCGBM5Qettx4p22LSWPhDGG4ME=
+1: ZbeHP3M58MuoSjuXZ8nMv9SgwBe/cGMRoPvQZ+eZ1aGDqB9m+ulQH3iO4YsWgiza45OAT9NWeNsppcm/eT6IxzSC9oxUqA==
+2: ZbeJIntvo8KiBHygdtjQ+eqigBaSaG0AoqvsM6G1wYySqUZc+fhUXweaoIpL
+3: YbeEMnIvtcrzEzzfdoHY6se3xB6sf39cpPbHIuaFgKeDrFZi/7tQGj2ZtJpDhTrY7ZjJT8xbeIs45dWyeT6Cg3mM6ooS
+4: QLfKInU4ten3BT+TZ8nSrJWm3BftSXRYtf3XIseelKeDrVoj5KcZAyqO8ZwWlCac6o6XAodfPZZ349j3KTScgTyA8M9p6LNdTN+vbPrgcT+c5QcJDdeE4fW09JvqIB1S7C4t9KM5QheCWMWu+tZA3zq/bUVf0CEMKTzfVmSf8KNdUWv8N1/iPE7Xo665xIYTu5mOyq91DmDiVPBqvKjNH/yN4lVXR9+2bK2gq6Z/IuFN0O3MLktqbH8mXdL1zoItyA9l4yTDuQ+ZoOS6JgQb/N5fYJmCtGmKmNpY+FgiqL+PH8Rb8lb8xUmZBwf2m/EVwK/Px0aT5gYWhm7IJ9jrFIWV+/CSJqVNARdFDTP7Ngw4UEShdrf5B9RGdrWDxCArlVuo1dce00arxZJHv3f2W5tPIndt4mOVtR/JHZGzdNiRKIvce1H7
+5: eb2eMz0p+pnhDyOZOMnPpcGzwBftaHJU4ezBY/qZnKfGtRN6rahfGD2YtJpehWnR5YaXDtNXcpU48tK6KT2LkzyQqg==
+
+for reference, the original vendor memo (message of record):
+We the People of the United States, in order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.

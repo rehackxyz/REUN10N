@@ -1,0 +1,8 @@
+paperdesk key exchange, captured parameters
+p = 1043086283671
+g = 5
+A = 389994554024        # alice public
+B = 770012643587        # bob public
+ciphertext = 13cc4370e6e67ad87693e7399dc9264ff9c83c6ac098053caf203673318ef350d9ab75dc051a
+# the session key is sha256(shared_secret || counter) as a keystream
+# shared_secret is an integer; counter is a 4-byte big-endian block index

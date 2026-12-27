@@ -1,0 +1,17 @@
+name: "Loose Threads"
+author: "RE:UN10N"
+category: "crypto"
+description: |
+  coldstore-sign 2.4.1 signs operator attestations with secp256k1 ECDSA, and
+  every signature carries the RNG health byte the fleet uses to spot a
+  degrading entropy source. You have a captured transcript of 48 signatures
+  and the vault blob that was sealed under the signing key. Recover the key.
+
+  No service. Read dist/transcript.json and dist/vault.enc.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{0n3_byt3_p3r_s1gn4tur3_1s_3n0ugh}'
+
+state: visible

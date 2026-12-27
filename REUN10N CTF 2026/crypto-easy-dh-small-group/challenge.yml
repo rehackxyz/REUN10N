@@ -1,0 +1,15 @@
+name: "Key Exchange"
+author: "RE:UN10N"
+category: "crypto"
+description: |
+  A captured Diffie-Hellman handshake and the ciphertext that followed it. The
+  team is proud of having used DH at all.
+
+  Handshake in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{4_40_b1t_gr0up_15_n0t_4_gr0up}'
+
+state: visible

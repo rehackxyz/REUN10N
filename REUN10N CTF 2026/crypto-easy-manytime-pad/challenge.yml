@@ -1,0 +1,16 @@
+name: "Transit Log"
+author: "RE:UN10N"
+category: "crypto"
+description: |
+  Six messages from a transit log, each encrypted with "the" one-time pad. The
+  vendor assures us the pad was used exactly once. One message is also quoted
+  in full in the handout.
+
+  Ciphertexts in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{0n3_t1m3_p4d_tw1c3_15_4_tw0_t1m3_p4d}'
+
+state: visible

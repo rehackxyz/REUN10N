@@ -1,0 +1,19 @@
+name: "Extract"
+author: "RE:UN10N"
+category: "geosint"
+description: |
+  An Overpass extract of one square kilometre of Paris, with tags and geometry.
+  The target is described by its map attributes: the structure tagged both
+  building=tower and tourism=attraction.
+
+  Report the centre of its footprint to four decimals in the flag format
+  described in the handout (latitude, hemisphere, longitude, hemisphere).
+
+  JSON extract in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{48.8583_N_2.2945_E}'
+
+state: visible

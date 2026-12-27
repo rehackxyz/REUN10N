@@ -1,0 +1,7 @@
+services:
+  desk:
+    build: .
+    container_name: web-sqli-login
+    ports:
+      - "8104:80"
+    restart: unless-stopped

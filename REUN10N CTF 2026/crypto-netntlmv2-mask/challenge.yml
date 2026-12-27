@@ -1,0 +1,16 @@
+name: "Rogue Share"
+author: "RE:UN10N"
+category: "crypto"
+description: |
+  A backup service account authenticated to a rogue SMB share. The capture is
+  one NetNTLMv2 exchange: challenge, response and blob. The account's owner has
+  a birthday in the nineties.
+
+  Everything needed is in the handout: the hash and the wordlist extract.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{sunshine1987}'
+
+state: visible

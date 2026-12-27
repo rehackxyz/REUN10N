@@ -1,0 +1,7 @@
+services:
+  console:
+    build: .
+    container_name: luajail-sandbox
+    ports:
+      - "8095:9999"
+    restart: unless-stopped

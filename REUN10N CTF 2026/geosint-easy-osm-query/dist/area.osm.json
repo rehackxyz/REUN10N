@@ -1,0 +1,7912 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API (subset, committed for offline use)",
+ "attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0 \u2014 https://www.openstreetmap.org/copyright",
+ "note": "extract around the Eiffel Tower, geometry included",
+ "elements": [
+  {
+   "type": "way",
+   "id": 4038483,
+   "bounds": {
+    "minlat": 48.8552714,
+    "minlon": 2.289546,
+    "maxlat": 48.856161,
+    "maxlon": 2.2931026
+   },
+   "nodes": [
+    661233,
+    2477903481,
+    6182156820,
+    6182156812,
+    158833621,
+    2484772350,
+    2484772354,
+    6188300331,
+    36485460
+   ],
+   "geometry": [
+    {
+     "lat": 48.8552714,
+     "lon": 2.289546
+    },
+    {
+     "lat": 48.8552951,
+     "lon": 2.2898174
+    },
+    {
+     "lat": 48.8554185,
+     "lon": 2.2918312
+    },
+    {
+     "lat": 48.8554384,
+     "lon": 2.292176
+    },
+    {
+     "lat": 48.8554692,
+     "lon": 2.2922783
+    },
+    {
+     "lat": 48.8554931,
+     "lon": 2.2923403
+    },
+    {
+     "lat": 48.855536,
+     "lon": 2.2924036
+    },
+    {
+     "lat": 48.8560778,
+     "lon": 2.2930051
+    },
+    {
+     "lat": 48.856161,
+     "lon": 2.2931026
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Rue Jean Rey",
+    "name:etymology:wikidata": "Q27339894",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 4039282,
+   "bounds": {
+    "minlat": 48.8574394,
+    "minlon": 2.2910719,
+    "maxlat": 48.8578402,
+    "maxlon": 2.2917358
+   },
+   "nodes": [
+    11813216445,
+    12598087125,
+    1224673041,
+    36485756
+   ],
+   "geometry": [
+    {
+     "lat": 48.8574394,
+     "lon": 2.2910719
+    },
+    {
+     "lat": 48.8575564,
+     "lon": 2.2912798
+    },
+    {
+     "lat": 48.8575916,
+     "lon": 2.2913402
+    },
+    {
+     "lat": 48.8578402,
+     "lon": 2.2917358
+    }
+   ],
+   "tags": {
+    "cycleway:right": "lane",
+    "dual_carriageway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 4039622,
+   "bounds": {
+    "minlat": 48.8585892,
+    "minlon": 2.2963445,
+    "maxlat": 48.8588711,
+    "maxlon": 2.2967729
+   },
+   "nodes": [
+    133129321,
+    2705349984
+   ],
+   "geometry": [
+    {
+     "lat": 48.8585892,
+     "lon": 2.2963445
+    },
+    {
+     "lat": 48.8588711,
+     "lon": 2.2967729
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "maxspeed": "walk",
+    "name": "Avenue Silvestre de Sacy",
+    "name:etymology:wikidata": "Q507774",
+    "note": "Silvestre avec un i et pas un y (v\u00e9rifi\u00e9 sur wikip\u00e9dia)",
+    "oneway": "yes",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 4039889,
+   "bounds": {
+    "minlat": 48.8552714,
+    "minlon": 2.289546,
+    "maxlat": 48.8572501,
+    "maxlon": 2.2906977
+   },
+   "nodes": [
+    6046794804,
+    1943840427,
+    146648456,
+    1943840426,
+    661231,
+    6046794806,
+    6046794805,
+    661232,
+    6046794807,
+    12523272433,
+    2386532798,
+    661233
+   ],
+   "geometry": [
+    {
+     "lat": 48.8572501,
+     "lon": 2.2906977
+    },
+    {
+     "lat": 48.8572114,
+     "lon": 2.2906454
+    },
+    {
+     "lat": 48.8571308,
+     "lon": 2.2905559
+    },
+    {
+     "lat": 48.8570461,
+     "lon": 2.2904621
+    },
+    {
+     "lat": 48.8569354,
+     "lon": 2.2903507
+    },
+    {
+     "lat": 48.8567772,
+     "lon": 2.2902306
+    },
+    {
+     "lat": 48.8566255,
+     "lon": 2.2901256
+    },
+    {
+     "lat": 48.8565086,
+     "lon": 2.2900641
+    },
+    {
+     "lat": 48.8562453,
+     "lon": 2.2899541
+    },
+    {
+     "lat": 48.8558484,
+     "lon": 2.2898006
+    },
+    {
+     "lat": 48.8554408,
+     "lon": 2.2896424
+    },
+    {
+     "lat": 48.8552714,
+     "lon": 2.289546
+    }
+   ],
+   "tags": {
+    "cycleway:both": "separate",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 4527650,
+   "bounds": {
+    "minlat": 48.8548767,
+    "minlon": 2.29638,
+    "maxlat": 48.8550377,
+    "maxlon": 2.2966149
+   },
+   "nodes": [
+    21378258,
+    6188300329,
+    2070900602
+   ],
+   "geometry": [
+    {
+     "lat": 48.8548767,
+     "lon": 2.29638
+    },
+    {
+     "lat": 48.8549354,
+     "lon": 2.2964657
+    },
+    {
+     "lat": 48.8550377,
+     "lon": 2.2966149
+    }
+   ],
+   "tags": {
+    "cycleway": "no",
+    "dual_carriageway": "yes",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue Joseph Bouvard",
+    "name:etymology:wikidata": "Q3184174",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 4630986,
+   "bounds": {
+    "minlat": 48.8598897,
+    "minlon": 2.2966247,
+    "maxlat": 48.8598976,
+    "maxlon": 2.2966374
+   },
+   "nodes": [
+    34845763,
+    5654191041
+   ],
+   "geometry": [
+    {
+     "lat": 48.8598976,
+     "lon": 2.2966247
+    },
+    {
+     "lat": 48.8598897,
+     "lon": 2.2966374
+    }
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "30",
+    "name": "Avenue de la Bourdonnais",
+    "name:etymology:wikidata": "Q828583",
+    "name:zh": "\u62c9\u5e03\u5c14\u591a\u5185\u5927\u9053",
+    "smoothness": "good",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 5013364,
+   "bounds": {
+    "minlat": 48.8574753,
+    "minlon": 2.2933119,
+    "maxlat": 48.8590453,
+    "maxlon": 2.2956897
+   },
+   "nodes": [
+    33388356,
+    639613234,
+    639613207,
+    33388327,
+    639613243,
+    828530561,
+    33388329,
+    3139588816,
+    3422228276,
+    3139781236,
+    3422228277,
+    828533301,
+    3139588819,
+    3139564403,
+    3139564405,
+    3139624571,
+    33388330,
+    3139564410,
+    33388332,
+    3139564415,
+    3139564417,
+    335600369,
+    3139564421,
+    33388333,
+    3139564425,
+    3139564426,
+    33388334,
+    828532883,
+    3422228396,
+    3139564427,
+    3422228292,
+    828530751,
+    33388335,
+    828532365,
+    639613322,
+    33388336,
+    4468710855,
+    4468710856,
+    639613336,
+    828530379,
+    33388337,
+    828530646,
+    3422228403,
+    3139781279,
+    3139781276,
+    3139564531,
+    33388338,
+    3139564534,
+    33388339,
+    335600372,
+    3139564541,
+    33388340,
+    641972287,
+    3139564546,
+    335600368,
+    3139564549,
+    3139564551,
+    3139781284,
+    3422228439,
+    9947805782,
+    828531786,
+    828530539,
+    828531926,
+    828530955,
+    639613303,
+    33388343,
+    3422228470,
+    9947805777,
+    639613276,
+    828529970,
+    828533385,
+    828530987,
+    828530580,
+    13820313731,
+    828532951,
+    3422228448,
+    3422228197,
+    3422228443,
+    33388345,
+    3139564552,
+    3139564550,
+    3139624572,
+    3139564547,
+    3139564545,
+    3422228407,
+    33388346,
+    3139564540,
+    3139564538,
+    3139564536,
+    3139564535,
+    335600371,
+    33388347,
+    33388348,
+    639613263,
+    828530524,
+    828530083,
+    828532753,
+    828530713,
+    639613264,
+    33388350,
+    639613214,
+    828530347,
+    33388351,
+    828532987,
+    3423751744,
+    3139781246,
+    33388352,
+    33388353,
+    3139781254,
+    3139781253,
+    3139564423,
+    3139564420,
+    335600370,
+    3139564416,
+    3139564414,
+    3139564412,
+    33388354,
+    3139564409,
+    3139564407,
+    641972277,
+    3139564404,
+    3139564402,
+    3139781237,
+    33388355,
+    3423751743,
+    828532221,
+    828530849,
+    828530005,
+    33388356
+   ],
+   "geometry": [
+    {
+     "lat": 48.8576248,
+     "lon": 2.2942817
+    },
+    {
+     "lat": 48.8576181,
+     "lon": 2.2942926
+    },
+    {
+     "lat": 48.8575069,
+     "lon": 2.2944653
+    },
+    {
+     "lat": 48.8574753,
+     "lon": 2.2945144
+    },
+    {
+     "lat": 48.8576291,
+     "lon": 2.2947414
+    },
+    {
+     "lat": 48.8576392,
+     "lon": 2.294725
+    },
+    {
+     "lat": 48.857651,
+     "lon": 2.2947426
+    },
+    {
+     "lat": 48.8576751,
+     "lon": 2.294706
+    },
+    {
+     "lat": 48.8576696,
+     "lon": 2.294698
+    },
+    {
+     "lat": 48.8576782,
+     "lon": 2.2946846
+    },
+    {
+     "lat": 48.8576865,
+     "lon": 2.2946744
+    },
+    {
+     "lat": 48.8576957,
+     "lon": 2.2946881
+    },
+    {
+     "lat": 48.857717,
+     "lon": 2.2946548
+    },
+    {
+     "lat": 48.8577213,
+     "lon": 2.2946554
+    },
+    {
+     "lat": 48.8577905,
+     "lon": 2.2946713
+    },
+    {
+     "lat": 48.8578393,
+     "lon": 2.2946982
+    },
+    {
+     "lat": 48.8578585,
+     "lon": 2.2947088
+    },
+    {
+     "lat": 48.8579196,
+     "lon": 2.2947529
+    },
+    {
+     "lat": 48.8579803,
+     "lon": 2.2948133
+    },
+    {
+     "lat": 48.85803,
+     "lon": 2.2948836
+    },
+    {
+     "lat": 48.8580637,
+     "lon": 2.2949462
+    },
+    {
+     "lat": 48.8580923,
+     "lon": 2.2950051
+    },
+    {
+     "lat": 48.85812,
+     "lon": 2.2950719
+    },
+    {
+     "lat": 48.8581406,
+     "lon": 2.2951347
+    },
+    {
+     "lat": 48.8581564,
+     "lon": 2.2951996
+    },
+    {
+     "lat": 48.8581663,
+     "lon": 2.2952689
+    },
+    {
+     "lat": 48.8581699,
+     "lon": 2.295334
+    },
+    {
+     "lat": 48.8581518,
+     "lon": 2.2953613
+    },
+    {
+     "lat": 48.8581604,
+     "lon": 2.2953739
+    },
+    {
+     "lat": 48.8581497,
+     "lon": 2.2953965
+    },
+    {
+     "lat": 48.8581464,
+     "lon": 2.2954016
+    },
+    {
+     "lat": 48.8581409,
+     "lon": 2.2953933
+    },
+    {
+     "lat": 48.8581172,
+     "lon": 2.2954304
+    },
+    {
+     "lat": 48.8581285,
+     "lon": 2.2954473
+    },
+    {
+     "lat": 48.8581182,
+     "lon": 2.2954631
+    },
+    {
+     "lat": 48.8582718,
+     "lon": 2.2956897
+    },
+    {
+     "lat": 48.8582954,
+     "lon": 2.295653
+    },
+    {
+     "lat": 48.85834,
+     "lon": 2.2955837
+    },
+    {
+     "lat": 48.8584212,
+     "lon": 2.2954575
+    },
+    {
+     "lat": 48.858411,
+     "lon": 2.2954416
+    },
+    {
+     "lat": 48.8584227,
+     "lon": 2.2954238
+    },
+    {
+     "lat": 48.8583981,
+     "lon": 2.2953878
+    },
+    {
+     "lat": 48.858395,
+     "lon": 2.2953925
+    },
+    {
+     "lat": 48.8583857,
+     "lon": 2.2953701
+    },
+    {
+     "lat": 48.8583779,
+     "lon": 2.2953419
+    },
+    {
+     "lat": 48.8583737,
+     "lon": 2.2953057
+    },
+    {
+     "lat": 48.8583776,
+     "lon": 2.2952111
+    },
+    {
+     "lat": 48.858403,
+     "lon": 2.2951081
+    },
+    {
+     "lat": 48.8584326,
+     "lon": 2.2950157
+    },
+    {
+     "lat": 48.8584723,
+     "lon": 2.2949284
+    },
+    {
+     "lat": 48.8584961,
+     "lon": 2.2948889
+    },
+    {
+     "lat": 48.8585613,
+     "lon": 2.2947988
+    },
+    {
+     "lat": 48.8586003,
+     "lon": 2.2947558
+    },
+    {
+     "lat": 48.8586446,
+     "lon": 2.2947144
+    },
+    {
+     "lat": 48.8586886,
+     "lon": 2.294682
+    },
+    {
+     "lat": 48.8587289,
+     "lon": 2.2946605
+    },
+    {
+     "lat": 48.8587747,
+     "lon": 2.2946462
+    },
+    {
+     "lat": 48.8587962,
+     "lon": 2.294644
+    },
+    {
+     "lat": 48.8588051,
+     "lon": 2.2946462
+    },
+    {
+     "lat": 48.8588068,
+     "lon": 2.2946486
+    },
+    {
+     "lat": 48.8588392,
+     "lon": 2.2946958
+    },
+    {
+     "lat": 48.858849,
+     "lon": 2.294681
+    },
+    {
+     "lat": 48.8588737,
+     "lon": 2.2947169
+    },
+    {
+     "lat": 48.858885,
+     "lon": 2.2946988
+    },
+    {
+     "lat": 48.8588961,
+     "lon": 2.2947154
+    },
+    {
+     "lat": 48.8590453,
+     "lon": 2.2944834
+    },
+    {
+     "lat": 48.8589771,
+     "lon": 2.2943809
+    },
+    {
+     "lat": 48.8589703,
+     "lon": 2.2943708
+    },
+    {
+     "lat": 48.8588932,
+     "lon": 2.2942571
+    },
+    {
+     "lat": 48.8588824,
+     "lon": 2.2942741
+    },
+    {
+     "lat": 48.8588708,
+     "lon": 2.2942567
+    },
+    {
+     "lat": 48.8588493,
+     "lon": 2.2942893
+    },
+    {
+     "lat": 48.8588539,
+     "lon": 2.2942962
+    },
+    {
+     "lat": 48.8588504,
+     "lon": 2.2942997
+    },
+    {
+     "lat": 48.8588426,
+     "lon": 2.2942884
+    },
+    {
+     "lat": 48.8588276,
+     "lon": 2.2943123
+    },
+    {
+     "lat": 48.858821,
+     "lon": 2.2943228
+    },
+    {
+     "lat": 48.8588174,
+     "lon": 2.2943284
+    },
+    {
+     "lat": 48.8588125,
+     "lon": 2.2943315
+    },
+    {
+     "lat": 48.8588018,
+     "lon": 2.2943333
+    },
+    {
+     "lat": 48.8587327,
+     "lon": 2.2943166
+    },
+    {
+     "lat": 48.8586978,
+     "lon": 2.294301
+    },
+    {
+     "lat": 48.8586648,
+     "lon": 2.2942783
+    },
+    {
+     "lat": 48.8586191,
+     "lon": 2.2942406
+    },
+    {
+     "lat": 48.858577,
+     "lon": 2.2942064
+    },
+    {
+     "lat": 48.8585464,
+     "lon": 2.2941734
+    },
+    {
+     "lat": 48.8584943,
+     "lon": 2.2941015
+    },
+    {
+     "lat": 48.8584609,
+     "lon": 2.2940384
+    },
+    {
+     "lat": 48.8584325,
+     "lon": 2.2939792
+    },
+    {
+     "lat": 48.8584052,
+     "lon": 2.293912
+    },
+    {
+     "lat": 48.8583828,
+     "lon": 2.2938415
+    },
+    {
+     "lat": 48.8583695,
+     "lon": 2.293784
+    },
+    {
+     "lat": 48.8583599,
+     "lon": 2.2937145
+    },
+    {
+     "lat": 48.8583593,
+     "lon": 2.2936514
+    },
+    {
+     "lat": 48.8583846,
+     "lon": 2.2936122
+    },
+    {
+     "lat": 48.8583807,
+     "lon": 2.293606
+    },
+    {
+     "lat": 48.8584044,
+     "lon": 2.2935688
+    },
+    {
+     "lat": 48.8583929,
+     "lon": 2.2935515
+    },
+    {
+     "lat": 48.8584028,
+     "lon": 2.293536
+    },
+    {
+     "lat": 48.858248,
+     "lon": 2.2933119
+    },
+    {
+     "lat": 48.8581003,
+     "lon": 2.2935432
+    },
+    {
+     "lat": 48.8581099,
+     "lon": 2.2935574
+    },
+    {
+     "lat": 48.8581004,
+     "lon": 2.2935712
+    },
+    {
+     "lat": 48.8581232,
+     "lon": 2.2936112
+    },
+    {
+     "lat": 48.8581249,
+     "lon": 2.2936086
+    },
+    {
+     "lat": 48.8581262,
+     "lon": 2.293611
+    },
+    {
+     "lat": 48.8581385,
+     "lon": 2.2936415
+    },
+    {
+     "lat": 48.8581477,
+     "lon": 2.293672
+    },
+    {
+     "lat": 48.8581504,
+     "lon": 2.2937035
+    },
+    {
+     "lat": 48.858149,
+     "lon": 2.293734
+    },
+    {
+     "lat": 48.8581439,
+     "lon": 2.2937827
+    },
+    {
+     "lat": 48.8581182,
+     "lon": 2.2938856
+    },
+    {
+     "lat": 48.8580882,
+     "lon": 2.2939778
+    },
+    {
+     "lat": 48.8580483,
+     "lon": 2.2940648
+    },
+    {
+     "lat": 48.8579991,
+     "lon": 2.2941435
+    },
+    {
+     "lat": 48.8579588,
+     "lon": 2.2941937
+    },
+    {
+     "lat": 48.8579197,
+     "lon": 2.2942364
+    },
+    {
+     "lat": 48.8578753,
+     "lon": 2.2942775
+    },
+    {
+     "lat": 48.8578312,
+     "lon": 2.2943096
+    },
+    {
+     "lat": 48.8577908,
+     "lon": 2.2943307
+    },
+    {
+     "lat": 48.857745,
+     "lon": 2.2943447
+    },
+    {
+     "lat": 48.8577118,
+     "lon": 2.2943478
+    },
+    {
+     "lat": 48.8576885,
+     "lon": 2.2943394
+    },
+    {
+     "lat": 48.8576773,
+     "lon": 2.2943306
+    },
+    {
+     "lat": 48.8576677,
+     "lon": 2.2943205
+    },
+    {
+     "lat": 48.8576707,
+     "lon": 2.2943158
+    },
+    {
+     "lat": 48.8576465,
+     "lon": 2.2942802
+    },
+    {
+     "lat": 48.8576355,
+     "lon": 2.2942977
+    },
+    {
+     "lat": 48.8576248,
+     "lon": 2.2942817
+    }
+   ],
+   "tags": {
+    "3dmr": "4",
+    "addr:city": "Paris",
+    "addr:housenumber": "5",
+    "addr:postcode": "75007",
+    "addr:street": "Avenue Anatole France",
+    "alt_name:sr": "\u0410\u0458\u0444\u0435\u043b\u043e\u0432 \u0442\u043e\u0440\u0430\u045a",
+    "alt_name:zh-Hans": "\u5df4\u9ece\u94c1\u5854",
+    "alt_name:zh-Hant": "\u5df4\u9ece\u9435\u5854",
+    "architect": "Stephen Sauvestre",
+    "building": "tower",
+    "building:colour": "#706550",
+    "building:material": "iron",
+    "building:part": "no",
+    "building:shape": "pyramidal",
+    "check_date": "2026-09-23",
+    "communication:radio": "fm",
+    "communication:television": "dvb-t",
+    "engineer": "Gustave Eiffel;Maurice Koechlin;\u00c9mile Nouguier",
+    "fee": "10-25\u20ac",
+    "height": "330",
+    "heritage": "3",
+    "heritage:operator": "mhs",
+    "historic": "monument",
+    "historic:period": "modern",
+    "image": "https://fr.wikipedia.org/wiki/Fichier:Tour_Eiffel_Wikimedia_Commons.jpg",
+    "importance": "international",
+    "landmark": "1",
+    "layer": "2",
+    "man_made": "tower",
+    "mhs:inscription_date": "1964-06-24",
+    "min_height": "0",
+    "name": "Tour Eiffel",
+    "name:af": "Eiffel-toring",
+    "name:ar": "\u0628\u0631\u062c \u0625\u064a\u0641\u0644",
+    "name:ast": "Torrne Eiffel",
+    "name:ba": "\u042d\u0439\u0444\u0435\u043b\u044c \u0431\u0430\u0448\u043d\u044f\u04bb\u044b",
+    "name:be": "\u0412\u0435\u0436\u0430 \u042d\u0439\u0444\u0435\u043b\u044f",
+    "name:br": "Tour Eiffel",
+    "name:ca": "Torre Eiffel",
+    "name:cs": "Eiffelova v\u011b\u017e",
+    "name:da": "Eiffelt\u00e5rnet",
+    "name:de": "Eiffelturm",
+    "name:el": "\u03a0\u03cd\u03c1\u03b3\u03bf\u03c2 \u03c4\u03bf\u03c5 \u0386\u03b9\u03c6\u03b5\u03bb",
+    "name:en": "Eiffel Tower",
+    "name:eo": "Eiffel-Turo",
+    "name:es": "Torre Eiffel",
+    "name:et": "Eiffeli torn",
+    "name:eu": "Eiffel dorrea",
+    "name:fa": "\u0628\u0631\u062c \u0627\u06cc\u0641\u0644",
+    "name:fi": "Eiffel-torni",
+    "name:fr": "Tour Eiffel",
+    "name:he": "\u05de\u05d2\u05d3\u05dc \u05d0\u05d9\u05d9\u05e4\u05dc",
+    "name:hi": "\u090f\u092b\u093c\u093f\u0932 \u091f\u0949\u0935\u0930",
+    "name:hr": "Eiffelov toranj",
+    "name:hu": "Eiffel-torony",
+    "name:ia": "Turre Eiffel",
+    "name:id": "Menara Eiffel",
+    "name:io": "Turmo Eiffel",
+    "name:it": "Torre Eiffel",
+    "name:ja": "\u30a8\u30c3\u30d5\u30a7\u30eb\u5854",
+    "name:kk": "\u042d\u0439\u0444\u0435\u043b\u044c \u043c\u04b1\u043d\u0430\u0440\u0430\u0441\u044b",
+    "name:ko": "\uc5d0\ud3a0\ud0d1",
+    "name:ku": "Bar\u00fbya Eyfel\u00ea",
+    "name:la": "Turris Eiffelia",
+    "name:lb": "Eiffeltuerm",
+    "name:nl": "Eiffeltoren",
+    "name:pl": "Wie\u017ca Eiffla",
+    "name:pt": "Torre Eiffel",
+    "name:ro": "Turnul Eiffel",
+    "name:ru": "\u042d\u0439\u0444\u0435\u043b\u0435\u0432\u0430 \u0431\u0430\u0448\u043d\u044f",
+    "name:sk": "Eiffelova ve\u017ea",
+    "name:sl": "Eifflov stolp",
+    "name:sr": "\u0410\u0458\u0444\u0435\u043b\u043e\u0432\u0430 \u043a\u0443\u043b\u0430",
+    "name:sv": "Eiffeltornet",
+    "name:ta": "\u0b88\u0baa\u0bc6\u0bb2\u0bcd \u0b95\u0bcb\u0baa\u0bc1\u0bb0\u0bae\u0bcd",
+    "name:tr": "Eyfel Kulesi",
+    "name:tt": "\u042d\u0439\u0444\u0435\u043b\u044c \u043c\u0430\u043d\u0430\u0440\u0430\u0441\u044b",
+    "name:uk": "\u0415\u0439\u0444\u0435\u043b\u0435\u0432\u0430 \u0432\u0435\u0436\u0430",
+    "name:vi": "Th\u00e1p Eiffel",
+    "name:vo": "T\u00fcm di Eiffel",
+    "name:zh": "\u827e\u83f2\u723e\u9435\u5854",
+    "name:zh-Hans": "\u57c3\u83f2\u5c14\u94c1\u5854",
+    "name:zh-Hant": "\u827e\u83f2\u723e\u9435\u5854",
+    "note:building:part": "no areas of this need to be visibly rendered in 3d except those covered by the other detailed building:parts",
+    "opening_hours": "09:30-23:45; Jun 21-Sep 02: 09:00-00:45; Jul 14,Jul 15 off",
+    "operator": "Soci\u00e9t\u00e9 d\u2019Exploitation de la Tour Eiffel",
+    "panoramax": "b57848f0-a526-4bab-8cb3-ede3df7b41c3;7e69687f-3956-41f2-bd85-03af73df2b2b;7ca4fd32-0e0a-498f-826c-d106ee360948&xyz=3.20/53.64/30",
+    "ref:FR:ANFR": "548894",
+    "ref:FR:FANTOIR": "75107P320D",
+    "ref:mhs": "PA00088801",
+    "roof:height": "330",
+    "roof:shape": "pyramidal",
+    "source:building": "http://fr.wikipedia.org/wiki/Donn%C3%A9es_techniques_de_la_tour_Eiffel",
+    "source:heritage": "data.gouv.fr, Minist\u00e8re de la Culture - 2016",
+    "source:name:br": "proper translation",
+    "start_date": "1889",
+    "tourism": "attraction",
+    "tourism:visitors": "7000000",
+    "tower:construction": "lattice",
+    "tower:type": "communication;observation",
+    "website": "https://www.toureiffel.paris/",
+    "wheelchair": "limited",
+    "wheelchair:description": "1. and 2. platform is accessable by elevator but not the 3. platform.",
+    "wikidata": "Q243",
+    "wikimedia_commons": "Category:Eiffel Tower",
+    "wikipedia": "fr:Tour Eiffel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 5098548,
+   "bounds": {
+    "minlat": 48.8595085,
+    "minlon": 2.2959756,
+    "maxlat": 48.8598976,
+    "maxlon": 2.2966247
+   },
+   "nodes": [
+    160028423,
+    11243220980,
+    10550584109,
+    6361001760,
+    34845763
+   ],
+   "geometry": [
+    {
+     "lat": 48.8595085,
+     "lon": 2.2959756
+    },
+    {
+     "lat": 48.8595844,
+     "lon": 2.296092
+    },
+    {
+     "lat": 48.8598482,
+     "lon": 2.2964965
+    },
+    {
+     "lat": 48.8598581,
+     "lon": 2.2965118
+    },
+    {
+     "lat": 48.8598976,
+     "lon": 2.2966247
+    }
+   ],
+   "tags": {
+    "bicycle": "yes",
+    "highway": "pedestrian",
+    "name": "Rue de l'Universit\u00e9",
+    "name:etymology:wikidata": "Q2845896",
+    "surface": "sett"
+   }
+  },
+  {
+   "type": "way",
+   "id": 5211068,
+   "bounds": {
+    "minlat": 48.8588417,
+    "minlon": 2.2928099,
+    "maxlat": 48.8593673,
+    "maxlon": 2.2935632
+   },
+   "nodes": [
+    36486009,
+    36485812
+   ],
+   "geometry": [
+    {
+     "lat": 48.8593673,
+     "lon": 2.2935632
+    },
+    {
+     "lat": 48.8588417,
+     "lon": 2.2928099
+    }
+   ],
+   "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hazmat": "no",
+    "highway": "primary",
+    "horse": "no",
+    "lanes": "1",
+    "layer": "-1",
+    "lit": "24/7",
+    "maxheight": "4.1",
+    "maxspeed": "30",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tunnel": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 8058313,
+   "bounds": {
+    "minlat": 48.8590665,
+    "minlon": 2.2896536,
+    "maxlat": 48.8598986,
+    "maxlon": 2.2906557
+   },
+   "nodes": [
+    11977822733,
+    146724419,
+    2689489669
+   ],
+   "geometry": [
+    {
+     "lat": 48.8590665,
+     "lon": 2.2896536
+    },
+    {
+     "lat": 48.8590958,
+     "lon": 2.2896934
+    },
+    {
+     "lat": 48.8598986,
+     "lon": 2.2906557
+    }
+   ],
+   "tags": {
+    "bicycle:lanes": "yes|designated",
+    "busway:right": "lane",
+    "cycleway:right": "share_busway",
+    "dual_carriageway": "yes",
+    "enforcement:operator": "Police nationale",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue de New York",
+    "name:etymology:wikidata": "Q60",
+    "name:zh": "\u7ebd\u7ea6\u5927\u9053",
+    "oneway": "yes",
+    "operator": "Ville de Paris",
+    "operator:authority": "Maire de Paris dans le respect des prescriptions prises par le pr\u00e9fet de police",
+    "operator:authority:related_law": "III de l'article L. 2512-14 du code g\u00e9n\u00e9ral des collectivit\u00e9s territoriales",
+    "psv:lanes": "yes|designated",
+    "source:operator:authority": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000035244298/#LEGIARTI000035244298",
+    "surface": "asphalt",
+    "zone:traffic": "FR:urban"
+   }
+  },
+  {
+   "type": "way",
+   "id": 14027013,
+   "bounds": {
+    "minlat": 48.8581087,
+    "minlon": 2.2922376,
+    "maxlat": 48.8581847,
+    "maxlon": 2.2923716
+   },
+   "nodes": [
+    12398736398,
+    14129480036,
+    160008334
+   ],
+   "geometry": [
+    {
+     "lat": 48.8581847,
+     "lon": 2.2922376
+    },
+    {
+     "lat": 48.8581202,
+     "lon": 2.2923514
+    },
+    {
+     "lat": 48.8581087,
+     "lon": 2.2923716
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "name": "All\u00e9e des Refuzniks",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 14027071,
+   "bounds": {
+    "minlat": 48.8585892,
+    "minlon": 2.2946809,
+    "maxlat": 48.8596976,
+    "maxlon": 2.2963445
+   },
+   "nodes": [
+    133130099,
+    5893989270,
+    133129365,
+    11364983561,
+    639619464,
+    133129360,
+    133129359,
+    133129354,
+    639619467,
+    133129348,
+    133129340,
+    133129336,
+    639619466,
+    133129331,
+    11364866451,
+    11364978551,
+    7532648488,
+    641972335,
+    133129325,
+    5893989246,
+    11902366955,
+    5893989273,
+    133129321
+   ],
+   "geometry": [
+    {
+     "lat": 48.8596976,
+     "lon": 2.2946809
+    },
+    {
+     "lat": 48.8596761,
+     "lon": 2.2947077
+    },
+    {
+     "lat": 48.8595782,
+     "lon": 2.2948284
+    },
+    {
+     "lat": 48.8595392,
+     "lon": 2.2948934
+    },
+    {
+     "lat": 48.8595073,
+     "lon": 2.2949466
+    },
+    {
+     "lat": 48.8595027,
+     "lon": 2.2949798
+    },
+    {
+     "lat": 48.859473,
+     "lon": 2.2951866
+    },
+    {
+     "lat": 48.8594358,
+     "lon": 2.2953344
+    },
+    {
+     "lat": 48.8593907,
+     "lon": 2.2954812
+    },
+    {
+     "lat": 48.8593336,
+     "lon": 2.295627
+    },
+    {
+     "lat": 48.8592507,
+     "lon": 2.2957576
+    },
+    {
+     "lat": 48.8591397,
+     "lon": 2.2959147
+    },
+    {
+     "lat": 48.8590581,
+     "lon": 2.2959898
+    },
+    {
+     "lat": 48.859043,
+     "lon": 2.2960084
+    },
+    {
+     "lat": 48.8590416,
+     "lon": 2.2960093
+    },
+    {
+     "lat": 48.8590002,
+     "lon": 2.2960358
+    },
+    {
+     "lat": 48.8589417,
+     "lon": 2.2960731
+    },
+    {
+     "lat": 48.8587841,
+     "lon": 2.2961345
+    },
+    {
+     "lat": 48.8587292,
+     "lon": 2.2961518
+    },
+    {
+     "lat": 48.8586701,
+     "lon": 2.2962331
+    },
+    {
+     "lat": 48.8586499,
+     "lon": 2.296261
+    },
+    {
+     "lat": 48.8586312,
+     "lon": 2.2962868
+    },
+    {
+     "lat": 48.8585892,
+     "lon": 2.2963445
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "All\u00e9e Jean Paulhan",
+    "name:etymology:wikidata": "Q470557",
+    "surface": "concrete"
+   }
+  },
+  {
+   "type": "way",
+   "id": 14027078,
+   "bounds": {
+    "minlat": 48.8571483,
+    "minlon": 2.2966781,
+    "maxlat": 48.8574133,
+    "maxlon": 2.2984394
+   },
+   "nodes": [
+    133129310,
+    6449290668,
+    133129777,
+    133129316,
+    3139918681
+   ],
+   "geometry": [
+    {
+     "lat": 48.8574133,
+     "lon": 2.2984394
+    },
+    {
+     "lat": 48.8573824,
+     "lon": 2.2982341
+    },
+    {
+     "lat": 48.857285,
+     "lon": 2.2975864
+    },
+    {
+     "lat": 48.8571764,
+     "lon": 2.2968648
+    },
+    {
+     "lat": 48.8571483,
+     "lon": 2.2966781
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Avenue du G\u00e9n\u00e9ral Ferri\u00e9",
+    "name:etymology:wikidata": "Q644679",
+    "surface": "compacted"
+   }
+  },
+  {
+   "type": "way",
+   "id": 14027088,
+   "bounds": {
+    "minlat": 48.855826,
+    "minlon": 2.2959411,
+    "maxlat": 48.8568007,
+    "maxlon": 2.2963356
+   },
+   "nodes": [
+    133129542,
+    133129489,
+    133129620,
+    133128521,
+    3139918680,
+    133128517
+   ],
+   "geometry": [
+    {
+     "lat": 48.855826,
+     "lon": 2.2959411
+    },
+    {
+     "lat": 48.8562146,
+     "lon": 2.2960667
+    },
+    {
+     "lat": 48.8566164,
+     "lon": 2.2961966
+    },
+    {
+     "lat": 48.8566613,
+     "lon": 2.2962111
+    },
+    {
+     "lat": 48.8567274,
+     "lon": 2.2962311
+    },
+    {
+     "lat": 48.8568007,
+     "lon": 2.2963356
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Avenue du G\u00e9n\u00e9ral Ferri\u00e9",
+    "name:etymology:wikidata": "Q644679",
+    "surface": "compacted"
+   }
+  },
+  {
+   "type": "way",
+   "id": 14027098,
+   "bounds": {
+    "minlat": 48.857285,
+    "minlon": 2.2956182,
+    "maxlat": 48.8580178,
+    "maxlon": 2.2975864
+   },
+   "nodes": [
+    11902366950,
+    133129735,
+    133129741,
+    133129694,
+    133129700,
+    1223768411,
+    5507062356,
+    1224713998,
+    133129820,
+    1223768353,
+    1224713403,
+    133129816,
+    133129813,
+    133129777
+   ],
+   "geometry": [
+    {
+     "lat": 48.8579768,
+     "lon": 2.2956182
+    },
+    {
+     "lat": 48.8580109,
+     "lon": 2.2960775
+    },
+    {
+     "lat": 48.8580178,
+     "lon": 2.2963538
+    },
+    {
+     "lat": 48.8580087,
+     "lon": 2.2965587
+    },
+    {
+     "lat": 48.8579787,
+     "lon": 2.2967931
+    },
+    {
+     "lat": 48.8579389,
+     "lon": 2.2970065
+    },
+    {
+     "lat": 48.8578847,
+     "lon": 2.2971451
+    },
+    {
+     "lat": 48.8578205,
+     "lon": 2.29727
+    },
+    {
+     "lat": 48.8577987,
+     "lon": 2.2973186
+    },
+    {
+     "lat": 48.8577249,
+     "lon": 2.2974092
+    },
+    {
+     "lat": 48.8576481,
+     "lon": 2.2974756
+    },
+    {
+     "lat": 48.857573,
+     "lon": 2.2975145
+    },
+    {
+     "lat": 48.8575128,
+     "lon": 2.2975318
+    },
+    {
+     "lat": 48.857285,
+     "lon": 2.2975864
+    }
+   ],
+   "tags": {
+    "highway": "footway",
+    "lit": "no",
+    "name": "All\u00e9e Maurice Baumont",
+    "name:etymology:wikidata": "Q2375777",
+    "surface": "compacted"
+   }
+  },
+  {
+   "type": "way",
+   "id": 14853900,
+   "bounds": {
+    "minlat": 48.8599507,
+    "minlon": 2.2904848,
+    "maxlat": 48.8609267,
+    "maxlon": 2.2917022
+   },
+   "nodes": [
+    4616546,
+    4616548
+   ],
+   "geometry": [
+    {
+     "lat": 48.8609267,
+     "lon": 2.2917022
+    },
+    {
+     "lat": 48.8599507,
+     "lon": 2.2904848
+    }
+   ],
+   "tags": {
+    "bicycle": "no",
+    "dual_carriageway": "yes",
+    "enforcement:operator": "Police nationale",
+    "foot": "no",
+    "hazmat": "no",
+    "highway": "primary",
+    "lanes": "1",
+    "layer": "-1",
+    "lit": "yes",
+    "maxheight": "3.9",
+    "maxspeed": "50",
+    "moped": "no",
+    "name": "Avenue de New York",
+    "name:etymology:wikidata": "Q60",
+    "name:zh": "\u7ebd\u7ea6\u5927\u9053",
+    "oneway": "yes",
+    "operator": "Ville de Paris",
+    "operator:authority": "Maire de Paris dans le respect des prescriptions prises par le pr\u00e9fet de police",
+    "operator:authority:related_law": "III de l'article L. 2512-14 du code g\u00e9n\u00e9ral des collectivit\u00e9s territoriales",
+    "sidewalk:both": "no",
+    "source:operator:authority": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000035244298/#LEGIARTI000035244298",
+    "surface": "asphalt",
+    "tunnel": "yes",
+    "zone:traffic": "FR:urban"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15807880,
+   "bounds": {
+    "minlat": 48.8548767,
+    "minlon": 2.2961229,
+    "maxlat": 48.8550383,
+    "maxlon": 2.29638
+   },
+   "nodes": [
+    21378258,
+    4804746712,
+    21378257
+   ],
+   "geometry": [
+    {
+     "lat": 48.8548767,
+     "lon": 2.29638
+    },
+    {
+     "lat": 48.8549605,
+     "lon": 2.2962467
+    },
+    {
+     "lat": 48.8550383,
+     "lon": 2.2961229
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue Charles Floquet",
+    "name:etymology:wikidata": "Q471311",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15807881,
+   "bounds": {
+    "minlat": 48.8550383,
+    "minlon": 2.293561,
+    "maxlat": 48.856682,
+    "maxlon": 2.2961229
+   },
+   "nodes": [
+    21378260,
+    2705349827,
+    2705349791,
+    204834024,
+    2705349786,
+    6800110609,
+    160018434,
+    2705349751,
+    6261949327,
+    21378257
+   ],
+   "geometry": [
+    {
+     "lat": 48.856682,
+     "lon": 2.293561
+    },
+    {
+     "lat": 48.8566221,
+     "lon": 2.2936547
+    },
+    {
+     "lat": 48.8560344,
+     "lon": 2.2945703
+    },
+    {
+     "lat": 48.8559842,
+     "lon": 2.2946486
+    },
+    {
+     "lat": 48.8559327,
+     "lon": 2.294729
+    },
+    {
+     "lat": 48.855351,
+     "lon": 2.2956295
+    },
+    {
+     "lat": 48.8552713,
+     "lon": 2.2957598
+    },
+    {
+     "lat": 48.855112,
+     "lon": 2.2960048
+    },
+    {
+     "lat": 48.8550917,
+     "lon": 2.2960373
+    },
+    {
+     "lat": 48.8550383,
+     "lon": 2.2961229
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue Charles Floquet",
+    "name:etymology:wikidata": "Q471311",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "parking:both:restriction:cycle_rickshaw": "no_stopping",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15919924,
+   "bounds": {
+    "minlat": 48.8562691,
+    "minlon": 2.292933,
+    "maxlat": 48.856682,
+    "maxlon": 2.293561
+   },
+   "nodes": [
+    36485568,
+    2705349807,
+    21378260
+   ],
+   "geometry": [
+    {
+     "lat": 48.8562691,
+     "lon": 2.292933
+    },
+    {
+     "lat": 48.8563336,
+     "lon": 2.2930311
+    },
+    {
+     "lat": 48.856682,
+     "lon": 2.293561
+    }
+   ],
+   "tags": {
+    "cycleway": "opposite",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "sign",
+    "name": "Avenue Octave Gr\u00e9ard",
+    "name:etymology:wikidata": "Q3348840",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "parking:both:restriction:cycle_rickshaw": "no_stopping",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15920725,
+   "bounds": {
+    "minlat": 48.8576624,
+    "minlon": 2.2949847,
+    "maxlat": 48.8585892,
+    "maxlon": 2.2963445
+   },
+   "nodes": [
+    6440739549,
+    368288,
+    3139592834,
+    6928152776,
+    133129321
+   ],
+   "geometry": [
+    {
+     "lat": 48.8576624,
+     "lon": 2.2949847
+    },
+    {
+     "lat": 48.8579615,
+     "lon": 2.2954214
+    },
+    {
+     "lat": 48.8580382,
+     "lon": 2.2955342
+    },
+    {
+     "lat": 48.8582804,
+     "lon": 2.2958904
+    },
+    {
+     "lat": 48.8585892,
+     "lon": 2.2963445
+    }
+   ],
+   "tags": {
+    "bicycle": "yes",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "motor_vehicle": "no",
+    "name": "Avenue Gustave Eiffel",
+    "name:etymology:wikidata": "Q20882",
+    "name:vi": "\u0110\u1ea1i l\u1ed9 Gustave Eiffel",
+    "oneway": "no",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15922697,
+   "bounds": {
+    "minlat": 48.8553764,
+    "minlon": 2.2966238,
+    "maxlat": 48.8558511,
+    "maxlon": 2.2973311
+   },
+   "nodes": [
+    24909759,
+    133128615
+   ],
+   "geometry": [
+    {
+     "lat": 48.8558511,
+     "lon": 2.2973311
+    },
+    {
+     "lat": 48.8553764,
+     "lon": 2.2966238
+    }
+   ],
+   "tags": {
+    "cycleway": "no",
+    "dual_carriageway": "yes",
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue Joseph Bouvard",
+    "name:etymology:wikidata": "Q3184174",
+    "oneway": "yes",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15924225,
+   "bounds": {
+    "minlat": 48.8555675,
+    "minlon": 2.2940284,
+    "maxlat": 48.8559842,
+    "maxlon": 2.2946486
+   },
+   "nodes": [
+    160014360,
+    2705349767,
+    2705349783,
+    204834024
+   ],
+   "geometry": [
+    {
+     "lat": 48.8555675,
+     "lon": 2.2940284
+    },
+    {
+     "lat": 48.8556225,
+     "lon": 2.2941103
+    },
+    {
+     "lat": 48.855926,
+     "lon": 2.294562
+    },
+    {
+     "lat": 48.8559842,
+     "lon": 2.2946486
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Rue du G\u00e9n\u00e9ral Lambert",
+    "name:etymology:wikidata": "Q2864455",
+    "oneway": "yes",
+    "parking:both:restriction:cycle_rickshaw": "no_stopping",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15925173,
+   "bounds": {
+    "minlat": 48.856682,
+    "minlon": 2.2918203,
+    "maxlat": 48.8577868,
+    "maxlon": 2.293561
+   },
+   "nodes": [
+    160023534,
+    160026291,
+    5893989386,
+    11902366953,
+    5893989281,
+    21378260
+   ],
+   "geometry": [
+    {
+     "lat": 48.8577868,
+     "lon": 2.2918203
+    },
+    {
+     "lat": 48.8573311,
+     "lon": 2.2925335
+    },
+    {
+     "lat": 48.8567667,
+     "lon": 2.293427
+    },
+    {
+     "lat": 48.8567475,
+     "lon": 2.2934574
+    },
+    {
+     "lat": 48.8567258,
+     "lon": 2.2934917
+    },
+    {
+     "lat": 48.856682,
+     "lon": 2.293561
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "All\u00e9e L\u00e9on Bourgeois",
+    "surface": "compacted"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15925437,
+   "bounds": {
+    "minlat": 48.8569169,
+    "minlon": 2.2919144,
+    "maxlat": 48.8572423,
+    "maxlon": 2.2923984
+   },
+   "nodes": [
+    160025687,
+    6291890505,
+    10809285435,
+    5513238602
+   ],
+   "geometry": [
+    {
+     "lat": 48.8569169,
+     "lon": 2.2919144
+    },
+    {
+     "lat": 48.856995,
+     "lon": 2.292031
+    },
+    {
+     "lat": 48.8570084,
+     "lon": 2.2920512
+    },
+    {
+     "lat": 48.8572423,
+     "lon": 2.2923984
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Rue de Buenos Aires",
+    "name:etymology:wikidata": "Q1486",
+    "surface": "sett"
+   }
+  },
+  {
+   "type": "way",
+   "id": 15925553,
+   "bounds": {
+    "minlat": 48.8589324,
+    "minlon": 2.2950238,
+    "maxlat": 48.8601235,
+    "maxlon": 2.2968652
+   },
+   "nodes": [
+    6590960064,
+    11069623065,
+    160028423,
+    11243221014,
+    11902366956,
+    368286
+   ],
+   "geometry": [
+    {
+     "lat": 48.8601235,
+     "lon": 2.2950238
+    },
+    {
+     "lat": 48.8600626,
+     "lon": 2.2951179
+    },
+    {
+     "lat": 48.8595085,
+     "lon": 2.2959756
+    },
+    {
+     "lat": 48.8590198,
+     "lon": 2.2967301
+    },
+    {
+     "lat": 48.8589955,
+     "lon": 2.2967676
+    },
+    {
+     "lat": 48.8589324,
+     "lon": 2.2968652
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "All\u00e9e Paul Deschanel",
+    "name:etymology:wikidata": "Q309995",
+    "surface": "compacted"
+   }
+  },
+  {
+   "type": "way",
+   "id": 17066635,
+   "bounds": {
+    "minlat": 48.8590259,
+    "minlon": 2.2933865,
+    "maxlat": 48.8591413,
+    "maxlon": 2.293461
+   },
+   "nodes": [
+    177215574,
+    9119499216,
+    205086385
+   ],
+   "geometry": [
+    {
+     "lat": 48.8590259,
+     "lon": 2.293461
+    },
+    {
+     "lat": 48.8591032,
+     "lon": 2.2934227
+    },
+    {
+     "lat": 48.8591413,
+     "lon": 2.2933865
+    }
+   ],
+   "tags": {
+    "bus": "designated",
+    "cycleway:right": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "service",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Pont d'I\u00e9na",
+    "name:etymology:wikidata": "Q154426",
+    "name:zh": "\u8036\u62ff\u6865",
+    "oneway": "yes",
+    "psv": "designated",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 19712825,
+   "bounds": {
+    "minlat": 48.8552713,
+    "minlon": 2.2957598,
+    "maxlat": 48.855826,
+    "maxlon": 2.2959411
+   },
+   "nodes": [
+    160018434,
+    6800108505,
+    133129542
+   ],
+   "geometry": [
+    {
+     "lat": 48.8552713,
+     "lon": 2.2957598
+    },
+    {
+     "lat": 48.8553709,
+     "lon": 2.2957908
+    },
+    {
+     "lat": 48.855826,
+     "lon": 2.2959411
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue du Docteur Brouardel",
+    "name:etymology:wikidata": "Q217650",
+    "parking:both:restriction:cycle_rickshaw": "no_stopping",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 19712833,
+   "bounds": {
+    "minlat": 48.8559842,
+    "minlon": 2.2946486,
+    "maxlat": 48.8562547,
+    "maxlon": 2.2950471
+   },
+   "nodes": [
+    204834024,
+    2705349794,
+    6182175313
+   ],
+   "geometry": [
+    {
+     "lat": 48.8559842,
+     "lon": 2.2946486
+    },
+    {
+     "lat": 48.8560429,
+     "lon": 2.294735
+    },
+    {
+     "lat": 48.8562547,
+     "lon": 2.2950471
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Rue du G\u00e9n\u00e9ral Lambert",
+    "name:etymology:wikidata": "Q2864455",
+    "parking:both:restriction:cycle_rickshaw": "no_stopping",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 19712853,
+   "bounds": {
+    "minlat": 48.8575157,
+    "minlon": 2.2968652,
+    "maxlat": 48.8589324,
+    "maxlon": 2.2990545
+   },
+   "nodes": [
+    204834533,
+    6448064261,
+    2705349931,
+    204836246,
+    2705349935,
+    2705349978,
+    368286
+   ],
+   "geometry": [
+    {
+     "lat": 48.8575157,
+     "lon": 2.2990545
+    },
+    {
+     "lat": 48.8575679,
+     "lon": 2.2989789
+    },
+    {
+     "lat": 48.8581794,
+     "lon": 2.2980386
+    },
+    {
+     "lat": 48.8582298,
+     "lon": 2.2979608
+    },
+    {
+     "lat": 48.8582786,
+     "lon": 2.2978852
+    },
+    {
+     "lat": 48.8588681,
+     "lon": 2.2969656
+    },
+    {
+     "lat": 48.8589324,
+     "lon": 2.2968652
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue \u00c9lis\u00e9e Reclus",
+    "name:etymology:wikidata": "Q20951",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "sign"
+   }
+  },
+  {
+   "type": "way",
+   "id": 19729339,
+   "bounds": {
+    "minlat": 48.8589534,
+    "minlon": 2.2931106,
+    "maxlat": 48.8603838,
+    "maxlon": 2.2951059
+   },
+   "nodes": [
+    13149739025,
+    13149739024,
+    9119504221,
+    653598369,
+    205086385,
+    9119499215,
+    281774765
+   ],
+   "geometry": [
+    {
+     "lat": 48.8603838,
+     "lon": 2.2951059
+    },
+    {
+     "lat": 48.860242,
+     "lon": 2.2949608
+    },
+    {
+     "lat": 48.8592234,
+     "lon": 2.2935093
+    },
+    {
+     "lat": 48.8592065,
+     "lon": 2.2934832
+    },
+    {
+     "lat": 48.8591413,
+     "lon": 2.2933865
+    },
+    {
+     "lat": 48.8590373,
+     "lon": 2.2932257
+    },
+    {
+     "lat": 48.8589534,
+     "lon": 2.2931106
+    }
+   ],
+   "tags": {
+    "dual_carriageway": "yes",
+    "foot": "yes",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "oneway": "yes",
+    "shoulder": "no",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 25831144,
+   "bounds": {
+    "minlat": 48.8599161,
+    "minlon": 2.2905485,
+    "maxlat": 48.8608953,
+    "maxlon": 2.2917572
+   },
+   "nodes": [
+    185875823,
+    11030187918,
+    241885956
+   ],
+   "geometry": [
+    {
+     "lat": 48.8599161,
+     "lon": 2.2905485
+    },
+    {
+     "lat": 48.8608203,
+     "lon": 2.2916646
+    },
+    {
+     "lat": 48.8608953,
+     "lon": 2.2917572
+    }
+   ],
+   "tags": {
+    "alt_name": "Voie Georges Pompidou",
+    "bicycle": "no",
+    "dual_carriageway": "yes",
+    "enforcement:operator": "Police nationale",
+    "foot": "no",
+    "hazmat": "no",
+    "highway": "primary",
+    "lanes": "1",
+    "layer": "-1",
+    "lit": "yes",
+    "maxheight": "3.9",
+    "maxspeed": "50",
+    "moped": "no",
+    "name": "Avenue de New York",
+    "name:etymology:wikidata": "Q60",
+    "name:zh": "\u7ebd\u7ea6\u5927\u9053",
+    "oneway": "yes",
+    "operator": "Ville de Paris",
+    "operator:authority": "Maire de Paris dans le respect des prescriptions prises par le pr\u00e9fet de police",
+    "operator:authority:related_law": "III de l'article L. 2512-14 du code g\u00e9n\u00e9ral des collectivit\u00e9s territoriales",
+    "sidewalk:both": "no",
+    "source:operator:authority": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000035244298/#LEGIARTI000035244298",
+    "surface": "asphalt",
+    "tunnel": "yes",
+    "zone:traffic": "FR:urban"
+   }
+  },
+  {
+   "type": "way",
+   "id": 25831171,
+   "bounds": {
+    "minlat": 48.8583383,
+    "minlon": 2.2884955,
+    "maxlat": 48.8599507,
+    "maxlon": 2.2904848
+   },
+   "nodes": [
+    4616548,
+    976139023,
+    146706933,
+    146724409
+   ],
+   "geometry": [
+    {
+     "lat": 48.8599507,
+     "lon": 2.2904848
+    },
+    {
+     "lat": 48.8591788,
+     "lon": 2.2895515
+    },
+    {
+     "lat": 48.858564,
+     "lon": 2.2888143
+    },
+    {
+     "lat": 48.8583383,
+     "lon": 2.2884955
+    }
+   ],
+   "tags": {
+    "bicycle": "no",
+    "dual_carriageway": "yes",
+    "enforcement:operator": "Police nationale",
+    "foot": "no",
+    "hazmat": "no",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "3.9",
+    "maxspeed": "50",
+    "moped": "no",
+    "name": "Avenue de New York",
+    "name:etymology:wikidata": "Q60",
+    "name:zh": "\u7ebd\u7ea6\u5927\u9053",
+    "oneway": "yes",
+    "operator": "Ville de Paris",
+    "operator:authority": "Maire de Paris dans le respect des prescriptions prises par le pr\u00e9fet de police",
+    "operator:authority:related_law": "III de l'article L. 2512-14 du code g\u00e9n\u00e9ral des collectivit\u00e9s territoriales",
+    "sidewalk:both": "no",
+    "smoothness": "good",
+    "source:operator:authority": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000035244298/#LEGIARTI000035244298",
+    "surface": "asphalt",
+    "zone:traffic": "FR:urban"
+   }
+  },
+  {
+   "type": "way",
+   "id": 25831236,
+   "bounds": {
+    "minlat": 48.859948,
+    "minlon": 2.2904844,
+    "maxlat": 48.8600622,
+    "maxlon": 2.290717
+   },
+   "nodes": [
+    25624510,
+    4069612265,
+    654046249,
+    4069612268,
+    25624511
+   ],
+   "geometry": [
+    {
+     "lat": 48.859948,
+     "lon": 2.290717
+    },
+    {
+     "lat": 48.8599845,
+     "lon": 2.2906779
+    },
+    {
+     "lat": 48.8600233,
+     "lon": 2.2906242
+    },
+    {
+     "lat": 48.8600507,
+     "lon": 2.2905492
+    },
+    {
+     "lat": 48.8600622,
+     "lon": 2.2904844
+    }
+   ],
+   "tags": {
+    "highway": "primary_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue de New York",
+    "name:etymology:wikidata": "Q60",
+    "name:zh": "\u7ebd\u7ea6\u5927\u9053",
+    "oneway": "yes",
+    "operator": "Maire de Paris dans le respect des prescriptions prises par le pr\u00e9fet de police",
+    "operator:url": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000035244298/#LEGIARTI000035244298",
+    "sidewalk:both": "no",
+    "surface": "sett"
+   }
+  },
+  {
+   "type": "way",
+   "id": 25831559,
+   "bounds": {
+    "minlat": 48.8578051,
+    "minlon": 2.2913886,
+    "maxlat": 48.8588417,
+    "maxlon": 2.2928099
+   },
+   "nodes": [
+    36485812,
+    36485811,
+    205086386
+   ],
+   "geometry": [
+    {
+     "lat": 48.8588417,
+     "lon": 2.2928099
+    },
+    {
+     "lat": 48.8580771,
+     "lon": 2.2917042
+    },
+    {
+     "lat": 48.8578051,
+     "lon": 2.2913886
+    }
+   ],
+   "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hazmat": "no",
+    "highway": "primary",
+    "horse": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "oneway": "yes",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 25832977,
+   "bounds": {
+    "minlat": 48.8589534,
+    "minlon": 2.2927755,
+    "maxlat": 48.8592749,
+    "maxlon": 2.2931106
+   },
+   "nodes": [
+    9119499196,
+    12234635338,
+    5678423696,
+    653598377,
+    281774765
+   ],
+   "geometry": [
+    {
+     "lat": 48.8592749,
+     "lon": 2.2927755
+    },
+    {
+     "lat": 48.8592073,
+     "lon": 2.2928621
+    },
+    {
+     "lat": 48.8591284,
+     "lon": 2.2929293
+    },
+    {
+     "lat": 48.85904,
+     "lon": 2.2930017
+    },
+    {
+     "lat": 48.8589534,
+     "lon": 2.2931106
+    }
+   ],
+   "tags": {
+    "bicycle": "designated",
+    "bus": "designated",
+    "cycleway:right": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "service",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "20",
+    "motor_vehicle": "no",
+    "name": "Pont d'I\u00e9na",
+    "name:de": "Jenaer Br\u00fccke",
+    "name:en": "Jena Bridge",
+    "name:es": "Puente de Jena",
+    "name:etymology:wikidata": "Q154426",
+    "name:fr": "Pont d'I\u00e9na",
+    "name:ko": "\uc774\uc5d0\ub098\uad50",
+    "name:zh": "\u8036\u62ff\u6865",
+    "oneway": "yes",
+    "psv": "designated",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|right"
+   }
+  },
+  {
+   "type": "way",
+   "id": 29406049,
+   "bounds": {
+    "minlat": 48.8547098,
+    "minlon": 2.2900127,
+    "maxlat": 48.8552125,
+    "maxlon": 2.2916761
+   },
+   "nodes": [
+    323956628,
+    323956624,
+    323956620,
+    323956616,
+    323956612,
+    681244056,
+    681245443,
+    681247261,
+    8568164847,
+    681247629,
+    681247068,
+    681245599,
+    681245021,
+    681245838,
+    681247699,
+    681245543,
+    3551024589,
+    681247093,
+    3551024572,
+    681244046,
+    681245549,
+    3551024571,
+    681244362,
+    681245098,
+    3551024570,
+    681246439,
+    3551024569,
+    681245547,
+    681245941,
+    681247424,
+    8568164855,
+    681245332,
+    2543950606,
+    681245821,
+    681246291,
+    681245029,
+    681244873,
+    681245070,
+    681247751,
+    681245237,
+    323956609,
+    323956651,
+    323956647,
+    323956644,
+    681245482,
+    323956640,
+    323956635,
+    8568164848,
+    323956632,
+    323956628
+   ],
+   "geometry": [
+    {
+     "lat": 48.8551297,
+     "lon": 2.2900802
+    },
+    {
+     "lat": 48.8551553,
+     "lon": 2.2901354
+    },
+    {
+     "lat": 48.8551793,
+     "lon": 2.2902072
+    },
+    {
+     "lat": 48.8551899,
+     "lon": 2.2902486
+    },
+    {
+     "lat": 48.8552071,
+     "lon": 2.2903426
+    },
+    {
+     "lat": 48.8552119,
+     "lon": 2.2904062
+    },
+    {
+     "lat": 48.8552125,
+     "lon": 2.2905002
+    },
+    {
+     "lat": 48.8552084,
+     "lon": 2.2905602
+    },
+    {
+     "lat": 48.855204,
+     "lon": 2.2905866
+    },
+    {
+     "lat": 48.8551932,
+     "lon": 2.2906518
+    },
+    {
+     "lat": 48.8551679,
+     "lon": 2.2907434
+    },
+    {
+     "lat": 48.8551347,
+     "lon": 2.290827
+    },
+    {
+     "lat": 48.8550936,
+     "lon": 2.2909012
+    },
+    {
+     "lat": 48.8550391,
+     "lon": 2.2908189
+    },
+    {
+     "lat": 48.8549761,
+     "lon": 2.2909171
+    },
+    {
+     "lat": 48.8551595,
+     "lon": 2.2911919
+    },
+    {
+     "lat": 48.8549383,
+     "lon": 2.2915306
+    },
+    {
+     "lat": 48.8548432,
+     "lon": 2.2916761
+    },
+    {
+     "lat": 48.8548215,
+     "lon": 2.2916378
+    },
+    {
+     "lat": 48.8547988,
+     "lon": 2.2915977
+    },
+    {
+     "lat": 48.8547726,
+     "lon": 2.2915381
+    },
+    {
+     "lat": 48.8547539,
+     "lon": 2.2914831
+    },
+    {
+     "lat": 48.8547371,
+     "lon": 2.2914214
+    },
+    {
+     "lat": 48.8547231,
+     "lon": 2.2913521
+    },
+    {
+     "lat": 48.854716,
+     "lon": 2.2913062
+    },
+    {
+     "lat": 48.8547125,
+     "lon": 2.291261
+    },
+    {
+     "lat": 48.8547098,
+     "lon": 2.2912016
+    },
+    {
+     "lat": 48.8547107,
+     "lon": 2.2911506
+    },
+    {
+     "lat": 48.8547148,
+     "lon": 2.291096
+    },
+    {
+     "lat": 48.8547277,
+     "lon": 2.2910032
+    },
+    {
+     "lat": 48.8547356,
+     "lon": 2.2909719
+    },
+    {
+     "lat": 48.8547541,
+     "lon": 2.2908992
+    },
+    {
+     "lat": 48.8547795,
+     "lon": 2.2908304
+    },
+    {
+     "lat": 48.8547895,
+     "lon": 2.2908033
+    },
+    {
+     "lat": 48.8548161,
+     "lon": 2.2907525
+    },
+    {
+     "lat": 48.8548395,
+     "lon": 2.2907127
+    },
+    {
+     "lat": 48.8549053,
+     "lon": 2.2908071
+    },
+    {
+     "lat": 48.8549671,
+     "lon": 2.2907136
+    },
+    {
+     "lat": 48.8549264,
+     "lon": 2.2906567
+    },
+    {
+     "lat": 48.8549535,
+     "lon": 2.2906034
+    },
+    {
+     "lat": 48.8549711,
+     "lon": 2.2905486
+    },
+    {
+     "lat": 48.8549808,
+     "lon": 2.2904776
+    },
+    {
+     "lat": 48.8549793,
+     "lon": 2.290419
+    },
+    {
+     "lat": 48.8549727,
+     "lon": 2.2903714
+    },
+    {
+     "lat": 48.8549642,
+     "lon": 2.2903388
+    },
+    {
+     "lat": 48.8549534,
+     "lon": 2.2903107
+    },
+    {
+     "lat": 48.8549283,
+     "lon": 2.2902598
+    },
+    {
+     "lat": 48.855011,
+     "lon": 2.2901338
+    },
+    {
+     "lat": 48.8550904,
+     "lon": 2.2900127
+    },
+    {
+     "lat": 48.8551297,
+     "lon": 2.2900802
+    }
+   ],
+   "tags": {
+    "building": "civic",
+    "building:levels": "11",
+    "building:part": "no",
+    "roof:shape": "flat",
+    "wikidata": "Q2841585"
+   }
+  },
+  {
+   "type": "way",
+   "id": 34200469,
+   "bounds": {
+    "minlat": 48.8569718,
+    "minlon": 2.2963445,
+    "maxlat": 48.8585892,
+    "maxlon": 2.2988607
+   },
+   "nodes": [
+    133129321,
+    5893989388,
+    133129375,
+    5893989407,
+    204836247,
+    11243221189,
+    11016144179,
+    6449290668,
+    6449290667,
+    133058016,
+    11016144187,
+    6453142155
+   ],
+   "geometry": [
+    {
+     "lat": 48.8585892,
+     "lon": 2.2963445
+    },
+    {
+     "lat": 48.8585502,
+     "lon": 2.2964055
+    },
+    {
+     "lat": 48.8585262,
+     "lon": 2.2964432
+    },
+    {
+     "lat": 48.8585144,
+     "lon": 2.2964617
+    },
+    {
+     "lat": 48.8578883,
+     "lon": 2.2974414
+    },
+    {
+     "lat": 48.8575549,
+     "lon": 2.2979638
+    },
+    {
+     "lat": 48.8574381,
+     "lon": 2.2981498
+    },
+    {
+     "lat": 48.8573824,
+     "lon": 2.2982341
+    },
+    {
+     "lat": 48.8573209,
+     "lon": 2.2983314
+    },
+    {
+     "lat": 48.8569929,
+     "lon": 2.2988289
+    },
+    {
+     "lat": 48.8569896,
+     "lon": 2.2988339
+    },
+    {
+     "lat": 48.8569718,
+     "lon": 2.2988607
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "All\u00e9e Adrienne Lecouvreur",
+    "name:etymology:wikidata": "Q237201",
+    "surface": "gravel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 34679750,
+   "bounds": {
+    "minlat": 48.8593673,
+    "minlon": 2.2935632,
+    "maxlat": 48.8606322,
+    "maxlon": 2.2954805
+   },
+   "nodes": [
+    4955856170,
+    4955856141,
+    13149739025,
+    13149739026,
+    653596849,
+    36486009
+   ],
+   "geometry": [
+    {
+     "lat": 48.8606322,
+     "lon": 2.2954805
+    },
+    {
+     "lat": 48.8605441,
+     "lon": 2.2953643
+    },
+    {
+     "lat": 48.8603838,
+     "lon": 2.2951059
+    },
+    {
+     "lat": 48.8602697,
+     "lon": 2.2948957
+    },
+    {
+     "lat": 48.8600886,
+     "lon": 2.2946059
+    },
+    {
+     "lat": 48.8593673,
+     "lon": 2.2935632
+    }
+   ],
+   "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hazmat": "no",
+    "highway": "primary",
+    "horse": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "4.1",
+    "maxspeed": "30",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "oneway": "yes",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 44781855,
+   "bounds": {
+    "minlat": 48.8594145,
+    "minlon": 2.2934947,
+    "maxlat": 48.8606734,
+    "maxlon": 2.2953143
+   },
+   "nodes": [
+    7351544633,
+    13281190561,
+    4955856138,
+    13149739023,
+    567901487,
+    567901488
+   ],
+   "geometry": [
+    {
+     "lat": 48.8606734,
+     "lon": 2.2953036
+    },
+    {
+     "lat": 48.8606636,
+     "lon": 2.2953098
+    },
+    {
+     "lat": 48.8606445,
+     "lon": 2.2953143
+    },
+    {
+     "lat": 48.8606115,
+     "lon": 2.2952626
+    },
+    {
+     "lat": 48.8601662,
+     "lon": 2.2945622
+    },
+    {
+     "lat": 48.8594145,
+     "lon": 2.2934947
+    }
+   ],
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 44781856,
+   "bounds": {
+    "minlat": 48.8588855,
+    "minlon": 2.2927499,
+    "maxlat": 48.8594145,
+    "maxlon": 2.2934947
+   },
+   "nodes": [
+    567901488,
+    567901490
+   ],
+   "geometry": [
+    {
+     "lat": 48.8594145,
+     "lon": 2.2934947
+    },
+    {
+     "lat": 48.8588855,
+     "lon": 2.2927499
+    }
+   ],
+   "tags": {
+    "highway": "footway",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "surface": "asphalt",
+    "tunnel": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 44781857,
+   "bounds": {
+    "minlat": 48.855494,
+    "minlon": 2.2894135,
+    "maxlat": 48.8576661,
+    "maxlon": 2.2910477
+   },
+   "nodes": [
+    5710424947,
+    5710424946,
+    7242685543,
+    13377322399,
+    5710424945,
+    5710424944,
+    5710424943,
+    5710424942,
+    5710424941,
+    5710424940,
+    5710424939,
+    5710424938,
+    5710424937,
+    5710424936,
+    5710424935,
+    5710424934,
+    5710424933,
+    5710424932,
+    5710424931,
+    5710424930,
+    5710424929,
+    5710424928,
+    7070393982
+   ],
+   "geometry": [
+    {
+     "lat": 48.8576661,
+     "lon": 2.2910477
+    },
+    {
+     "lat": 48.8574721,
+     "lon": 2.2908005
+    },
+    {
+     "lat": 48.8574488,
+     "lon": 2.2907661
+    },
+    {
+     "lat": 48.8574397,
+     "lon": 2.2907449
+    },
+    {
+     "lat": 48.8574278,
+     "lon": 2.2907216
+    },
+    {
+     "lat": 48.8574001,
+     "lon": 2.2906554
+    },
+    {
+     "lat": 48.857333,
+     "lon": 2.2905609
+    },
+    {
+     "lat": 48.857277,
+     "lon": 2.2904898
+    },
+    {
+     "lat": 48.8572166,
+     "lon": 2.2904187
+    },
+    {
+     "lat": 48.8571504,
+     "lon": 2.2903483
+    },
+    {
+     "lat": 48.8570666,
+     "lon": 2.2902665
+    },
+    {
+     "lat": 48.8569642,
+     "lon": 2.290168
+    },
+    {
+     "lat": 48.8568049,
+     "lon": 2.2900432
+    },
+    {
+     "lat": 48.8567043,
+     "lon": 2.2899775
+    },
+    {
+     "lat": 48.8565411,
+     "lon": 2.2898877
+    },
+    {
+     "lat": 48.8563999,
+     "lon": 2.2898266
+    },
+    {
+     "lat": 48.8561621,
+     "lon": 2.2897314
+    },
+    {
+     "lat": 48.855923,
+     "lon": 2.2896362
+    },
+    {
+     "lat": 48.8557509,
+     "lon": 2.2895571
+    },
+    {
+     "lat": 48.8555987,
+     "lon": 2.2894759
+    },
+    {
+     "lat": 48.8555432,
+     "lon": 2.289445
+    },
+    {
+     "lat": 48.8555052,
+     "lon": 2.2894213
+    },
+    {
+     "lat": 48.855494,
+     "lon": 2.2894135
+    }
+   ],
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 51219072,
+   "bounds": {
+    "minlat": 48.8594004,
+    "minlon": 2.2931834,
+    "maxlat": 48.8607914,
+    "maxlon": 2.2951589
+   },
+   "nodes": [
+    653601046,
+    7606203785,
+    7606203788,
+    7606203787,
+    7351544634,
+    7606203786
+   ],
+   "geometry": [
+    {
+     "lat": 48.8594004,
+     "lon": 2.2931834
+    },
+    {
+     "lat": 48.8596362,
+     "lon": 2.2935183
+    },
+    {
+     "lat": 48.8605688,
+     "lon": 2.2947912
+    },
+    {
+     "lat": 48.8606909,
+     "lon": 2.2949832
+    },
+    {
+     "lat": 48.8607783,
+     "lon": 2.2951153
+    },
+    {
+     "lat": 48.8607914,
+     "lon": 2.2951589
+    }
+   ],
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Promenade du Quai Branly",
+    "smoothness": "good",
+    "surface": "compacted"
+   }
+  },
+  {
+   "type": "way",
+   "id": 51259180,
+   "bounds": {
+    "minlat": 48.8564565,
+    "minlon": 2.2950431,
+    "maxlat": 48.8576254,
+    "maxlon": 2.2968885
+   },
+   "nodes": [
+    5893989414,
+    133052180,
+    11016144231,
+    133129668,
+    133052906,
+    133128517,
+    133055563,
+    133129199,
+    133128533
+   ],
+   "geometry": [
+    {
+     "lat": 48.8576254,
+     "lon": 2.2950431
+    },
+    {
+     "lat": 48.8576096,
+     "lon": 2.2950679
+    },
+    {
+     "lat": 48.8576023,
+     "lon": 2.2950793
+    },
+    {
+     "lat": 48.8572352,
+     "lon": 2.2956547
+    },
+    {
+     "lat": 48.8571181,
+     "lon": 2.2958382
+    },
+    {
+     "lat": 48.8568007,
+     "lon": 2.2963356
+    },
+    {
+     "lat": 48.8566871,
+     "lon": 2.2965274
+    },
+    {
+     "lat": 48.8565747,
+     "lon": 2.2967062
+    },
+    {
+     "lat": 48.8564565,
+     "lon": 2.2968885
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Avenue Pierre Loti",
+    "name:etymology:wikidata": "Q311854",
+    "surface": "gravel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 54031669,
+   "bounds": {
+    "minlat": 48.854517,
+    "minlon": 2.2919712,
+    "maxlat": 48.8551104,
+    "maxlon": 2.292607
+   },
+   "nodes": [
+    681247237,
+    681246551,
+    681244688,
+    681247630,
+    681244515,
+    681244412,
+    681247229,
+    681245742,
+    681246574,
+    681246004,
+    681245853,
+    681247720,
+    681247415,
+    681247523,
+    681246128,
+    681246965,
+    681244621,
+    681247073,
+    681246320,
+    681246619,
+    681247237
+   ],
+   "geometry": [
+    {
+     "lat": 48.8551071,
+     "lon": 2.2921889
+    },
+    {
+     "lat": 48.8550473,
+     "lon": 2.2922821
+    },
+    {
+     "lat": 48.8550123,
+     "lon": 2.2923366
+    },
+    {
+     "lat": 48.8548388,
+     "lon": 2.292607
+    },
+    {
+     "lat": 48.854749,
+     "lon": 2.292474
+    },
+    {
+     "lat": 48.8547291,
+     "lon": 2.292505
+    },
+    {
+     "lat": 48.8547234,
+     "lon": 2.2924983
+    },
+    {
+     "lat": 48.854517,
+     "lon": 2.2921932
+    },
+    {
+     "lat": 48.8546116,
+     "lon": 2.292046
+    },
+    {
+     "lat": 48.8546332,
+     "lon": 2.2920743
+    },
+    {
+     "lat": 48.8547,
+     "lon": 2.2919712
+    },
+    {
+     "lat": 48.8548304,
+     "lon": 2.2921629
+    },
+    {
+     "lat": 48.8548664,
+     "lon": 2.2921624
+    },
+    {
+     "lat": 48.8549143,
+     "lon": 2.2920895
+    },
+    {
+     "lat": 48.8549551,
+     "lon": 2.2921502
+    },
+    {
+     "lat": 48.8549977,
+     "lon": 2.2920855
+    },
+    {
+     "lat": 48.8550411,
+     "lon": 2.292145
+    },
+    {
+     "lat": 48.8550764,
+     "lon": 2.292085
+    },
+    {
+     "lat": 48.8551104,
+     "lon": 2.2921338
+    },
+    {
+     "lat": 48.8550912,
+     "lon": 2.2921646
+    },
+    {
+     "lat": 48.8551071,
+     "lon": 2.2921889
+    }
+   ],
+   "tags": {
+    "brand": "Mercure",
+    "brand:wikidata": "Q1709809",
+    "brand:wikipedia": "fr:Mercure (h\u00f4tels)",
+    "building": "yes",
+    "check_date": "2026-11-21",
+    "height": "46",
+    "level": "13",
+    "name": "H\u00f4tel Mercure",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre;mise \u00e0 jour : 2010",
+    "tourism": "hotel",
+    "website": "https://all.accor.com/hotel/2175/index.fr.shtml",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 54031843,
+   "bounds": {
+    "minlat": 48.8548749,
+    "minlon": 2.291284,
+    "maxlat": 48.8553323,
+    "maxlon": 2.2921029
+   },
+   "nodes": [
+    681244067,
+    681245429,
+    14158890092,
+    681246965,
+    14158890091,
+    681244396,
+    681246266,
+    681246143,
+    681244101,
+    681247556,
+    681247741,
+    681244886,
+    681246150,
+    681247033,
+    681245528,
+    681244280,
+    2544195341,
+    2544195349,
+    681247759,
+    8568164845,
+    14158897601,
+    14158897602,
+    14158897611,
+    681244067
+   ],
+   "geometry": [
+    {
+     "lat": 48.8551352,
+     "lon": 2.2921029
+    },
+    {
+     "lat": 48.8550659,
+     "lon": 2.292002
+    },
+    {
+     "lat": 48.8550567,
+     "lon": 2.291989
+    },
+    {
+     "lat": 48.8549977,
+     "lon": 2.2920855
+    },
+    {
+     "lat": 48.8549355,
+     "lon": 2.2919939
+    },
+    {
+     "lat": 48.8548749,
+     "lon": 2.2919047
+    },
+    {
+     "lat": 48.8549095,
+     "lon": 2.2918537
+    },
+    {
+     "lat": 48.854965,
+     "lon": 2.2919347
+    },
+    {
+     "lat": 48.8549718,
+     "lon": 2.2919401
+    },
+    {
+     "lat": 48.8551777,
+     "lon": 2.291606
+    },
+    {
+     "lat": 48.8551763,
+     "lon": 2.2915458
+    },
+    {
+     "lat": 48.8551459,
+     "lon": 2.2915478
+    },
+    {
+     "lat": 48.855138,
+     "lon": 2.2913612
+    },
+    {
+     "lat": 48.8551683,
+     "lon": 2.2913567
+    },
+    {
+     "lat": 48.8551657,
+     "lon": 2.2913069
+    },
+    {
+     "lat": 48.8552972,
+     "lon": 2.291284
+    },
+    {
+     "lat": 48.8553071,
+     "lon": 2.2914264
+    },
+    {
+     "lat": 48.8553197,
+     "lon": 2.2916088
+    },
+    {
+     "lat": 48.8553323,
+     "lon": 2.2917797
+    },
+    {
+     "lat": 48.855325,
+     "lon": 2.2917919
+    },
+    {
+     "lat": 48.8553315,
+     "lon": 2.2918018
+    },
+    {
+     "lat": 48.8552287,
+     "lon": 2.2919595
+    },
+    {
+     "lat": 48.8551858,
+     "lon": 2.2920253
+    },
+    {
+     "lat": 48.8551352,
+     "lon": 2.2921029
+    }
+   ],
+   "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "16",
+    "addr:postcode": "75015",
+    "addr:street": "Rue Jean Rey",
+    "building": "yes",
+    "building:levels": "12",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre;mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 54108370,
+   "bounds": {
+    "minlat": 48.8550836,
+    "minlon": 2.2923632,
+    "maxlat": 48.8559255,
+    "maxlon": 2.2933125
+   },
+   "nodes": [
+    682267342,
+    14158868268,
+    14158868269,
+    14158868270,
+    14158864178,
+    14158864177,
+    682267353,
+    682267327,
+    682267359,
+    682267354,
+    3530680393,
+    682267331,
+    682267382,
+    8568164844,
+    682267326,
+    682267356,
+    682267325,
+    682267351,
+    682267321,
+    682267390,
+    682267394,
+    13134915561,
+    682267380,
+    682267336,
+    682267324,
+    682267333,
+    682267343,
+    3530680396,
+    682267340,
+    14158868267,
+    682267342
+   ],
+   "geometry": [
+    {
+     "lat": 48.8551872,
+     "lon": 2.2932555
+    },
+    {
+     "lat": 48.855175,
+     "lon": 2.2932375
+    },
+    {
+     "lat": 48.8551627,
+     "lon": 2.293258
+    },
+    {
+     "lat": 48.8551195,
+     "lon": 2.2931939
+    },
+    {
+     "lat": 48.8551312,
+     "lon": 2.2931757
+    },
+    {
+     "lat": 48.8551195,
+     "lon": 2.2931584
+    },
+    {
+     "lat": 48.8550966,
+     "lon": 2.2931247
+    },
+    {
+     "lat": 48.8551488,
+     "lon": 2.2930431
+    },
+    {
+     "lat": 48.8550836,
+     "lon": 2.2929473
+    },
+    {
+     "lat": 48.8553073,
+     "lon": 2.2925978
+    },
+    {
+     "lat": 48.8553737,
+     "lon": 2.292693
+    },
+    {
+     "lat": 48.855387,
+     "lon": 2.2926716
+    },
+    {
+     "lat": 48.8552875,
+     "lon": 2.2925252
+    },
+    {
+     "lat": 48.8553372,
+     "lon": 2.2924475
+    },
+    {
+     "lat": 48.8553911,
+     "lon": 2.2923632
+    },
+    {
+     "lat": 48.8555287,
+     "lon": 2.292563
+    },
+    {
+     "lat": 48.8556064,
+     "lon": 2.2926801
+    },
+    {
+     "lat": 48.8556749,
+     "lon": 2.2927806
+    },
+    {
+     "lat": 48.8556938,
+     "lon": 2.2927512
+    },
+    {
+     "lat": 48.85582,
+     "lon": 2.2929368
+    },
+    {
+     "lat": 48.8558489,
+     "lon": 2.2928917
+    },
+    {
+     "lat": 48.8559087,
+     "lon": 2.2929797
+    },
+    {
+     "lat": 48.8558797,
+     "lon": 2.293025
+    },
+    {
+     "lat": 48.8559112,
+     "lon": 2.2930712
+    },
+    {
+     "lat": 48.8558922,
+     "lon": 2.2931007
+    },
+    {
+     "lat": 48.8559255,
+     "lon": 2.2931497
+    },
+    {
+     "lat": 48.8558214,
+     "lon": 2.2933125
+    },
+    {
+     "lat": 48.8555622,
+     "lon": 2.2929313
+    },
+    {
+     "lat": 48.8554754,
+     "lon": 2.2928011
+    },
+    {
+     "lat": 48.8554629,
+     "lon": 2.2928209
+    },
+    {
+     "lat": 48.8551872,
+     "lon": 2.2932555
+    }
+   ],
+   "tags": {
+    "addr:housenumber": "18",
+    "addr:street": "Avenue de Suffren",
+    "branch": "Paris Tour Eiffel",
+    "brand": "Pullman",
+    "brand:wikidata": "Q3410757",
+    "brand:wikipedia": "fr:Pullman Hotels and Resorts",
+    "building": "hotel",
+    "building:levels": "11",
+    "building:part": "no",
+    "check_date": "2026-08-27",
+    "email": "h7229@accor.com",
+    "internet_access": "wlan",
+    "name": "Pullman",
+    "name:zh": "\u94c2\u5c14\u66fc\u5df4\u9ece\u57c3\u83f2\u5c14\u94c1\u5854\u9152\u5e97",
+    "phone": "+33 1 44 38 56 00",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre;mise \u00e0 jour : 2010",
+    "spa": "yes",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://all.accor.com/hotel/7229/index.fr.shtml",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 55361937,
+   "bounds": {
+    "minlat": 48.8548896,
+    "minlon": 2.2885956,
+    "maxlat": 48.8586838,
+    "maxlon": 2.2915338
+   },
+   "nodes": [
+    1834094654,
+    1834094673,
+    12546930845,
+    695568906,
+    12546930846,
+    695568907,
+    12546930849,
+    12546930848,
+    7353609233,
+    12546930834,
+    5710424201,
+    695568909,
+    12546930837,
+    2386532792,
+    695568460,
+    12546930833,
+    2386532760
+   ],
+   "geometry": [
+    {
+     "lat": 48.8586838,
+     "lon": 2.2915338
+    },
+    {
+     "lat": 48.8580423,
+     "lon": 2.2907052
+    },
+    {
+     "lat": 48.8578108,
+     "lon": 2.2903872
+    },
+    {
+     "lat": 48.8575729,
+     "lon": 2.2901473
+    },
+    {
+     "lat": 48.8570591,
+     "lon": 2.2896717
+    },
+    {
+     "lat": 48.8568545,
+     "lon": 2.2895545
+    },
+    {
+     "lat": 48.8567264,
+     "lon": 2.2894987
+    },
+    {
+     "lat": 48.8564312,
+     "lon": 2.2893814
+    },
+    {
+     "lat": 48.8561895,
+     "lon": 2.2892961
+    },
+    {
+     "lat": 48.8561096,
+     "lon": 2.2893103
+    },
+    {
+     "lat": 48.8557712,
+     "lon": 2.2891775
+    },
+    {
+     "lat": 48.8555107,
+     "lon": 2.2890405
+    },
+    {
+     "lat": 48.8553759,
+     "lon": 2.2889536
+    },
+    {
+     "lat": 48.8552682,
+     "lon": 2.288871
+    },
+    {
+     "lat": 48.8550861,
+     "lon": 2.2887488
+    },
+    {
+     "lat": 48.8549532,
+     "lon": 2.2886438
+    },
+    {
+     "lat": 48.8548896,
+     "lon": 2.2885956
+    }
+   ],
+   "tags": {
+    "access": "permissive",
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "service",
+    "lit": "yes",
+    "maxspeed": "10",
+    "name": "Port de Suffren",
+    "name:etymology:wikidata": "Q982584",
+    "priority": "backward",
+    "smoothness": "good",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 59848582,
+   "bounds": {
+    "minlat": 48.8598976,
+    "minlon": 2.2966247,
+    "maxlat": 48.8609587,
+    "maxlon": 2.3010253
+   },
+   "nodes": [
+    1183501365,
+    2705350103,
+    1298263464,
+    34845759,
+    2705350088,
+    1298261907,
+    10684221606,
+    6360995690,
+    34845763
+   ],
+   "geometry": [
+    {
+     "lat": 48.8609587,
+     "lon": 2.3010253
+    },
+    {
+     "lat": 48.860945,
+     "lon": 2.3009464
+    },
+    {
+     "lat": 48.8606679,
+     "lon": 2.2994205
+    },
+    {
+     "lat": 48.8605335,
+     "lon": 2.2986461
+    },
+    {
+     "lat": 48.8605106,
+     "lon": 2.2985427
+    },
+    {
+     "lat": 48.860292,
+     "lon": 2.2978283
+    },
+    {
+     "lat": 48.860019,
+     "lon": 2.2969974
+    },
+    {
+     "lat": 48.8599421,
+     "lon": 2.296761
+    },
+    {
+     "lat": 48.8598976,
+     "lon": 2.2966247
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Rue de l'Universit\u00e9",
+    "name:etymology:wikidata": "Q2845896",
+    "name:zh": "\u5927\u5b66\u8def",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034117,
+   "bounds": {
+    "minlat": 48.8572388,
+    "minlon": 2.2913602,
+    "maxlat": 48.8575318,
+    "maxlon": 2.2917794
+   },
+   "nodes": [
+    828532237,
+    14156148524,
+    14156148525,
+    828532317,
+    2802061506,
+    828532427,
+    828530214,
+    1224674027,
+    828532896,
+    14156148536,
+    828532773,
+    828532128,
+    828530884,
+    828533364,
+    828533243,
+    828533274,
+    828532627,
+    828531947,
+    828532125,
+    828530625,
+    828531096,
+    828529929,
+    828532237
+   ],
+   "geometry": [
+    {
+     "lat": 48.8574589,
+     "lon": 2.2915859
+    },
+    {
+     "lat": 48.8575123,
+     "lon": 2.2914993
+    },
+    {
+     "lat": 48.8575131,
+     "lon": 2.2914981
+    },
+    {
+     "lat": 48.8575318,
+     "lon": 2.2914678
+    },
+    {
+     "lat": 48.8574864,
+     "lon": 2.2914025
+    },
+    {
+     "lat": 48.857457,
+     "lon": 2.2913602
+    },
+    {
+     "lat": 48.8574303,
+     "lon": 2.2913611
+    },
+    {
+     "lat": 48.8573269,
+     "lon": 2.291522
+    },
+    {
+     "lat": 48.8572388,
+     "lon": 2.291659
+    },
+    {
+     "lat": 48.8572529,
+     "lon": 2.2916796
+    },
+    {
+     "lat": 48.8572753,
+     "lon": 2.2917126
+    },
+    {
+     "lat": 48.8572858,
+     "lon": 2.2916959
+    },
+    {
+     "lat": 48.8572997,
+     "lon": 2.2917143
+    },
+    {
+     "lat": 48.8572891,
+     "lon": 2.2917327
+    },
+    {
+     "lat": 48.8573215,
+     "lon": 2.2917794
+    },
+    {
+     "lat": 48.8574123,
+     "lon": 2.2916386
+    },
+    {
+     "lat": 48.8574276,
+     "lon": 2.2916361
+    },
+    {
+     "lat": 48.8574369,
+     "lon": 2.2916284
+    },
+    {
+     "lat": 48.8574447,
+     "lon": 2.2916126
+    },
+    {
+     "lat": 48.8574461,
+     "lon": 2.2916057
+    },
+    {
+     "lat": 48.8574462,
+     "lon": 2.2915903
+    },
+    {
+     "lat": 48.8574476,
+     "lon": 2.2915878
+    },
+    {
+     "lat": 48.8574589,
+     "lon": 2.2915859
+    }
+   ],
+   "tags": {
+    "building": "apartments",
+    "building:colour": "beige",
+    "building:levels": "8",
+    "height": "30",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034120,
+   "bounds": {
+    "minlat": 48.8559558,
+    "minlon": 2.293879,
+    "maxlat": 48.856186,
+    "maxlon": 2.2942402
+   },
+   "nodes": [
+    828532876,
+    14156734995,
+    14156734994,
+    828532060,
+    828531692,
+    828529950,
+    828532234,
+    828530504,
+    828531802,
+    828532451,
+    828533005,
+    828531470,
+    828530890,
+    828531853,
+    828533080,
+    828530990,
+    828531508,
+    828531389,
+    828531920,
+    828531994,
+    828530008,
+    828530898,
+    828530792,
+    828530284,
+    828531091,
+    828531067,
+    828531003,
+    828531561,
+    828530429,
+    828532384,
+    1224673337,
+    828532876
+   ],
+   "geometry": [
+    {
+     "lat": 48.856186,
+     "lon": 2.2940856
+    },
+    {
+     "lat": 48.8560804,
+     "lon": 2.2939307
+    },
+    {
+     "lat": 48.8560913,
+     "lon": 2.2939136
+    },
+    {
+     "lat": 48.8560684,
+     "lon": 2.293879
+    },
+    {
+     "lat": 48.8560246,
+     "lon": 2.293946
+    },
+    {
+     "lat": 48.8560336,
+     "lon": 2.2939599
+    },
+    {
+     "lat": 48.8560355,
+     "lon": 2.2939588
+    },
+    {
+     "lat": 48.8560438,
+     "lon": 2.2939713
+    },
+    {
+     "lat": 48.8560415,
+     "lon": 2.2939768
+    },
+    {
+     "lat": 48.8560546,
+     "lon": 2.2939937
+    },
+    {
+     "lat": 48.8560562,
+     "lon": 2.2939913
+    },
+    {
+     "lat": 48.8560643,
+     "lon": 2.2940016
+    },
+    {
+     "lat": 48.8560662,
+     "lon": 2.2940067
+    },
+    {
+     "lat": 48.8560681,
+     "lon": 2.294024
+    },
+    {
+     "lat": 48.8560717,
+     "lon": 2.2940319
+    },
+    {
+     "lat": 48.8560832,
+     "lon": 2.2940313
+    },
+    {
+     "lat": 48.856084,
+     "lon": 2.2940617
+    },
+    {
+     "lat": 48.8560807,
+     "lon": 2.294062
+    },
+    {
+     "lat": 48.8560681,
+     "lon": 2.2940837
+    },
+    {
+     "lat": 48.8560681,
+     "lon": 2.2940887
+    },
+    {
+     "lat": 48.856046,
+     "lon": 2.2940896
+    },
+    {
+     "lat": 48.8560453,
+     "lon": 2.2940707
+    },
+    {
+     "lat": 48.8560385,
+     "lon": 2.2940642
+    },
+    {
+     "lat": 48.8560306,
+     "lon": 2.2940632
+    },
+    {
+     "lat": 48.8560251,
+     "lon": 2.2940594
+    },
+    {
+     "lat": 48.855987,
+     "lon": 2.2940036
+    },
+    {
+     "lat": 48.8559558,
+     "lon": 2.2940531
+    },
+    {
+     "lat": 48.8559687,
+     "lon": 2.2940717
+    },
+    {
+     "lat": 48.856007,
+     "lon": 2.2941269
+    },
+    {
+     "lat": 48.856087,
+     "lon": 2.2942402
+    },
+    {
+     "lat": 48.8561307,
+     "lon": 2.294172
+    },
+    {
+     "lat": 48.856186,
+     "lon": 2.2940856
+    }
+   ],
+   "tags": {
+    "architect": "Veber;Michau",
+    "building": "apartments",
+    "ref:FR:RNB": "SJZEX1F91EXC",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010",
+    "start_date": "1911"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034122,
+   "bounds": {
+    "minlat": 48.855489,
+    "minlon": 2.2946166,
+    "maxlat": 48.8557243,
+    "maxlon": 2.2949717
+   },
+   "nodes": [
+    828533216,
+    828530830,
+    828532820,
+    828530665,
+    828533487,
+    828530670,
+    828532981,
+    828532402,
+    828530128,
+    828530211,
+    828531403,
+    828533489,
+    828530085,
+    828533136,
+    828532291,
+    828530502,
+    828532646,
+    828531502,
+    828531235,
+    828530408,
+    828530974,
+    1224673436,
+    828533216
+   ],
+   "geometry": [
+    {
+     "lat": 48.8557243,
+     "lon": 2.2948056
+    },
+    {
+     "lat": 48.8556157,
+     "lon": 2.2946472
+    },
+    {
+     "lat": 48.8555943,
+     "lon": 2.2946166
+    },
+    {
+     "lat": 48.8555606,
+     "lon": 2.294669
+    },
+    {
+     "lat": 48.8555745,
+     "lon": 2.2946906
+    },
+    {
+     "lat": 48.8555718,
+     "lon": 2.2946953
+    },
+    {
+     "lat": 48.8555842,
+     "lon": 2.2947135
+    },
+    {
+     "lat": 48.8555878,
+     "lon": 2.2947095
+    },
+    {
+     "lat": 48.855594,
+     "lon": 2.2947184
+    },
+    {
+     "lat": 48.8555994,
+     "lon": 2.2947199
+    },
+    {
+     "lat": 48.8556048,
+     "lon": 2.2947121
+    },
+    {
+     "lat": 48.8556162,
+     "lon": 2.2947286
+    },
+    {
+     "lat": 48.8556162,
+     "lon": 2.294749
+    },
+    {
+     "lat": 48.8555762,
+     "lon": 2.2948101
+    },
+    {
+     "lat": 48.8555495,
+     "lon": 2.29477
+    },
+    {
+     "lat": 48.8555506,
+     "lon": 2.2947623
+    },
+    {
+     "lat": 48.8555408,
+     "lon": 2.2947484
+    },
+    {
+     "lat": 48.8555359,
+     "lon": 2.2947504
+    },
+    {
+     "lat": 48.8555219,
+     "lon": 2.2947296
+    },
+    {
+     "lat": 48.855489,
+     "lon": 2.2947808
+    },
+    {
+     "lat": 48.8556179,
+     "lon": 2.2949717
+    },
+    {
+     "lat": 48.8556705,
+     "lon": 2.2948896
+    },
+    {
+     "lat": 48.8557243,
+     "lon": 2.2948056
+    }
+   ],
+   "tags": {
+    "architect": "Veber;Michau",
+    "building": "apartments",
+    "building:levels": "9",
+    "ref:FR:RNB": "R619B23BHAQK",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010",
+    "start_date": "1911"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034124,
+   "bounds": {
+    "minlat": 48.855063,
+    "minlon": 2.2952276,
+    "maxlat": 48.8553325,
+    "maxlon": 2.2955538
+   },
+   "nodes": [
+    828533115,
+    828529976,
+    828531035,
+    828530888,
+    828533118,
+    828530767,
+    828530694,
+    828532676,
+    828532709,
+    828530189,
+    828532725,
+    828530176,
+    828533021,
+    828532084,
+    828530417,
+    828531155,
+    828531638,
+    828532056,
+    828530984,
+    828532604,
+    828530269,
+    1224673719,
+    828530422,
+    828531242,
+    828531295,
+    828529974,
+    828532775,
+    828532478,
+    828533273,
+    828532933,
+    828531015,
+    828532199,
+    828533237,
+    828533115
+   ],
+   "geometry": [
+    {
+     "lat": 48.8552576,
+     "lon": 2.295309
+    },
+    {
+     "lat": 48.8552234,
+     "lon": 2.295361
+    },
+    {
+     "lat": 48.8552301,
+     "lon": 2.2953721
+    },
+    {
+     "lat": 48.855221,
+     "lon": 2.2953861
+    },
+    {
+     "lat": 48.8552018,
+     "lon": 2.2953938
+    },
+    {
+     "lat": 48.8551975,
+     "lon": 2.2954004
+    },
+    {
+     "lat": 48.8551819,
+     "lon": 2.2953762
+    },
+    {
+     "lat": 48.8552125,
+     "lon": 2.295327
+    },
+    {
+     "lat": 48.8551994,
+     "lon": 2.2953066
+    },
+    {
+     "lat": 48.8552056,
+     "lon": 2.2952969
+    },
+    {
+     "lat": 48.8552184,
+     "lon": 2.2952916
+    },
+    {
+     "lat": 48.8552316,
+     "lon": 2.2952705
+    },
+    {
+     "lat": 48.8552281,
+     "lon": 2.2952654
+    },
+    {
+     "lat": 48.8552024,
+     "lon": 2.2952276
+    },
+    {
+     "lat": 48.8551888,
+     "lon": 2.2952488
+    },
+    {
+     "lat": 48.8551754,
+     "lon": 2.2952697
+    },
+    {
+     "lat": 48.8551434,
+     "lon": 2.2953195
+    },
+    {
+     "lat": 48.8551269,
+     "lon": 2.2952951
+    },
+    {
+     "lat": 48.8550868,
+     "lon": 2.2953575
+    },
+    {
+     "lat": 48.8550825,
+     "lon": 2.2953565
+    },
+    {
+     "lat": 48.855063,
+     "lon": 2.295496
+    },
+    {
+     "lat": 48.8551476,
+     "lon": 2.2955225
+    },
+    {
+     "lat": 48.8552211,
+     "lon": 2.2955456
+    },
+    {
+     "lat": 48.8552299,
+     "lon": 2.2955534
+    },
+    {
+     "lat": 48.8552405,
+     "lon": 2.2955538
+    },
+    {
+     "lat": 48.8552486,
+     "lon": 2.2955494
+    },
+    {
+     "lat": 48.8552541,
+     "lon": 2.295544
+    },
+    {
+     "lat": 48.855259,
+     "lon": 2.2955359
+    },
+    {
+     "lat": 48.8552629,
+     "lon": 2.2955258
+    },
+    {
+     "lat": 48.8552769,
+     "lon": 2.2955038
+    },
+    {
+     "lat": 48.8552849,
+     "lon": 2.2954964
+    },
+    {
+     "lat": 48.8552899,
+     "lon": 2.2954841
+    },
+    {
+     "lat": 48.8553325,
+     "lon": 2.2954174
+    },
+    {
+     "lat": 48.8552576,
+     "lon": 2.295309
+    }
+   ],
+   "tags": {
+    "building": "apartments",
+    "building:levels": "8",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034126,
+   "bounds": {
+    "minlat": 48.8559278,
+    "minlon": 2.2932209,
+    "maxlat": 48.8564972,
+    "maxlon": 2.2940856
+   },
+   "nodes": [
+    828532060,
+    14156734994,
+    14156734995,
+    14156734989,
+    14156734985,
+    828532876,
+    1224673740,
+    828532991,
+    828530056,
+    828533016,
+    828533416,
+    828531843,
+    828531032,
+    828532765,
+    1224673139,
+    1224673973,
+    1224673633,
+    828530130,
+    14156734964,
+    14156734986,
+    14156734996,
+    14156734997,
+    828532060
+   ],
+   "geometry": [
+    {
+     "lat": 48.8560684,
+     "lon": 2.293879
+    },
+    {
+     "lat": 48.8560913,
+     "lon": 2.2939136
+    },
+    {
+     "lat": 48.8560804,
+     "lon": 2.2939307
+    },
+    {
+     "lat": 48.8560909,
+     "lon": 2.2939461
+    },
+    {
+     "lat": 48.85613,
+     "lon": 2.2940034
+    },
+    {
+     "lat": 48.856186,
+     "lon": 2.2940856
+    },
+    {
+     "lat": 48.8562415,
+     "lon": 2.2939992
+    },
+    {
+     "lat": 48.8564972,
+     "lon": 2.2936009
+    },
+    {
+     "lat": 48.8564409,
+     "lon": 2.293518
+    },
+    {
+     "lat": 48.8564396,
+     "lon": 2.2935202
+    },
+    {
+     "lat": 48.856366,
+     "lon": 2.2934121
+    },
+    {
+     "lat": 48.8562937,
+     "lon": 2.2933057
+    },
+    {
+     "lat": 48.856295,
+     "lon": 2.2933035
+    },
+    {
+     "lat": 48.8562387,
+     "lon": 2.2932209
+    },
+    {
+     "lat": 48.8561799,
+     "lon": 2.2933125
+    },
+    {
+     "lat": 48.8560894,
+     "lon": 2.2934538
+    },
+    {
+     "lat": 48.8559792,
+     "lon": 2.2936257
+    },
+    {
+     "lat": 48.8559278,
+     "lon": 2.2937058
+    },
+    {
+     "lat": 48.855982,
+     "lon": 2.2937862
+    },
+    {
+     "lat": 48.8560192,
+     "lon": 2.2938414
+    },
+    {
+     "lat": 48.8560285,
+     "lon": 2.2938552
+    },
+    {
+     "lat": 48.8560403,
+     "lon": 2.2938366
+    },
+    {
+     "lat": 48.8560684,
+     "lon": 2.293879
+    }
+   ],
+   "tags": {
+    "architect": "Veber;Michau",
+    "building": "apartments",
+    "building:levels": "5",
+    "height": "31",
+    "roof:levels": "1",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010",
+    "start_date": "1912"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034134,
+   "bounds": {
+    "minlat": 48.8552434,
+    "minlon": 2.2945915,
+    "maxlat": 48.855489,
+    "maxlon": 2.2949621
+   },
+   "nodes": [
+    828531857,
+    828530408,
+    828531517,
+    13738066248,
+    828533276,
+    828533281,
+    828530342,
+    828530022,
+    828531398,
+    828533324,
+    828530668,
+    828531472,
+    828532630,
+    828530349,
+    828533391,
+    828531310,
+    828532729,
+    828530330,
+    828533283,
+    828531531,
+    828531877,
+    828533130,
+    828533255,
+    828529955,
+    828530116,
+    828530906,
+    828530105,
+    828531857
+   ],
+   "geometry": [
+    {
+     "lat": 48.8554565,
+     "lon": 2.2948314
+    },
+    {
+     "lat": 48.855489,
+     "lon": 2.2947808
+    },
+    {
+     "lat": 48.8553594,
+     "lon": 2.2945915
+    },
+    {
+     "lat": 48.8553008,
+     "lon": 2.2946828
+    },
+    {
+     "lat": 48.8552434,
+     "lon": 2.2947723
+    },
+    {
+     "lat": 48.8553727,
+     "lon": 2.2949621
+    },
+    {
+     "lat": 48.8553795,
+     "lon": 2.2949515
+    },
+    {
+     "lat": 48.8554066,
+     "lon": 2.2949091
+    },
+    {
+     "lat": 48.8553832,
+     "lon": 2.2948763
+    },
+    {
+     "lat": 48.8553805,
+     "lon": 2.2948724
+    },
+    {
+     "lat": 48.8553768,
+     "lon": 2.2948708
+    },
+    {
+     "lat": 48.8553705,
+     "lon": 2.2948743
+    },
+    {
+     "lat": 48.8553561,
+     "lon": 2.2948527
+    },
+    {
+     "lat": 48.8553461,
+     "lon": 2.2948464
+    },
+    {
+     "lat": 48.8553557,
+     "lon": 2.294827
+    },
+    {
+     "lat": 48.8553673,
+     "lon": 2.2948099
+    },
+    {
+     "lat": 48.8553767,
+     "lon": 2.2948235
+    },
+    {
+     "lat": 48.855386,
+     "lon": 2.2948226
+    },
+    {
+     "lat": 48.8554001,
+     "lon": 2.2948006
+    },
+    {
+     "lat": 48.855403,
+     "lon": 2.2947817
+    },
+    {
+     "lat": 48.8553942,
+     "lon": 2.2947675
+    },
+    {
+     "lat": 48.8554012,
+     "lon": 2.294756
+    },
+    {
+     "lat": 48.8554126,
+     "lon": 2.2947429
+    },
+    {
+     "lat": 48.8554179,
+     "lon": 2.2947575
+    },
+    {
+     "lat": 48.8554315,
+     "lon": 2.2947775
+    },
+    {
+     "lat": 48.8554294,
+     "lon": 2.2947857
+    },
+    {
+     "lat": 48.8554314,
+     "lon": 2.2947962
+    },
+    {
+     "lat": 48.8554565,
+     "lon": 2.2948314
+    }
+   ],
+   "tags": {
+    "building": "apartments",
+    "building:levels": "8",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034142,
+   "bounds": {
+    "minlat": 48.8567436,
+    "minlon": 2.2922816,
+    "maxlat": 48.8569397,
+    "maxlon": 2.29255
+   },
+   "nodes": [
+    828532405,
+    828531038,
+    828533146,
+    1224673246,
+    828530302,
+    828530546,
+    828533483,
+    828533169,
+    828532925,
+    828532244,
+    828532866,
+    828530040,
+    828530445,
+    828532609,
+    828532349,
+    828533056,
+    828530782,
+    828532465,
+    828531183,
+    828533250,
+    828532442,
+    828530254,
+    828531194,
+    828532308,
+    828532405
+   ],
+   "geometry": [
+    {
+     "lat": 48.8569086,
+     "lon": 2.2923901
+    },
+    {
+     "lat": 48.8568384,
+     "lon": 2.2922816
+    },
+    {
+     "lat": 48.8567915,
+     "lon": 2.2923546
+    },
+    {
+     "lat": 48.8567841,
+     "lon": 2.2923662
+    },
+    {
+     "lat": 48.856744,
+     "lon": 2.292429
+    },
+    {
+     "lat": 48.8567436,
+     "lon": 2.2924294
+    },
+    {
+     "lat": 48.8568171,
+     "lon": 2.2925375
+    },
+    {
+     "lat": 48.8568347,
+     "lon": 2.2925083
+    },
+    {
+     "lat": 48.856832,
+     "lon": 2.2924925
+    },
+    {
+     "lat": 48.8568458,
+     "lon": 2.292472
+    },
+    {
+     "lat": 48.8568554,
+     "lon": 2.2924851
+    },
+    {
+     "lat": 48.8568525,
+     "lon": 2.2925006
+    },
+    {
+     "lat": 48.8568602,
+     "lon": 2.2925128
+    },
+    {
+     "lat": 48.8568571,
+     "lon": 2.2925199
+    },
+    {
+     "lat": 48.8568776,
+     "lon": 2.29255
+    },
+    {
+     "lat": 48.8568865,
+     "lon": 2.2925471
+    },
+    {
+     "lat": 48.8568887,
+     "lon": 2.2925436
+    },
+    {
+     "lat": 48.8569397,
+     "lon": 2.2924632
+    },
+    {
+     "lat": 48.8569192,
+     "lon": 2.2924329
+    },
+    {
+     "lat": 48.8569169,
+     "lon": 2.2924361
+    },
+    {
+     "lat": 48.8569039,
+     "lon": 2.2924183
+    },
+    {
+     "lat": 48.8569075,
+     "lon": 2.292409
+    },
+    {
+     "lat": 48.8569082,
+     "lon": 2.2924006
+    },
+    {
+     "lat": 48.8569072,
+     "lon": 2.2923915
+    },
+    {
+     "lat": 48.8569086,
+     "lon": 2.2923901
+    }
+   ],
+   "tags": {
+    "architect": "E. Dalmand",
+    "building": "apartments",
+    "building:levels": "8",
+    "ref:FR:RNB": "V1D1BZF6Y9K5",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010",
+    "start_date": "1913"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034151,
+   "bounds": {
+    "minlat": 48.8550137,
+    "minlon": 2.2949486,
+    "maxlat": 48.8552594,
+    "maxlon": 2.2953195
+   },
+   "nodes": [
+    828532860,
+    828532732,
+    1224673353,
+    828530543,
+    828533072,
+    828532554,
+    828530299,
+    828532056,
+    828531638,
+    828531155,
+    828532557,
+    828532488,
+    828530077,
+    828530883,
+    828530018,
+    828533265,
+    828532836,
+    828532250,
+    828531617,
+    828533182,
+    828532359,
+    828533420,
+    828533340,
+    828532368,
+    828530307,
+    828532063,
+    828532241,
+    828530920,
+    828531989,
+    828532860
+   ],
+   "geometry": [
+    {
+     "lat": 48.8552594,
+     "lon": 2.2951388
+    },
+    {
+     "lat": 48.85513,
+     "lon": 2.2949486
+    },
+    {
+     "lat": 48.855072,
+     "lon": 2.2950387
+    },
+    {
+     "lat": 48.8550137,
+     "lon": 2.2951294
+    },
+    {
+     "lat": 48.855084,
+     "lon": 2.2952326
+    },
+    {
+     "lat": 48.8550872,
+     "lon": 2.2952371
+    },
+    {
+     "lat": 48.8550969,
+     "lon": 2.2952512
+    },
+    {
+     "lat": 48.8551269,
+     "lon": 2.2952951
+    },
+    {
+     "lat": 48.8551434,
+     "lon": 2.2953195
+    },
+    {
+     "lat": 48.8551754,
+     "lon": 2.2952697
+    },
+    {
+     "lat": 48.8551535,
+     "lon": 2.2952366
+    },
+    {
+     "lat": 48.8551499,
+     "lon": 2.2952316
+    },
+    {
+     "lat": 48.8551455,
+     "lon": 2.2952301
+    },
+    {
+     "lat": 48.8551416,
+     "lon": 2.2952308
+    },
+    {
+     "lat": 48.8551384,
+     "lon": 2.295234
+    },
+    {
+     "lat": 48.855124,
+     "lon": 2.2952125
+    },
+    {
+     "lat": 48.8551135,
+     "lon": 2.2952071
+    },
+    {
+     "lat": 48.8551375,
+     "lon": 2.2951684
+    },
+    {
+     "lat": 48.8551478,
+     "lon": 2.2951826
+    },
+    {
+     "lat": 48.8551566,
+     "lon": 2.2951815
+    },
+    {
+     "lat": 48.8551715,
+     "lon": 2.2951572
+    },
+    {
+     "lat": 48.8551708,
+     "lon": 2.2951365
+    },
+    {
+     "lat": 48.8551643,
+     "lon": 2.2951258
+    },
+    {
+     "lat": 48.8551828,
+     "lon": 2.2950984
+    },
+    {
+     "lat": 48.8551888,
+     "lon": 2.2951129
+    },
+    {
+     "lat": 48.8552041,
+     "lon": 2.2951357
+    },
+    {
+     "lat": 48.8552017,
+     "lon": 2.2951445
+    },
+    {
+     "lat": 48.8552038,
+     "lon": 2.295154
+    },
+    {
+     "lat": 48.8552273,
+     "lon": 2.2951887
+    },
+    {
+     "lat": 48.8552594,
+     "lon": 2.2951388
+    }
+   ],
+   "tags": {
+    "building": "apartments",
+    "building:levels": "8",
+    "roof:shape": "gambrel",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034153,
+   "bounds": {
+    "minlat": 48.8558161,
+    "minlon": 2.2937058,
+    "maxlat": 48.8560684,
+    "maxlon": 2.2940713
+   },
+   "nodes": [
+    828531692,
+    828532060,
+    14156734997,
+    14156734996,
+    828530130,
+    1224673113,
+    828533480,
+    828533418,
+    828530937,
+    828531003,
+    828531067,
+    828533422,
+    828533214,
+    828531962,
+    828532052,
+    828530965,
+    828532566,
+    828529926,
+    828532812,
+    828530453,
+    828530092,
+    828531148,
+    828530327,
+    828530542,
+    828532800,
+    828532131,
+    828532231,
+    828533318,
+    828530110,
+    828532468,
+    828531692
+   ],
+   "geometry": [
+    {
+     "lat": 48.8560246,
+     "lon": 2.293946
+    },
+    {
+     "lat": 48.8560684,
+     "lon": 2.293879
+    },
+    {
+     "lat": 48.8560403,
+     "lon": 2.2938366
+    },
+    {
+     "lat": 48.8560285,
+     "lon": 2.2938552
+    },
+    {
+     "lat": 48.8559278,
+     "lon": 2.2937058
+    },
+    {
+     "lat": 48.8558699,
+     "lon": 2.293796
+    },
+    {
+     "lat": 48.8558161,
+     "lon": 2.2938799
+    },
+    {
+     "lat": 48.8559174,
+     "lon": 2.2940325
+    },
+    {
+     "lat": 48.855944,
+     "lon": 2.2940713
+    },
+    {
+     "lat": 48.8559558,
+     "lon": 2.2940531
+    },
+    {
+     "lat": 48.855987,
+     "lon": 2.2940036
+    },
+    {
+     "lat": 48.8560103,
+     "lon": 2.2939678
+    },
+    {
+     "lat": 48.8559973,
+     "lon": 2.2939488
+    },
+    {
+     "lat": 48.8559781,
+     "lon": 2.2939766
+    },
+    {
+     "lat": 48.85598,
+     "lon": 2.2939805
+    },
+    {
+     "lat": 48.8559663,
+     "lon": 2.2940016
+    },
+    {
+     "lat": 48.8559589,
+     "lon": 2.293992
+    },
+    {
+     "lat": 48.8559555,
+     "lon": 2.29399
+    },
+    {
+     "lat": 48.8559492,
+     "lon": 2.2939902
+    },
+    {
+     "lat": 48.855945,
+     "lon": 2.293994
+    },
+    {
+     "lat": 48.8559263,
+     "lon": 2.2939675
+    },
+    {
+     "lat": 48.8559276,
+     "lon": 2.2939475
+    },
+    {
+     "lat": 48.8559473,
+     "lon": 2.2939242
+    },
+    {
+     "lat": 48.8559613,
+     "lon": 2.2939026
+    },
+    {
+     "lat": 48.8559739,
+     "lon": 2.2938762
+    },
+    {
+     "lat": 48.8559859,
+     "lon": 2.2938721
+    },
+    {
+     "lat": 48.8560059,
+     "lon": 2.2939008
+    },
+    {
+     "lat": 48.8560032,
+     "lon": 2.2939092
+    },
+    {
+     "lat": 48.8560049,
+     "lon": 2.2939208
+    },
+    {
+     "lat": 48.8560232,
+     "lon": 2.293948
+    },
+    {
+     "lat": 48.8560246,
+     "lon": 2.293946
+    }
+   ],
+   "tags": {
+    "building": "apartments",
+    "building:levels": "9",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034156,
+   "bounds": {
+    "minlat": 48.8554661,
+    "minlon": 2.2942586,
+    "maxlat": 48.8557012,
+    "maxlon": 2.2945917
+   },
+   "nodes": [
+    828530573,
+    828532088,
+    1224673795,
+    828532423,
+    1224673612,
+    828533376,
+    828531244,
+    828530734,
+    828530045,
+    828532449,
+    828532516,
+    828532928,
+    828530880,
+    828531018,
+    828533092,
+    828533438,
+    828532693,
+    828531121,
+    828530455,
+    828533155,
+    828530971,
+    828532073,
+    828530573
+   ],
+   "geometry": [
+    {
+     "lat": 48.8556385,
+     "lon": 2.2945477
+    },
+    {
+     "lat": 48.8557012,
+     "lon": 2.2944499
+    },
+    {
+     "lat": 48.8556668,
+     "lon": 2.2943984
+    },
+    {
+     "lat": 48.8555732,
+     "lon": 2.2942586
+    },
+    {
+     "lat": 48.8555113,
+     "lon": 2.2943549
+    },
+    {
+     "lat": 48.8554661,
+     "lon": 2.2944253
+    },
+    {
+     "lat": 48.8555781,
+     "lon": 2.2945917
+    },
+    {
+     "lat": 48.8555948,
+     "lon": 2.2945672
+    },
+    {
+     "lat": 48.8555955,
+     "lon": 2.2945616
+    },
+    {
+     "lat": 48.8555944,
+     "lon": 2.294558
+    },
+    {
+     "lat": 48.8555554,
+     "lon": 2.2944996
+    },
+    {
+     "lat": 48.8555647,
+     "lon": 2.2944855
+    },
+    {
+     "lat": 48.8555639,
+     "lon": 2.2944765
+    },
+    {
+     "lat": 48.85557,
+     "lon": 2.2944632
+    },
+    {
+     "lat": 48.8555725,
+     "lon": 2.2944424
+    },
+    {
+     "lat": 48.8555782,
+     "lon": 2.2944451
+    },
+    {
+     "lat": 48.8555843,
+     "lon": 2.2944451
+    },
+    {
+     "lat": 48.855591,
+     "lon": 2.2944416
+    },
+    {
+     "lat": 48.8555926,
+     "lon": 2.2944514
+    },
+    {
+     "lat": 48.8555923,
+     "lon": 2.2944576
+    },
+    {
+     "lat": 48.8555905,
+     "lon": 2.2944651
+    },
+    {
+     "lat": 48.8555868,
+     "lon": 2.2944713
+    },
+    {
+     "lat": 48.8556385,
+     "lon": 2.2945477
+    }
+   ],
+   "tags": {
+    "building": "apartments",
+    "building:levels": "8",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034168,
+   "bounds": {
+    "minlat": 48.8566728,
+    "minlon": 2.2924294,
+    "maxlat": 48.8569701,
+    "maxlon": 2.2928733
+   },
+   "nodes": [
+    828531851,
+    828532957,
+    828530622,
+    828531062,
+    828530281,
+    828533483,
+    828530546,
+    1224673568,
+    828530891,
+    828530728,
+    828532212,
+    828533047,
+    828532033,
+    828530863,
+    828533424,
+    828532116,
+    828530427,
+    828531116,
+    828532665,
+    828533081,
+    828530452,
+    828531851
+   ],
+   "geometry": [
+    {
+     "lat": 48.8569701,
+     "lon": 2.2927627
+    },
+    {
+     "lat": 48.8568933,
+     "lon": 2.2926501
+    },
+    {
+     "lat": 48.8568647,
+     "lon": 2.2926077
+    },
+    {
+     "lat": 48.856856,
+     "lon": 2.2925952
+    },
+    {
+     "lat": 48.8568475,
+     "lon": 2.2925824
+    },
+    {
+     "lat": 48.8568171,
+     "lon": 2.2925375
+    },
+    {
+     "lat": 48.8567436,
+     "lon": 2.2924294
+    },
+    {
+     "lat": 48.8567032,
+     "lon": 2.2924926
+    },
+    {
+     "lat": 48.8566728,
+     "lon": 2.2925403
+    },
+    {
+     "lat": 48.8567447,
+     "lon": 2.2926464
+    },
+    {
+     "lat": 48.8567701,
+     "lon": 2.2926072
+    },
+    {
+     "lat": 48.8567919,
+     "lon": 2.2926393
+    },
+    {
+     "lat": 48.8567945,
+     "lon": 2.2926358
+    },
+    {
+     "lat": 48.8568326,
+     "lon": 2.2926908
+    },
+    {
+     "lat": 48.8568374,
+     "lon": 2.2926948
+    },
+    {
+     "lat": 48.8568413,
+     "lon": 2.2926953
+    },
+    {
+     "lat": 48.8568466,
+     "lon": 2.2926888
+    },
+    {
+     "lat": 48.8568549,
+     "lon": 2.2927006
+    },
+    {
+     "lat": 48.8568541,
+     "lon": 2.2927307
+    },
+    {
+     "lat": 48.8568293,
+     "lon": 2.2927707
+    },
+    {
+     "lat": 48.8568988,
+     "lon": 2.2928733
+    },
+    {
+     "lat": 48.8569701,
+     "lon": 2.2927627
+    }
+   ],
+   "tags": {
+    "building": "apartments",
+    "building:levels": "8",
+    "building:material": "brick",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034173,
+   "bounds": {
+    "minlat": 48.8558383,
+    "minlon": 2.2941269,
+    "maxlat": 48.856087,
+    "maxlon": 2.2944261
+   },
+   "nodes": [
+    828530429,
+    828532855,
+    828531819,
+    828532818,
+    828533188,
+    828532351,
+    828532551,
+    828530425,
+    828530555,
+    828532892,
+    828530483,
+    828533390,
+    828531512,
+    828531902,
+    828532399,
+    828533345,
+    828530054,
+    828530382,
+    1224673817,
+    828530945,
+    1224672961,
+    828532384,
+    828530429
+   ],
+   "geometry": [
+    {
+     "lat": 48.856007,
+     "lon": 2.2941269
+    },
+    {
+     "lat": 48.8559921,
+     "lon": 2.2941495
+    },
+    {
+     "lat": 48.8559899,
+     "lon": 2.2941538
+    },
+    {
+     "lat": 48.8559891,
+     "lon": 2.2941589
+    },
+    {
+     "lat": 48.8559912,
+     "lon": 2.2941665
+    },
+    {
+     "lat": 48.8559809,
+     "lon": 2.2941833
+    },
+    {
+     "lat": 48.8559501,
+     "lon": 2.2941836
+    },
+    {
+     "lat": 48.8559438,
+     "lon": 2.2941748
+    },
+    {
+     "lat": 48.855946,
+     "lon": 2.2941683
+    },
+    {
+     "lat": 48.8559453,
+     "lon": 2.2941612
+    },
+    {
+     "lat": 48.8559467,
+     "lon": 2.2941593
+    },
+    {
+     "lat": 48.8559281,
+     "lon": 2.2941331
+    },
+    {
+     "lat": 48.8559258,
+     "lon": 2.2941352
+    },
+    {
+     "lat": 48.8559224,
+     "lon": 2.2941345
+    },
+    {
+     "lat": 48.8559188,
+     "lon": 2.2941365
+    },
+    {
+     "lat": 48.8559108,
+     "lon": 2.2941491
+    },
+    {
+     "lat": 48.8559021,
+     "lon": 2.2941365
+    },
+    {
+     "lat": 48.8558383,
+     "lon": 2.2942358
+    },
+    {
+     "lat": 48.855889,
+     "lon": 2.2943104
+    },
+    {
+     "lat": 48.8559675,
+     "lon": 2.2944261
+    },
+    {
+     "lat": 48.8560173,
+     "lon": 2.2943486
+    },
+    {
+     "lat": 48.856087,
+     "lon": 2.2942402
+    },
+    {
+     "lat": 48.856007,
+     "lon": 2.2941269
+    }
+   ],
+   "tags": {
+    "architect": "Veber;Michau",
+    "building": "apartments",
+    "building:levels": "9",
+    "ref:FR:RNB": "W84MZEKAA26G",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010",
+    "start_date": "1911"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034184,
+   "bounds": {
+    "minlat": 48.8568887,
+    "minlon": 2.2924632,
+    "maxlat": 48.8570571,
+    "maxlon": 2.2927627
+   },
+   "nodes": [
+    828533312,
+    828533144,
+    828531918,
+    828530549,
+    828533183,
+    828533229,
+    828532465,
+    828530782,
+    828532621,
+    828530058,
+    828532201,
+    828531047,
+    828531549,
+    828531212,
+    828530171,
+    828532957,
+    828531851,
+    828531924,
+    828533341,
+    828530633,
+    828533312
+   ],
+   "geometry": [
+    {
+     "lat": 48.8569858,
+     "lon": 2.2925132
+    },
+    {
+     "lat": 48.8569849,
+     "lon": 2.292516
+    },
+    {
+     "lat": 48.8569793,
+     "lon": 2.2925133
+    },
+    {
+     "lat": 48.8569704,
+     "lon": 2.2925159
+    },
+    {
+     "lat": 48.8569594,
+     "lon": 2.2925002
+    },
+    {
+     "lat": 48.8569614,
+     "lon": 2.2924954
+    },
+    {
+     "lat": 48.8569397,
+     "lon": 2.2924632
+    },
+    {
+     "lat": 48.8568887,
+     "lon": 2.2925436
+    },
+    {
+     "lat": 48.8569017,
+     "lon": 2.292561
+    },
+    {
+     "lat": 48.8568998,
+     "lon": 2.2925792
+    },
+    {
+     "lat": 48.8569113,
+     "lon": 2.2925951
+    },
+    {
+     "lat": 48.8569242,
+     "lon": 2.2925934
+    },
+    {
+     "lat": 48.8569242,
+     "lon": 2.2926156
+    },
+    {
+     "lat": 48.8569199,
+     "lon": 2.2926157
+    },
+    {
+     "lat": 48.8569147,
+     "lon": 2.2926186
+    },
+    {
+     "lat": 48.8568933,
+     "lon": 2.2926501
+    },
+    {
+     "lat": 48.8569701,
+     "lon": 2.2927627
+    },
+    {
+     "lat": 48.8570571,
+     "lon": 2.2926264
+    },
+    {
+     "lat": 48.8570066,
+     "lon": 2.2925541
+    },
+    {
+     "lat": 48.8570099,
+     "lon": 2.2925483
+    },
+    {
+     "lat": 48.8569858,
+     "lon": 2.2925132
+    }
+   ],
+   "tags": {
+    "building": "apartments",
+    "building:levels": "8",
+    "building:material": "limestone",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 69034198,
+   "bounds": {
+    "minlat": 48.8556084,
+    "minlon": 2.2951348,
+    "maxlat": 48.8559573,
+    "maxlon": 2.295663
+   },
+   "nodes": [
+    828533103,
+    828532075,
+    1224673783,
+    828530495,
+    828531438,
+    828530383,
+    828530722,
+    828531698,
+    828530182,
+    828532909,
+    828533057,
+    828530676,
+    828533075,
+    828531137,
+    828530231,
+    828531209,
+    828530977,
+    828532972,
+    828530227,
+    828530234,
+    828532531,
+    828533396,
+    828533185,
+    828531314,
+    828530272,
+    1224674038,
+    828531312,
+    828530928,
+    828532261,
+    828529979,
+    828532937,
+    828530258,
+    828530301,
+    828530237,
+    828533103
+   ],
+   "geometry": [
+    {
+     "lat": 48.8559573,
+     "lon": 2.2953228
+    },
+    {
+     "lat": 48.8558296,
+     "lon": 2.2951348
+    },
+    {
+     "lat": 48.8557694,
+     "lon": 2.2952239
+    },
+    {
+     "lat": 48.8557464,
+     "lon": 2.2952596
+    },
+    {
+     "lat": 48.855773,
+     "lon": 2.2953003
+    },
+    {
+     "lat": 48.8557728,
+     "lon": 2.2953027
+    },
+    {
+     "lat": 48.8557779,
+     "lon": 2.2953144
+    },
+    {
+     "lat": 48.8557793,
+     "lon": 2.2953306
+    },
+    {
+     "lat": 48.8557778,
+     "lon": 2.2953407
+    },
+    {
+     "lat": 48.8557741,
+     "lon": 2.2953501
+    },
+    {
+     "lat": 48.8557756,
+     "lon": 2.2953535
+    },
+    {
+     "lat": 48.8557557,
+     "lon": 2.2953845
+    },
+    {
+     "lat": 48.8557495,
+     "lon": 2.2953742
+    },
+    {
+     "lat": 48.8557442,
+     "lon": 2.2953748
+    },
+    {
+     "lat": 48.8557266,
+     "lon": 2.295401
+    },
+    {
+     "lat": 48.8557269,
+     "lon": 2.2954093
+    },
+    {
+     "lat": 48.8557345,
+     "lon": 2.2954194
+    },
+    {
+     "lat": 48.8557154,
+     "lon": 2.2954464
+    },
+    {
+     "lat": 48.8557138,
+     "lon": 2.2954448
+    },
+    {
+     "lat": 48.8557052,
+     "lon": 2.2954516
+    },
+    {
+     "lat": 48.8556948,
+     "lon": 2.2954531
+    },
+    {
+     "lat": 48.8556883,
+     "lon": 2.2954503
+    },
+    {
+     "lat": 48.8556831,
+     "lon": 2.2954448
+    },
+    {
+     "lat": 48.8556801,
+     "lon": 2.295448
+    },
+    {
+     "lat": 48.8556521,
+     "lon": 2.2954069
+    },
+    {
+     "lat": 48.8556334,
+     "lon": 2.2954359
+    },
+    {
+     "lat": 48.8556084,
+     "lon": 2.2954747
+    },
+    {
+     "lat": 48.8557399,
+     "lon": 2.295663
+    },
+    {
+     "lat": 48.8557758,
+     "lon": 2.2956082
+    },
+    {
+     "lat": 48.8557772,
+     "lon": 2.2956085
+    },
+    {
+     "lat": 48.855886,
+     "lon": 2.2954384
+    },
+    {
+     "lat": 48.8558848,
+     "lon": 2.2954359
+    },
+    {
+     "lat": 48.85592,
+     "lon": 2.2953812
+    },
+    {
+     "lat": 48.855919,
+     "lon": 2.295379
+    },
+    {
+     "lat": 48.8559573,
+     "lon": 2.2953228
+    }
+   ],
+   "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "15",
+    "addr:postcode": "75007",
+    "addr:street": "Avenue Charles Floquet",
+    "building": "yes",
+    "contact:email": "paris@embassy.mzv.cz",
+    "contact:phone": "+33 1 40 65 13 00",
+    "country": "CZ",
+    "diplomatic": "embassy",
+    "embassy": "yes",
+    "name": "Ambassade de R\u00e9publique tch\u00e8que",
+    "name:cs": "Velvyslanectv\u00ed \u010cesk\u00e9 republiky",
+    "name:en": "Embassy of the Czech Republic",
+    "name:fr": "Ambassade de Tch\u00e9quie",
+    "office": "diplomatic",
+    "opening_hours": "Mo-Fr 09:00-13:00, 13:30-17:30",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010",
+    "target": "FR",
+    "website": "https://www.mzv.cz/paris",
+    "wikidata": "Q11879193"
+   }
+  },
+  {
+   "type": "way",
+   "id": 73436130,
+   "bounds": {
+    "minlat": 48.8586131,
+    "minlon": 2.2890041,
+    "maxlat": 48.8599161,
+    "maxlon": 2.2905485
+   },
+   "nodes": [
+    185848442,
+    185875821,
+    185875823
+   ],
+   "geometry": [
+    {
+     "lat": 48.8586131,
+     "lon": 2.2890041
+    },
+    {
+     "lat": 48.8591569,
+     "lon": 2.2896077
+    },
+    {
+     "lat": 48.8599161,
+     "lon": 2.2905485
+    }
+   ],
+   "tags": {
+    "alt_name": "Voie Georges Pompidou",
+    "bicycle": "no",
+    "dual_carriageway": "yes",
+    "enforcement:operator": "Police nationale",
+    "foot": "no",
+    "hazmat": "no",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "3.9",
+    "maxspeed": "50",
+    "moped": "no",
+    "name": "Avenue de New York",
+    "name:etymology:wikidata": "Q60",
+    "name:zh": "\u7ebd\u7ea6\u5927\u9053",
+    "oneway": "yes",
+    "operator": "Ville de Paris",
+    "operator:authority": "Maire de Paris dans le respect des prescriptions prises par le pr\u00e9fet de police",
+    "operator:authority:related_law": "III de l'article L. 2512-14 du code g\u00e9n\u00e9ral des collectivit\u00e9s territoriales",
+    "sidewalk:both": "no",
+    "smoothness": "good",
+    "source:operator:authority": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000035244298/#LEGIARTI000035244298",
+    "surface": "asphalt",
+    "zone:traffic": "FR:urban"
+   }
+  },
+  {
+   "type": "way",
+   "id": 84865102,
+   "bounds": {
+    "minlat": 48.8547095,
+    "minlon": 2.2919144,
+    "maxlat": 48.8569169,
+    "maxlon": 2.2953648
+   },
+   "nodes": [
+    13361593033,
+    2705349739,
+    470175,
+    5682929173,
+    910810881,
+    160014360,
+    2705349765,
+    12334063582,
+    6188300330,
+    36485460,
+    11902366985,
+    36485568,
+    2705349804,
+    2705349835,
+    160025687
+   ],
+   "geometry": [
+    {
+     "lat": 48.8547095,
+     "lon": 2.2953648
+    },
+    {
+     "lat": 48.8547546,
+     "lon": 2.2952995
+    },
+    {
+     "lat": 48.8547759,
+     "lon": 2.2952646
+    },
+    {
+     "lat": 48.8548485,
+     "lon": 2.295146
+    },
+    {
+     "lat": 48.8551365,
+     "lon": 2.2946992
+    },
+    {
+     "lat": 48.8555675,
+     "lon": 2.2940284
+    },
+    {
+     "lat": 48.8556154,
+     "lon": 2.2939538
+    },
+    {
+     "lat": 48.8558395,
+     "lon": 2.2936036
+    },
+    {
+     "lat": 48.8560925,
+     "lon": 2.2932081
+    },
+    {
+     "lat": 48.856161,
+     "lon": 2.2931026
+    },
+    {
+     "lat": 48.8562468,
+     "lon": 2.2929679
+    },
+    {
+     "lat": 48.8562691,
+     "lon": 2.292933
+    },
+    {
+     "lat": 48.8563296,
+     "lon": 2.2928379
+    },
+    {
+     "lat": 48.8568012,
+     "lon": 2.2920963
+    },
+    {
+     "lat": 48.8569169,
+     "lon": 2.2919144
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue de Suffren",
+    "name:etymology:wikidata": "Q982584",
+    "name:zh": "\u53d9\u5f17\u6717\u5927\u9053",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 84867917,
+   "bounds": {
+    "minlat": 48.8589084,
+    "minlon": 2.2931106,
+    "maxlat": 48.8589534,
+    "maxlon": 2.2932948
+   },
+   "nodes": [
+    281774765,
+    9119504217,
+    281774796
+   ],
+   "geometry": [
+    {
+     "lat": 48.8589534,
+     "lon": 2.2931106
+    },
+    {
+     "lat": 48.858921,
+     "lon": 2.2932153
+    },
+    {
+     "lat": 48.8589084,
+     "lon": 2.2932948
+    }
+   ],
+   "tags": {
+    "cycleway:right": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "service",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Pont d'I\u00e9na",
+    "name:etymology:wikidata": "Q154426",
+    "name:zh": "\u8036\u62ff\u6865",
+    "oneway": "yes",
+    "psv": "designated",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 84867924,
+   "bounds": {
+    "minlat": 48.8588858,
+    "minlon": 2.2930217,
+    "maxlat": 48.8589534,
+    "maxlon": 2.2931106
+   },
+   "nodes": [
+    281774765,
+    9119504218,
+    653598371
+   ],
+   "geometry": [
+    {
+     "lat": 48.8589534,
+     "lon": 2.2931106
+    },
+    {
+     "lat": 48.8589012,
+     "lon": 2.2930445
+    },
+    {
+     "lat": 48.8588858,
+     "lon": 2.2930217
+    }
+   ],
+   "tags": {
+    "dual_carriageway": "yes",
+    "foot": "no",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 84867928,
+   "bounds": {
+    "minlat": 48.8590259,
+    "minlon": 2.293461,
+    "maxlat": 48.8601235,
+    "maxlon": 2.2950238
+   },
+   "nodes": [
+    177215574,
+    9119504222,
+    653598360,
+    6590960064
+   ],
+   "geometry": [
+    {
+     "lat": 48.8590259,
+     "lon": 2.293461
+    },
+    {
+     "lat": 48.8591112,
+     "lon": 2.2935842
+    },
+    {
+     "lat": 48.8591266,
+     "lon": 2.2936068
+    },
+    {
+     "lat": 48.8601235,
+     "lon": 2.2950238
+    }
+   ],
+   "tags": {
+    "busway:right": "lane",
+    "cycleway:right": "share_busway",
+    "dual_carriageway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 106451213,
+   "bounds": {
+    "minlat": 48.8574919,
+    "minlon": 2.2909874,
+    "maxlat": 48.8578051,
+    "maxlon": 2.2913886
+   },
+   "nodes": [
+    205086386,
+    12598087129,
+    12598087126,
+    470177
+   ],
+   "geometry": [
+    {
+     "lat": 48.8578051,
+     "lon": 2.2913886
+    },
+    {
+     "lat": 48.8576467,
+     "lon": 2.2911852
+    },
+    {
+     "lat": 48.8576283,
+     "lon": 2.2911616
+    },
+    {
+     "lat": 48.8574919,
+     "lon": 2.2909874
+    }
+   ],
+   "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "separate",
+    "dual_carriageway": "yes",
+    "foot": "no",
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 137032390,
+   "bounds": {
+    "minlat": 48.8594634,
+    "minlon": 2.292848,
+    "maxlat": 48.8615611,
+    "maxlon": 2.2956491
+   },
+   "nodes": [
+    1503278483,
+    3422228490,
+    3422228489,
+    11244139478,
+    3422228493,
+    1503278492,
+    3422228495,
+    3422228496,
+    1503278498,
+    1503278495,
+    1503278500,
+    4955856168,
+    1503278521,
+    4955856166,
+    4955856154,
+    4955856153,
+    4955856155,
+    4955856156,
+    4955856157,
+    4955856158,
+    1503278598,
+    1376125955,
+    1376125953,
+    4033475086,
+    1376125941,
+    1376125934,
+    11244139349,
+    11244139348,
+    11244139345,
+    11244139347,
+    11244139346,
+    4532598850,
+    11244139359,
+    11244139360,
+    11244139351,
+    11244139362,
+    11244139361,
+    11244139358,
+    11244139357,
+    11244139356,
+    13458928581,
+    1503278483
+   ],
+   "geometry": [
+    {
+     "lat": 48.8594634,
+     "lon": 2.2929779
+    },
+    {
+     "lat": 48.8594876,
+     "lon": 2.2930145
+    },
+    {
+     "lat": 48.8594669,
+     "lon": 2.2930462
+    },
+    {
+     "lat": 48.8596018,
+     "lon": 2.2932474
+    },
+    {
+     "lat": 48.859634,
+     "lon": 2.2931959
+    },
+    {
+     "lat": 48.8597066,
+     "lon": 2.2933001
+    },
+    {
+     "lat": 48.8597653,
+     "lon": 2.293384
+    },
+    {
+     "lat": 48.8597354,
+     "lon": 2.2934309
+    },
+    {
+     "lat": 48.8598574,
+     "lon": 2.2936077
+    },
+    {
+     "lat": 48.8598496,
+     "lon": 2.2936208
+    },
+    {
+     "lat": 48.8601185,
+     "lon": 2.2940186
+    },
+    {
+     "lat": 48.8602469,
+     "lon": 2.2938075
+    },
+    {
+     "lat": 48.8602822,
+     "lon": 2.2937494
+    },
+    {
+     "lat": 48.8603181,
+     "lon": 2.2938077
+    },
+    {
+     "lat": 48.8608672,
+     "lon": 2.29461
+    },
+    {
+     "lat": 48.8608825,
+     "lon": 2.2945807
+    },
+    {
+     "lat": 48.8610078,
+     "lon": 2.2947577
+    },
+    {
+     "lat": 48.861265,
+     "lon": 2.2951838
+    },
+    {
+     "lat": 48.861376,
+     "lon": 2.2953774
+    },
+    {
+     "lat": 48.8615157,
+     "lon": 2.2956491
+    },
+    {
+     "lat": 48.8615458,
+     "lon": 2.2956202
+    },
+    {
+     "lat": 48.8615611,
+     "lon": 2.2956055
+    },
+    {
+     "lat": 48.8613368,
+     "lon": 2.2951848
+    },
+    {
+     "lat": 48.8610074,
+     "lon": 2.2946533
+    },
+    {
+     "lat": 48.8606861,
+     "lon": 2.2941719
+    },
+    {
+     "lat": 48.8600663,
+     "lon": 2.2932693
+    },
+    {
+     "lat": 48.8600091,
+     "lon": 2.2931855
+    },
+    {
+     "lat": 48.8599843,
+     "lon": 2.2932235
+    },
+    {
+     "lat": 48.8599401,
+     "lon": 2.2931583
+    },
+    {
+     "lat": 48.8598923,
+     "lon": 2.2930875
+    },
+    {
+     "lat": 48.8599165,
+     "lon": 2.293051
+    },
+    {
+     "lat": 48.8599019,
+     "lon": 2.2930286
+    },
+    {
+     "lat": 48.8598927,
+     "lon": 2.2930165
+    },
+    {
+     "lat": 48.8598684,
+     "lon": 2.293054
+    },
+    {
+     "lat": 48.859851,
+     "lon": 2.2930288
+    },
+    {
+     "lat": 48.8598352,
+     "lon": 2.2930059
+    },
+    {
+     "lat": 48.8597576,
+     "lon": 2.2929839
+    },
+    {
+     "lat": 48.8596333,
+     "lon": 2.2929221
+    },
+    {
+     "lat": 48.8595704,
+     "lon": 2.2928727
+    },
+    {
+     "lat": 48.8595466,
+     "lon": 2.292848
+    },
+    {
+     "lat": 48.8594929,
+     "lon": 2.2929318
+    },
+    {
+     "lat": 48.8594634,
+     "lon": 2.2929779
+    }
+   ],
+   "tags": {
+    "area": "yes",
+    "highway": "pedestrian",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Port de la Bourdonnais",
+    "name:etymology:wikidata": "Q828583",
+    "smoothness": "good",
+    "surface": "sett"
+   }
+  },
+  {
+   "type": "way",
+   "id": 196786469,
+   "bounds": {
+    "minlat": 48.8546229,
+    "minlon": 2.295505,
+    "maxlat": 48.8550383,
+    "maxlon": 2.2961229
+   },
+   "nodes": [
+    21378257,
+    2705349749,
+    6069357403,
+    6217021825,
+    160018100,
+    13361593032,
+    2705349738,
+    21346783
+   ],
+   "geometry": [
+    {
+     "lat": 48.8550383,
+     "lon": 2.2961229
+    },
+    {
+     "lat": 48.8549818,
+     "lon": 2.2960391
+    },
+    {
+     "lat": 48.8548742,
+     "lon": 2.2958798
+    },
+    {
+     "lat": 48.8548488,
+     "lon": 2.2958421
+    },
+    {
+     "lat": 48.85479,
+     "lon": 2.2957549
+    },
+    {
+     "lat": 48.8547499,
+     "lon": 2.295692
+    },
+    {
+     "lat": 48.8547232,
+     "lon": 2.2956502
+    },
+    {
+     "lat": 48.8546229,
+     "lon": 2.295505
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "dual_carriageway": "yes",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue Joseph Bouvard",
+    "name:etymology:wikidata": "Q3184174",
+    "oneway": "yes",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 196794657,
+   "bounds": {
+    "minlat": 48.8551132,
+    "minlon": 2.296725,
+    "maxlat": 48.8556922,
+    "maxlon": 2.2975681
+   },
+   "nodes": [
+    5306314261,
+    133128621,
+    24909781
+   ],
+   "geometry": [
+    {
+     "lat": 48.8551132,
+     "lon": 2.296725
+    },
+    {
+     "lat": 48.8552187,
+     "lon": 2.2968795
+    },
+    {
+     "lat": 48.8556922,
+     "lon": 2.2975681
+    }
+   ],
+   "tags": {
+    "cycleway": "no",
+    "dual_carriageway": "yes",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue Joseph Bouvard",
+    "name:etymology:wikidata": "Q3184174",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 240774661,
+   "bounds": {
+    "minlat": 48.8552714,
+    "minlon": 2.289546,
+    "maxlat": 48.8574919,
+    "maxlon": 2.2910251
+   },
+   "nodes": [
+    661233,
+    2484772343,
+    13167604888,
+    2484772345,
+    2484772346,
+    2484772357,
+    2484772372,
+    2484772376,
+    2484772378,
+    2484772380,
+    2484772381,
+    2484772384,
+    2484772386,
+    5710424924,
+    5710424923,
+    11813216439,
+    470177
+   ],
+   "geometry": [
+    {
+     "lat": 48.8552714,
+     "lon": 2.289546
+    },
+    {
+     "lat": 48.8554021,
+     "lon": 2.2897806
+    },
+    {
+     "lat": 48.8554079,
+     "lon": 2.289781
+    },
+    {
+     "lat": 48.8554226,
+     "lon": 2.2897886
+    },
+    {
+     "lat": 48.8554378,
+     "lon": 2.2897937
+    },
+    {
+     "lat": 48.8558494,
+     "lon": 2.2899552
+    },
+    {
+     "lat": 48.8564221,
+     "lon": 2.2901757
+    },
+    {
+     "lat": 48.8565493,
+     "lon": 2.290229
+    },
+    {
+     "lat": 48.8567013,
+     "lon": 2.2903335
+    },
+    {
+     "lat": 48.8569495,
+     "lon": 2.290531
+    },
+    {
+     "lat": 48.8570941,
+     "lon": 2.2907058
+    },
+    {
+     "lat": 48.8571358,
+     "lon": 2.2907473
+    },
+    {
+     "lat": 48.8571567,
+     "lon": 2.2907677
+    },
+    {
+     "lat": 48.8572338,
+     "lon": 2.2908308
+    },
+    {
+     "lat": 48.8573607,
+     "lon": 2.2910251
+    },
+    {
+     "lat": 48.857393,
+     "lon": 2.2910024
+    },
+    {
+     "lat": 48.8574919,
+     "lon": 2.2909874
+    }
+   ],
+   "tags": {
+    "cycleway": "sidewalk",
+    "highway": "cycleway",
+    "lit": "yes",
+    "name": "Quai Jacques Chirac",
+    "name:etymology:wikidata": "Q2105",
+    "name:zh": "\u96c5\u514b\u00b7\u5e0c\u62c9\u514b\u5824\u5cb8",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "1.5"
+   }
+  },
+  {
+   "type": "way",
+   "id": 265704228,
+   "bounds": {
+    "minlat": 48.856764,
+    "minlon": 2.2936754,
+    "maxlat": 48.8570323,
+    "maxlon": 2.2940603
+   },
+   "nodes": [
+    6900473051,
+    5893989278,
+    159973957
+   ],
+   "geometry": [
+    {
+     "lat": 48.856764,
+     "lon": 2.2936754
+    },
+    {
+     "lat": 48.8569603,
+     "lon": 2.2939494
+    },
+    {
+     "lat": 48.8570323,
+     "lon": 2.2940603
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "maxspeed": "walk",
+    "motor_vehicle": "designated",
+    "name": "Avenue Octave Gr\u00e9ard",
+    "name:etymology:wikidata": "Q3348840",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 330438981,
+   "bounds": {
+    "minlat": 48.8589324,
+    "minlon": 2.2968652,
+    "maxlat": 48.8593576,
+    "maxlon": 2.2974678
+   },
+   "nodes": [
+    368286,
+    160027545,
+    6361010819,
+    34845749
+   ],
+   "geometry": [
+    {
+     "lat": 48.8589324,
+     "lon": 2.2968652
+    },
+    {
+     "lat": 48.858996,
+     "lon": 2.2969453
+    },
+    {
+     "lat": 48.8592941,
+     "lon": 2.297376
+    },
+    {
+     "lat": 48.8593576,
+     "lon": 2.2974678
+    }
+   ],
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue Silvestre de Sacy",
+    "name:etymology:wikidata": "Q507774",
+    "note": "Silvestre avec un i et pas un y (v\u00e9rifi\u00e9 sur wikip\u00e9dia)",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "surface": "sett"
+   }
+  },
+  {
+   "type": "way",
+   "id": 335101045,
+   "bounds": {
+    "minlat": 48.8549441,
+    "minlon": 2.2888785,
+    "maxlat": 48.8576323,
+    "maxlon": 2.2905428
+   },
+   "nodes": [
+    4547131006,
+    3422228268,
+    3422228260,
+    3422228253,
+    3422228243,
+    3422228237,
+    3422228229,
+    3422228224,
+    6082814062,
+    6082814061,
+    3422228219,
+    6082814060,
+    6082814056
+   ],
+   "geometry": [
+    {
+     "lat": 48.8576323,
+     "lon": 2.2905428
+    },
+    {
+     "lat": 48.8574737,
+     "lon": 2.2903138
+    },
+    {
+     "lat": 48.8572104,
+     "lon": 2.2900344
+    },
+    {
+     "lat": 48.8569182,
+     "lon": 2.2898239
+    },
+    {
+     "lat": 48.8566576,
+     "lon": 2.2896717
+    },
+    {
+     "lat": 48.8563175,
+     "lon": 2.2895153
+    },
+    {
+     "lat": 48.8555878,
+     "lon": 2.2892089
+    },
+    {
+     "lat": 48.8553355,
+     "lon": 2.2890598
+    },
+    {
+     "lat": 48.8550733,
+     "lon": 2.2888812
+    },
+    {
+     "lat": 48.8550472,
+     "lon": 2.2888785
+    },
+    {
+     "lat": 48.8550225,
+     "lon": 2.2888872
+    },
+    {
+     "lat": 48.8550013,
+     "lon": 2.2889023
+    },
+    {
+     "lat": 48.8549441,
+     "lon": 2.2890221
+    }
+   ],
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Promenade d'Australie",
+    "name:etymology:wikidata": "Q408",
+    "surface": "compacted"
+   }
+  },
+  {
+   "type": "way",
+   "id": 335260394,
+   "bounds": {
+    "minlat": 48.857199,
+    "minlon": 2.2938666,
+    "maxlat": 48.8576018,
+    "maxlon": 2.2944653
+   },
+   "nodes": [
+    828531474,
+    828532690,
+    828531495,
+    828531094,
+    828532309,
+    828532750,
+    828533413,
+    828533120,
+    828530300,
+    828532650,
+    828530174,
+    828532533,
+    828530708,
+    828532577,
+    828532280,
+    828531945,
+    828532894,
+    828532213,
+    828530763,
+    828530738,
+    828530662,
+    828533296,
+    828530684,
+    828530740,
+    828532738,
+    828530157,
+    3422228270,
+    639613207,
+    828531474
+   ],
+   "geometry": [
+    {
+     "lat": 48.8576018,
+     "lon": 2.2943176
+    },
+    {
+     "lat": 48.8575894,
+     "lon": 2.2942942
+    },
+    {
+     "lat": 48.8575404,
+     "lon": 2.2942206
+    },
+    {
+     "lat": 48.8575344,
+     "lon": 2.2942296
+    },
+    {
+     "lat": 48.8574951,
+     "lon": 2.2941689
+    },
+    {
+     "lat": 48.857506,
+     "lon": 2.2941526
+    },
+    {
+     "lat": 48.8575071,
+     "lon": 2.294151
+    },
+    {
+     "lat": 48.8574562,
+     "lon": 2.2940729
+    },
+    {
+     "lat": 48.8574554,
+     "lon": 2.2940742
+    },
+    {
+     "lat": 48.8574428,
+     "lon": 2.2940928
+    },
+    {
+     "lat": 48.8573956,
+     "lon": 2.2940204
+    },
+    {
+     "lat": 48.8573864,
+     "lon": 2.294034
+    },
+    {
+     "lat": 48.8573482,
+     "lon": 2.2939752
+    },
+    {
+     "lat": 48.8573573,
+     "lon": 2.2939615
+    },
+    {
+     "lat": 48.8573185,
+     "lon": 2.2939016
+    },
+    {
+     "lat": 48.8573094,
+     "lon": 2.2939153
+    },
+    {
+     "lat": 48.8572776,
+     "lon": 2.2938666
+    },
+    {
+     "lat": 48.857199,
+     "lon": 2.2939871
+    },
+    {
+     "lat": 48.8572295,
+     "lon": 2.2940327
+    },
+    {
+     "lat": 48.857225,
+     "lon": 2.294039
+    },
+    {
+     "lat": 48.8574208,
+     "lon": 2.2943329
+    },
+    {
+     "lat": 48.8574192,
+     "lon": 2.2943353
+    },
+    {
+     "lat": 48.8574456,
+     "lon": 2.2943746
+    },
+    {
+     "lat": 48.8574541,
+     "lon": 2.2943617
+    },
+    {
+     "lat": 48.8574716,
+     "lon": 2.2943843
+    },
+    {
+     "lat": 48.8574619,
+     "lon": 2.2943991
+    },
+    {
+     "lat": 48.8575013,
+     "lon": 2.294457
+    },
+    {
+     "lat": 48.8575069,
+     "lon": 2.2944653
+    },
+    {
+     "lat": 48.8576018,
+     "lon": 2.2943176
+    }
+   ],
+   "tags": {
+    "building": "yes",
+    "check_date": "2026-03-20",
+    "name": "Centre \u00e9metteur TDF de la Tour Eiffel",
+    "office": "company",
+    "operator": "TDF",
+    "roof:material": "glass",
+    "source": "cadastre-dgi-fr source : Direction G\u00e9n\u00e9rale des Imp\u00f4ts - Cadastre. Mise \u00e0 jour : 2010"
+   }
+  },
+  {
+   "type": "way",
+   "id": 414450389,
+   "bounds": {
+    "minlat": 48.8571279,
+    "minlon": 2.2906376,
+    "maxlat": 48.8574947,
+    "maxlon": 2.291074
+   },
+   "nodes": [
+    4155927599,
+    10994268020,
+    6046637276,
+    4155917788,
+    4155917784,
+    4155917783,
+    2386533013,
+    4155917782,
+    10994268021,
+    10978555096,
+    10978555095,
+    10994268022,
+    4155917787,
+    2386533045,
+    4155927590,
+    4155927595,
+    6046637279,
+    4155927589,
+    6046637278,
+    4155927598,
+    10994268019,
+    10978555083,
+    4155927600,
+    10994268017,
+    6047143080,
+    4155927599
+   ],
+   "geometry": [
+    {
+     "lat": 48.8574559,
+     "lon": 2.2906376
+    },
+    {
+     "lat": 48.8574118,
+     "lon": 2.2907015
+    },
+    {
+     "lat": 48.857336,
+     "lon": 2.2908107
+    },
+    {
+     "lat": 48.857269,
+     "lon": 2.2909118
+    },
+    {
+     "lat": 48.8571885,
+     "lon": 2.2909227
+    },
+    {
+     "lat": 48.8571425,
+     "lon": 2.2908591
+    },
+    {
+     "lat": 48.8571352,
+     "lon": 2.2908715
+    },
+    {
+     "lat": 48.8571279,
+     "lon": 2.2908839
+    },
+    {
+     "lat": 48.857175,
+     "lon": 2.2909474
+    },
+    {
+     "lat": 48.8571901,
+     "lon": 2.2909685
+    },
+    {
+     "lat": 48.8572051,
+     "lon": 2.2909892
+    },
+    {
+     "lat": 48.8572277,
+     "lon": 2.2910206
+    },
+    {
+     "lat": 48.8572654,
+     "lon": 2.291074
+    },
+    {
+     "lat": 48.857273,
+     "lon": 2.291061
+    },
+    {
+     "lat": 48.8572814,
+     "lon": 2.2910472
+    },
+    {
+     "lat": 48.857264,
+     "lon": 2.2910233
+    },
+    {
+     "lat": 48.8573087,
+     "lon": 2.2909553
+    },
+    {
+     "lat": 48.857316,
+     "lon": 2.2909669
+    },
+    {
+     "lat": 48.8573339,
+     "lon": 2.290941
+    },
+    {
+     "lat": 48.8574019,
+     "lon": 2.2908398
+    },
+    {
+     "lat": 48.8574532,
+     "lon": 2.2907606
+    },
+    {
+     "lat": 48.8574884,
+     "lon": 2.2907037
+    },
+    {
+     "lat": 48.8574947,
+     "lon": 2.2906934
+    },
+    {
+     "lat": 48.8574791,
+     "lon": 2.290671
+    },
+    {
+     "lat": 48.8574697,
+     "lon": 2.2906573
+    },
+    {
+     "lat": 48.8574559,
+     "lon": 2.2906376
+    }
+   ],
+   "tags": {
+    "building": "train_station",
+    "level": "-1",
+    "location": "underground",
+    "name": "Champ de Mars Tour Eiffel",
+    "noaddress": "yes",
+    "source": "SNCF Transilien - Plans d'architecte et plan de communication - Prestation de saisie r\u00e9alis\u00e9e par Arx IT en hiver 2016"
+   }
+  },
+  {
+   "type": "way",
+   "id": 416858377,
+   "bounds": {
+    "minlat": 48.856733,
+    "minlon": 2.2954214,
+    "maxlat": 48.8579615,
+    "maxlon": 2.2973201
+   },
+   "nodes": [
+    368288,
+    5893989415,
+    133129373,
+    11016144232,
+    133129829,
+    133052908,
+    3139918681,
+    133055565,
+    133129309,
+    133129768
+   ],
+   "geometry": [
+    {
+     "lat": 48.8579615,
+     "lon": 2.2954214
+    },
+    {
+     "lat": 48.8579219,
+     "lon": 2.2954827
+    },
+    {
+     "lat": 48.8579048,
+     "lon": 2.29551
+    },
+    {
+     "lat": 48.8579006,
+     "lon": 2.2955154
+    },
+    {
+     "lat": 48.8575198,
+     "lon": 2.2960987
+    },
+    {
+     "lat": 48.8574091,
+     "lon": 2.2962728
+    },
+    {
+     "lat": 48.8571483,
+     "lon": 2.2966781
+    },
+    {
+     "lat": 48.8569728,
+     "lon": 2.2969495
+    },
+    {
+     "lat": 48.8568649,
+     "lon": 2.2971224
+    },
+    {
+     "lat": 48.856733,
+     "lon": 2.2973201
+    }
+   ],
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Avenue Anatole France",
+    "name:etymology:wikidata": "Q42443",
+    "surface": "gravel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 486611599,
+   "bounds": {
+    "minlat": 48.8547211,
+    "minlon": 2.2957549,
+    "maxlat": 48.8558511,
+    "maxlon": 2.2973494
+   },
+   "nodes": [
+    24909759,
+    4791973990,
+    5649560387,
+    11905398790,
+    4804746712,
+    11905398791,
+    5513238597,
+    160018100
+   ],
+   "geometry": [
+    {
+     "lat": 48.8558511,
+     "lon": 2.2973311
+    },
+    {
+     "lat": 48.8556962,
+     "lon": 2.2973494
+    },
+    {
+     "lat": 48.8552996,
+     "lon": 2.2967536
+    },
+    {
+     "lat": 48.8550206,
+     "lon": 2.2963366
+    },
+    {
+     "lat": 48.8549605,
+     "lon": 2.2962467
+    },
+    {
+     "lat": 48.8549035,
+     "lon": 2.2961626
+    },
+    {
+     "lat": 48.8547211,
+     "lon": 2.2958936
+    },
+    {
+     "lat": 48.85479,
+     "lon": 2.2957549
+    }
+   ],
+   "tags": {
+    "highway": "service",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Parking Tour Eiffel",
+    "oneway": "yes",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 531658368,
+   "bounds": {
+    "minlat": 48.8598986,
+    "minlon": 2.2906557,
+    "maxlat": 48.8599964,
+    "maxlon": 2.2907772
+   },
+   "nodes": [
+    2689489669,
+    25624510,
+    930613534
+   ],
+   "geometry": [
+    {
+     "lat": 48.8598986,
+     "lon": 2.2906557
+    },
+    {
+     "lat": 48.859948,
+     "lon": 2.290717
+    },
+    {
+     "lat": 48.8599964,
+     "lon": 2.2907772
+    }
+   ],
+   "tags": {
+    "cycleway:right": "separate",
+    "dual_carriageway": "yes",
+    "enforcement:operator": "Police nationale",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue de New York",
+    "name:etymology:wikidata": "Q60",
+    "name:zh": "\u7ebd\u7ea6\u5927\u9053",
+    "oneway": "yes",
+    "operator": "Ville de Paris",
+    "operator:authority": "Maire de Paris dans le respect des prescriptions prises par le pr\u00e9fet de police",
+    "operator:authority:related_law": "III de l'article L. 2512-14 du code g\u00e9n\u00e9ral des collectivit\u00e9s territoriales",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:operator:authority": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000035244298/#LEGIARTI000035244298",
+    "surface": "asphalt",
+    "zone:traffic": "FR:urban"
+   }
+  },
+  {
+   "type": "way",
+   "id": 531658370,
+   "bounds": {
+    "minlat": 48.8599964,
+    "minlon": 2.2907772,
+    "maxlat": 48.8604222,
+    "maxlon": 2.2913011
+   },
+   "nodes": [
+    930613534,
+    9119499204,
+    9119499203,
+    146706925,
+    470186
+   ],
+   "geometry": [
+    {
+     "lat": 48.8599964,
+     "lon": 2.2907772
+    },
+    {
+     "lat": 48.860115,
+     "lon": 2.2909245
+    },
+    {
+     "lat": 48.8601396,
+     "lon": 2.290955
+    },
+    {
+     "lat": 48.8603008,
+     "lon": 2.2911505
+    },
+    {
+     "lat": 48.8604222,
+     "lon": 2.2913011
+    }
+   ],
+   "tags": {
+    "cycleway:right": "lane",
+    "dual_carriageway": "yes",
+    "enforcement:operator": "Police nationale",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue de New York",
+    "name:etymology:wikidata": "Q60",
+    "name:zh": "\u7ebd\u7ea6\u5927\u9053",
+    "oneway": "yes",
+    "operator": "Ville de Paris",
+    "operator:authority": "Maire de Paris dans le respect des prescriptions prises par le pr\u00e9fet de police",
+    "operator:authority:related_law": "III de l'article L. 2512-14 du code g\u00e9n\u00e9ral des collectivit\u00e9s territoriales",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:operator:authority": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000035244298/#LEGIARTI000035244298",
+    "surface": "sett",
+    "zone:traffic": "FR:urban"
+   }
+  },
+  {
+   "type": "way",
+   "id": 531658372,
+   "bounds": {
+    "minlat": 48.8577246,
+    "minlon": 2.2880965,
+    "maxlat": 48.8599964,
+    "maxlon": 2.2907772
+   },
+   "nodes": [
+    1445537103,
+    12520933102,
+    5160636577,
+    5056992821,
+    5160636576,
+    930613534
+   ],
+   "geometry": [
+    {
+     "lat": 48.8577246,
+     "lon": 2.2880965
+    },
+    {
+     "lat": 48.8577393,
+     "lon": 2.2881637
+    },
+    {
+     "lat": 48.8592349,
+     "lon": 2.2899547
+    },
+    {
+     "lat": 48.85987,
+     "lon": 2.2907297
+    },
+    {
+     "lat": 48.8599033,
+     "lon": 2.2907478
+    },
+    {
+     "lat": 48.8599964,
+     "lon": 2.2907772
+    }
+   ],
+   "tags": {
+    "cycleway": "sidewalk",
+    "enforcement:operator": "Police nationale",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lit": "yes",
+    "name": "Avenue de New York",
+    "name:etymology:wikidata": "Q60",
+    "name:zh": "\u7ebd\u7ea6\u5927\u9053",
+    "note": "Piste unidirectionnelle passant sur le trottoir et juxtaposant la route \u00e0 certains endroits",
+    "oneway": "yes",
+    "oneway:foot": "no",
+    "operator": "Ville de Paris",
+    "operator:authority": "Maire de Paris dans le respect des prescriptions prises par le pr\u00e9fet de police",
+    "operator:authority:related_law": "III de l'article L. 2512-14 du code g\u00e9n\u00e9ral des collectivit\u00e9s territoriales",
+    "segregated": "yes",
+    "source:operator:authority": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000035244298/#LEGIARTI000035244298",
+    "surface": "asphalt",
+    "traffic_sign": "FR:C113",
+    "zone:traffic": "FR:urban"
+   }
+  },
+  {
+   "type": "way",
+   "id": 549324039,
+   "bounds": {
+    "minlat": 48.8550377,
+    "minlon": 2.2966149,
+    "maxlat": 48.8551132,
+    "maxlon": 2.296725
+   },
+   "nodes": [
+    2070900602,
+    5306314261
+   ],
+   "geometry": [
+    {
+     "lat": 48.8550377,
+     "lon": 2.2966149
+    },
+    {
+     "lat": 48.8551132,
+     "lon": 2.296725
+    }
+   ],
+   "tags": {
+    "cycleway": "no",
+    "dual_carriageway": "yes",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue Joseph Bouvard",
+    "name:etymology:wikidata": "Q3184174",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "type": "way",
+   "id": 573577568,
+   "bounds": {
+    "minlat": 48.8598976,
+    "minlon": 2.2956191,
+    "maxlat": 48.8605421,
+    "maxlon": 2.2966247
+   },
+   "nodes": [
+    470180,
+    11069623058,
+    4854191785,
+    4854191784,
+    6360999175,
+    34845763
+   ],
+   "geometry": [
+    {
+     "lat": 48.8605421,
+     "lon": 2.2956191
+    },
+    {
+     "lat": 48.8604697,
+     "lon": 2.2957321
+    },
+    {
+     "lat": 48.8604398,
+     "lon": 2.295778
+    },
+    {
+     "lat": 48.8603724,
+     "lon": 2.2958808
+    },
+    {
+     "lat": 48.8599543,
+     "lon": 2.2965363
+    },
+    {
+     "lat": 48.8598976,
+     "lon": 2.2966247
+    }
+   ],
+   "tags": {
+    "busway:right": "lane",
+    "cycleway:right": "share_busway",
+    "highway": "secondary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue de la Bourdonnais",
+    "name:etymology:wikidata": "Q828583",
+    "name:zh": "\u62c9\u5e03\u5c14\u591a\u5185\u5927\u9053",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "zone:maxspeed": "FR:30"
+   }
+  },
+  {
+   "type": "way",
+   "id": 592419291,
+   "bounds": {
+    "minlat": 48.8598093,
+    "minlon": 2.2966374,
+    "maxlat": 48.8598897,
+    "maxlon": 2.2967629
+   },
+   "nodes": [
+    5654191041,
+    2705350065,
+    5654191042
+   ],
+   "geometry": [
+    {
+     "lat": 48.8598897,
+     "lon": 2.2966374
+    },
+    {
+     "lat": 48.8598262,
+     "lon": 2.2967372
+    },
+    {
+     "lat": 48.8598093,
+     "lon": 2.2967629
+    }
+   ],
+   "tags": {
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenue de la Bourdonnais",
+    "name:etymology:wikidata": "Q828583",
+    "name:zh": "\u62c9\u5e03\u5c14\u591a\u5185\u5927\u9053",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "intermediate",
+    "source:maxspeed": "FR:urban",
+    "surface": "asphalt"
+   }
+  }
+ ]
+}

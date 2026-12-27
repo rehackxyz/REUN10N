@@ -1,0 +1,18 @@
+name: "Site Photo"
+author: "RE:UN10N"
+category: "geosint"
+description: |
+  A site photo taken during a survey. The release notes say the location was
+  removed before publication.
+
+  Report the camera position to four decimal places in the flag format
+  described in the handout (latitude, hemisphere, longitude, hemisphere).
+
+  Photo in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{52.5163_N_13.3777_E}'
+
+state: visible

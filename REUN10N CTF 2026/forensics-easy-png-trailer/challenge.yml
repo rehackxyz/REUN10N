@@ -1,0 +1,15 @@
+name: "Scan"
+author: "RE:UN10N"
+category: "forensics"
+description: |
+  A scan recovered from a decommissioned paperdesk terminal. There is nothing
+  to see in the image itself, which is the point.
+
+  Image in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{chunk5_4r3_th3_m3t4d4t4}'
+
+state: visible

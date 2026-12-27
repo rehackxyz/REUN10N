@@ -1,0 +1,15 @@
+name: "Export"
+author: "RE:UN10N"
+category: "forensics"
+description: |
+  An export archive from the paperdesk tool. Three files, according to every
+  tool that opens it. One of them is missing from the listing.
+
+  Archive in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{d3l3t3d_3ntr13s_4r3_5t1ll_th3r3}'
+
+state: visible

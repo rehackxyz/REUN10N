@@ -1,0 +1,16 @@
+{
+  "source": "paperdesk survey raster",
+  "note": "axis-aligned extract, north up, graticule every 0.0025 deg on both axes",
+  "bbox": {
+    "minlat": 78.21,
+    "maxlat": 78.24,
+    "minlon": 15.59,
+    "maxlon": 15.66
+  },
+  "projection": {
+    "name": "web mercator (EPSG:3857), normalised to this bbox",
+    "formula": "x=(lon+180)/360, y=0.5-ln((1+sin(lat))/(1-sin(lat)))/(4*pi)"
+  },
+  "target": "centre of the red marker",
+  "answer_format": "rectf26{LAT.4dp_N_LON.4dp_E}"
+}

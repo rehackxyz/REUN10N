@@ -1,0 +1,19 @@
+name: "Cost Centre"
+author: "RE:UN10N"
+category: "crypto"
+description: |
+  Three accounts off a decommissioned build host, all hashed with bcrypt - but
+  not with the same cost factor, because they were created years apart and
+  nobody ever re-hashed the old one.
+
+  At least one of the three passwords is a rockyou word. The rest were
+  generated. Work out which account is worth the compute.
+
+  Everything needed is in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{pepper}'
+
+state: visible

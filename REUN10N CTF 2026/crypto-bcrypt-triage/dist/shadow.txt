@@ -1,0 +1,3 @@
+legacy:$2b$06$pmBs80dlL0IaRK5.mGd/1.bqJYgnvvYE5k448mjk/afgGQ1EwIvPa:1001:1001::/srv/legacy:/usr/sbin/nologin
+editor:$2b$10$ZEmDZfAHYqCbcttK7Eq.v.ZjYhLgaAj16XRpgzve8R2QVKLB9XXDu:1002:1002::/home/editor:/bin/bash
+admin:$2b$12$S1uufczw.8IRs238Sexnc.b/Kysje2.7MrOREAmW0TjPC64ERfTUm:1003:1003::/home/admin:/bin/bash

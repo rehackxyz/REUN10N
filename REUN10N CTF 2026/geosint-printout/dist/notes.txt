@@ -1,0 +1,16 @@
+COLDSTORE FIELD SURVEY — SHEET 7
+================================
+
+Recovered from the survey laptop, printed on site, scanned by the office.
+
+  projection      EPSG:3857 (Web Mercator), 256 px tiles, zoom 17
+  sheet            1400 x 1400 px before the scanner touched it
+  scanner skew    2.3 degrees clockwise (paper was not square on the glass)
+
+  BM-7 (blue)     48.85560 N   2.29170 E     survey benchmark
+  DROP (red)      the mark we need to hand over to the recovery team
+
+The print is the only record of the drop point. Work it out from BM-7.
+
+Report the drop coordinates to 4 decimal places, as
+    rectf26{<lat>_N_<lon>_E}

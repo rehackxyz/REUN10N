@@ -1,0 +1,18 @@
+name: "Sheet 7"
+author: "RE:UN10N"
+category: "geosint"
+description: |
+  A field survey team printed one sheet of a map extract, marked a benchmark
+  and a drop point on it, and scanned the paper afterwards. The laptop is gone
+  and the scanner was not square.
+
+  Recover the coordinates of the drop mark, to four decimal places.
+
+  Artifacts in the handout: the scan and the surveyor's note.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{48.8584_N_2.2945_E}'
+
+state: visible

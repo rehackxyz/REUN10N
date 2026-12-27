@@ -1,0 +1,7 @@
+services:
+  nw:
+    build: .
+    container_name: web-sap-upload
+    ports:
+      - "8109:80"
+    restart: unless-stopped

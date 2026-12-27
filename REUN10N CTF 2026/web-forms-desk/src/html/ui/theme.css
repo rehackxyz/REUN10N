@@ -1,0 +1,24 @@
+/* Forms Desk — enterprise console: dense rows, violet accent, small caps. */
+:root {
+  --bg: #f5f5f8; --surface: #ffffff; --surface-2: #f3f2f8; --border: #e0deeb;
+  --text: #1c1a26; --muted: #5d5872; --accent: #6d28d9; --accent-ink: #ffffff;
+  --radius: 6px; --radius-sm: 5px; --grid-gap: 14px;
+  --shadow-card: 0 1px 2px rgba(28,26,38,.06);
+  --topbar-bg: #ffffff; --head-transform: none; --head-spacing: -.01em;
+  --body-size: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121016; --surface: #191722; --surface-2: #201d2b; --border: #302b40;
+    --text: #ece9f5; --muted: #a29cba; --accent: #a78bfa; --accent-ink: #14101f;
+    --topbar-bg: #121016;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121016; --surface: #191722; --surface-2: #201d2b; --border: #302b40;
+  --text: #ece9f5; --muted: #a29cba; --accent: #a78bfa; --accent-ink: #14101f;
+  --topbar-bg: #121016;
+}
+table.rows td:first-child { font-family: var(--mono); color: var(--muted); }
+table th { text-transform: uppercase; font-size: 11px; letter-spacing: .07em; }
+.card h2 { font-size: 14px; }

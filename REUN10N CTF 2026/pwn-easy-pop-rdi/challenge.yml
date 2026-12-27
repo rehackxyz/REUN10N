@@ -1,0 +1,15 @@
+name: "Authoriser"
+author: "RE:UN10N"
+category: "pwn"
+description: |
+  The flag printer is still in the binary, but it checks an argument before it
+  prints anything. Overwriting the return address is not enough.
+
+  nc {{ host }} 8106
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{4rgum3nt5_g0_1n_rd1}'
+
+state: visible

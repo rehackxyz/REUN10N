@@ -1,0 +1,7 @@
+services:
+  auth:
+    build: .
+    container_name: pwn-pop-rdi
+    ports:
+      - "8106:1337"
+    restart: unless-stopped

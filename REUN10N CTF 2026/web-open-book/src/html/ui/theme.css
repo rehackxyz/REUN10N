@@ -1,0 +1,15 @@
+/* Open Book — documentation: warm paper, serif headings, amber accent. */
+:root {
+  --bg: #fbf9f4; --surface: #fffdf8; --surface-2: #f4efe4; --border: #e4dccb;
+  --text: #2b2721; --muted: #7a7266; --accent: #92610b; --accent-ink: #fffdf8;
+  --font-head: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --radius: 4px; --radius-sm: 4px;
+  --shadow-card: 0 1px 0 rgba(43,39,33,.04);
+  --topbar-bg: #fffdf8; --head-spacing: 0; --link-decoration: underline;
+  --body-size: 16px;
+}
+.topbar { border-bottom: 3px double var(--border); }
+.brand-mark { background: var(--accent); color: var(--accent-ink); border-radius: 3px; }
+.card { border-color: var(--border); }
+.card h2 { font-family: var(--font-head); font-weight: 600; font-size: 17px; }
+pre { background: #f4efe4; }

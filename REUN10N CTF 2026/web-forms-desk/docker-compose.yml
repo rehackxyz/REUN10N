@@ -1,0 +1,7 @@
+services:
+  desk:
+    build: .
+    container_name: forms-desk
+    ports:
+      - "8083:80"
+    restart: unless-stopped

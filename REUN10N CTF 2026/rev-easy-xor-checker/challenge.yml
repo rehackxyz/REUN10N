@@ -1,0 +1,17 @@
+name: "Licence Checker"
+author: "RE:UN10N"
+category: "rev"
+description: |
+  A licence checker from a small vendor. The key is not in the binary as plain
+  text, which the vendor considers sufficient protection.
+
+  Run it, break it, recover the key.
+
+  Binary in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{x0r_15_n0t_3ncrypt10n}'
+
+state: visible

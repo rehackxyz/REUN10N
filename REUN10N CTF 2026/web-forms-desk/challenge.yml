@@ -1,0 +1,19 @@
+name: "Forms Desk"
+author: "RE:UN10N"
+category: "web"
+description: |
+  Forms Desk has two query consoles over the same element table: an index view
+  and a search view. Both used to accept raw query criteria until a March
+  advisory forced a fix, and the fix landed in one of them.
+
+  The platform flag is not on disk - it is a row in the desk database. Get it
+  out.
+
+  http://{{ host }}:8083/   (demo operator account: desk / desk)
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{th3_f1x_th4t_m1ss3d_0n3_c0ntr0ll3r}'
+
+state: visible

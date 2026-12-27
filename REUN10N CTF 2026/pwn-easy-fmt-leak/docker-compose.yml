@@ -1,0 +1,7 @@
+services:
+  greeting:
+    build: .
+    container_name: pwn-fmt-leak
+    ports:
+      - "8105:1337"
+    restart: unless-stopped

@@ -1,0 +1,15 @@
+name: "Metadata Uploader"
+author: "RE:UN10N"
+category: "web"
+description: |
+  A NetWeaver development server. Its Metadata Uploader accepts model metadata
+  from build agents without a session, because agents publish before SSO is up.
+
+  http://{{ host }}:8109/
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{un4uth_upl04d_plu5_tr4v3rs4l_plu5_w3b5h3ll}'
+
+state: visible

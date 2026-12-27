@@ -1,0 +1,16 @@
+name: "Coldstore Veil"
+author: "RE:UN10N"
+category: "mobile"
+description: |
+  After Coldstore Shard was "solved in an afternoon", the vendor shipped the
+  veil: the plain C core is static, the comparison table is encrypted, and the
+  body is a flattened dispatcher. Only the JNI entry point is exported.
+
+  Recover the veiled key.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{fl4tt3n3d_4nd_t4bl3_dr1v3n}'
+
+state: visible

@@ -1,0 +1,7 @@
+services:
+  desk:
+    build: .
+    container_name: blade-markup
+    ports:
+      - "8084:80"
+    restart: unless-stopped

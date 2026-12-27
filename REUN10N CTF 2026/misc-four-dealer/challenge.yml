@@ -1,0 +1,18 @@
+name: "connect-four :: coldstore dealer"
+author: "RE:UN10N"
+category: "misc"
+description: |
+  The vault's other console is a Connect Four table. You are X and move first;
+  the dealer is a minimax player with alpha-beta pruning and a four-ply
+  lookahead that it is rather proud of.
+
+  Win three rounds in a row.
+
+  nc {{ host }} 8097
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{d3pth_4_l0s3s_t0_d3pth_8}'
+
+state: visible

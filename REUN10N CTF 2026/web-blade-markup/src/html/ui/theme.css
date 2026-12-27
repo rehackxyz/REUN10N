@@ -1,0 +1,17 @@
+/* Paperdesk (e-ink device) — monochrome, high contrast, serif, no chrome. */
+:root {
+  --bg: #ffffff; --surface: #ffffff; --surface-2: #f2f2f2; --border: #111111;
+  --text: #000000; --muted: #4a4a4a; --accent: #000000; --accent-ink: #ffffff;
+  --ok: #000000; --warn: #000000; --danger: #000000;
+  --font-head: Georgia, "Times New Roman", serif;
+  --radius: 0px; --radius-sm: 0px; --shadow-card: none;
+  --border-w: 2px; --topbar-bg: #ffffff; --head-spacing: 0;
+}
+.topbar { border-bottom: 3px double #111; }
+.brand-mark { background: #111; color: #fff; border-radius: 0; }
+.nav a { border-radius: 0; }
+.card { border: 2px solid #111; }
+.card h2 { font-family: var(--font-head); font-size: 17px; }
+button, .btn { border: 2px solid #111; border-radius: 0; }
+.badge { border: 1px solid #111; border-radius: 0; color: #111; background: #fff; }
+pre { background: #f2f2f2; border: 1px solid #111; color: #000; }

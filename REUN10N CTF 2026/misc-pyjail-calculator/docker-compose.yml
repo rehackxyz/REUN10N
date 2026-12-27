@@ -1,0 +1,7 @@
+services:
+  calc:
+    build: .
+    container_name: pyjail-calculator
+    ports:
+      - "8091:9999"
+    restart: unless-stopped

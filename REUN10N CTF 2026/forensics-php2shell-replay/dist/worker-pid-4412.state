@@ -1,0 +1,26 @@
+# php-fpm worker state dump  pid=4412  ts=12/Nov/2026:03:34:41 +0000
+# tool: ir-fpmdump 1.2  (modules: zend, rfc1867, session)
+
+php_version      = 8.4.26
+sapi             = apache2handler (prefork, worker)  pid 4412
+request_state    = RS_DONE
+last_request     = {12/Nov/2026:03:30:42 +0000} POST /files/cache/ab12cd34ef.php
+session.id       = 7f3a2c91be04
+session.mod_data = 0x7f9e2c4a1b80   # dangling: freed during rfc1867 END cleanup
+session.send_cookie = 0x01          # inherited from the previous request (BG not reset)
+rfc1867.state    = aborted (OOM inside php_url_encode)
+note             = dumper found a live buffer at mod_data; dumped 512 bytes
+dump.key_source  = sha256(IMPLANT_REVISION)
+dump.encoding    = xor(plaintext, digest)  # digest = key_source, repeated
+dump.bytes       = 512
+dump.data        =
+  3293d07dd27b50334c1a1bdb5443b7ec7648331b24f2b24696ad14eb92fbf6be
+  6b9d9a7bcc7f1e6800082dc75044f1be2d1a790f29fba45e97ab0de997eeb5ba
+  2b808a71c53c466c085202df4112b5be7e55260521f9b572caad1ae38ce2f5b5
+  6b8b9a73983e143a0d4b16830312b5be645d251a29f8af0f82ea5beccceaa8b8
+  7080da77913b50254c1302d24351edf3651a6c4b33feaf4695f858a8d3a9ffa3
+  2fd8d4309b2d1a7d1a0c018d1e1febf97b592f4729f9b74cd4a108a58ffeeef9
+  6593cb66ce6317674c4650c55453edfa250e2d1928e7f35ed0fb00e6a0e7a9bd
+  3dee8c4dd57d4638022343d96e44f1af484f661b2ba4b3509ab56c8aff8b9adb
+
+# end of dump

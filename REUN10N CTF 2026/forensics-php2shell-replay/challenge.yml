@@ -1,0 +1,19 @@
+name: "PHP2Shell: The Replay"
+author: "RE:UN10N"
+category: "forensics"
+description: |
+  An incident response pack from a file-sharing host that died in November: the
+  Apache access log, the WAF's capture of the request that took the worker
+  down, and a dump of the child process that served the next one.
+
+  Everything you need is in the three files. Reconstruct the intrusion and
+  recover what the operator took.
+
+  No server to attack - this is the pack on disk.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{php2sh3ll_l3ft_4_tr41l_1n_th3_w0rk3r}'
+
+state: visible

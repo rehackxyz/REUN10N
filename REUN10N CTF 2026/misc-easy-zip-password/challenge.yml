@@ -1,0 +1,15 @@
+name: "Bundle"
+author: "RE:UN10N"
+category: "misc"
+description: |
+  An encrypted export archive and a short list of candidate passwords recovered
+  from a sticky note. One of them works.
+
+  Archive and candidates in the handout.
+value: 500
+type: dynamic
+
+flags:
+    - 'rectf26{z1p_crypt0_15_n0t_3ncrypt10n}'
+
+state: visible

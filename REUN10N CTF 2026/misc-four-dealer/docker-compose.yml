@@ -1,0 +1,7 @@
+services:
+  dealer:
+    build: .
+    container_name: four-dealer
+    ports:
+      - "8097:9999"
+    restart: unless-stopped
